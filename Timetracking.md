@@ -14,4 +14,11 @@ Then open the extention and log into your Clockify-Account.
 
 # How to use Clockify
 
-This section will be updated in the future
+
+Go to the [Kanban Board](https://github.com/orgs/IP-2025/projects/2) and open the issue you plan to work on.
+Start the timer.
+![snapshot_2025-03-20_15-18-08](https://github.com/user-attachments/assets/572cfcc5-ba0f-4818-9b7a-c8c7eb2eabd9)
+when you are finished Stop the timer again inside of the opened ticket.
+
+If you forgot to track your time it is also possible to enter the amount of time you worked.
+
