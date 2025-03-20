@@ -5,7 +5,7 @@ To create a new task or issue, follow these steps:
 1. Navigate to **Project > Kanban IP2**, where you will see all tasks and their current status
 2. To create a new issue, click on the **+Add Item** button
 
-<img src="https://github.com/user-attachments/assets/40e85728-abdf-4cf1-8e25-eef1adcc5eea" alt="image" width="200">
+<img src="https://github.com/user-attachments/assets/40e85728-abdf-4cf1-8e25-eef1adcc5eea" alt="image" width="400">
 
 
 3. **Name Item**: Choose a clear naming 
