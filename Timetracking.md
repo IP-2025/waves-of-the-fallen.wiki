@@ -13,3 +13,5 @@ Next up download the Clockify-Extention for your Browser:
 Then open the extention and log into your Clockify-Account.
 
 # How to use Clockify
+
+This section will be updated in the future
