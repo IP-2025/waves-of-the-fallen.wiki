@@ -1,4 +1,4 @@
-#Setup Clockify
+# Setup Clockify
 ## Account 
 Create an account on [Clockify](https://clockify.me/de/) using either your HfT-Mail or your private E-Mail.
 For 'Workspace' just go with 'IP2-2025'.
