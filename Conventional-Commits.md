@@ -9,9 +9,9 @@ The Conventional Commits specification is a set of rules for writing clear and c
 `[optional footer(s)]`
 
 ## Types
-- API or UI relevant changes
-    - `feat` Commits, that add or remove a new feature to the API or UI
-    - `fix` Commits, that fix a API or UI bug of a preceded `feat` commit
+
+- `feat` Commits, that add or remove a new feature to the API or UI
+- `fix` Commits, that fix a API or UI bug of a preceded `feat` commit
 - `refactor` Commits, that rewrite/restructure your code, however do not change any API or UI behaviour
     - `perf` Commits are special `refactor` commits, that improve performance
 - `style` Commits, that do not affect the meaning (white-space, formatting, missing semi-colons, etc)
