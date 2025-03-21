@@ -1,6 +1,4 @@
-## Issue Creation
-
-steps to create Task/Issue:
+## Issue/Task Creation
 
 1. Navigate to **Project > Kanban IP2**, where you will see all tasks and their current status 
 
