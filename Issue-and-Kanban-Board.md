@@ -3,7 +3,9 @@
 steps to create Task/Issue:
 
 1. Navigate to **Project > Kanban IP2**, where you will see all tasks and their current status 
+
 Link to Kanban Board: [Kanban Board](https://github.com/orgs/IP-2025/projects/2)
+
 2. To create a new issue, click on the **+Add Item** button
 
 <img src="https://github.com/user-attachments/assets/40e85728-abdf-4cf1-8e25-eef1adcc5eea" alt="image" width="400">
