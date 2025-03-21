@@ -20,8 +20,8 @@ Go to the [Kanban Board](https://github.com/orgs/IP-2025/projects/2) and open th
 More Information about Tasks/Issues and Kanban Board [Issue/Task Creation Doku](https://github.com/IP-2025/ip2-2025/wiki/Issue-and-Kanban-Board)
 
 ![snapshot_2025-03-20_15-18-08](https://github.com/user-attachments/assets/572cfcc5-ba0f-4818-9b7a-c8c7eb2eabd9)
-Start the timer.
-When you are finished Stop the timer again inside of the opened ticket.
+Start the timer. Make sure to select Project 'IP2-2025 - Software'.
+When you are finished Stop the timer again inside of the opened ticket or via the Clockify-Website.
 
 If you forgot to track your time it is also possible to enter the amount of time you worked.
 
