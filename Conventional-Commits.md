@@ -2,7 +2,7 @@
 
 The Conventional Commits specification is a set of rules for writing clear and consistent commit messages, making it easier to automate processes and align with Semantic Versioning by clearly indicating features, fixes, and breaking changes.
 
-###Structure
+### Structure
 
 `<type>: <description>`
 `[optional body]`
