@@ -1,5 +1,3 @@
-# Conventional Commits 1.0.0
-
 The Conventional Commits specification is a set of rules for writing clear and consistent commit messages, making it easier to automate processes and align with Semantic Versioning by clearly indicating features, fixes, and breaking changes.
 
 ## Structure
@@ -27,4 +25,6 @@ To simplify debugging, significant and important changes should be marked with `
 Additionally, they should be described in the footer using the format:  
 
 **`BREAKING CHANGE:`** followed by a detailed explanation.
+
+
 
