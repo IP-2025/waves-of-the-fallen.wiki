@@ -17,6 +17,8 @@ Then open the extention and log into your Clockify-Account.
 
 Go to the [Kanban Board](https://github.com/orgs/IP-2025/projects/2) and open the issue you plan to work on.
 
+More Information about Tasks/Issues and Kanban Board [Kanban Board](https://github.com/IP-2025/ip2-2025/wiki/Issue-and-Kanban-Board)
+
 ![snapshot_2025-03-20_15-18-08](https://github.com/user-attachments/assets/572cfcc5-ba0f-4818-9b7a-c8c7eb2eabd9)
 Start the timer.
 When you are finished Stop the timer again inside of the opened ticket.
