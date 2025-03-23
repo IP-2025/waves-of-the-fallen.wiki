@@ -25,7 +25,5 @@ When you are finished Stop the timer again inside of the opened ticket or via th
 
 If you forgot to track your time it is also possible to enter the amount of time you worked.
 
-
-
 <img width="1227" alt="Bildschirmfoto 2025-03-23 um 22 05 05" src="https://github.com/user-attachments/assets/89bfa37a-b3bf-4b5a-bbca-b427848824c7" />
 
