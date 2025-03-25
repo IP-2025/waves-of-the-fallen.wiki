@@ -33,6 +33,7 @@ Every time entry requires a description and can be assigned to a task for IP2-20
 
 
 Task and Project Selection View
+
 <img width="346" alt="image" src="https://github.com/user-attachments/assets/9902fde8-7dcf-4b25-849c-1d4c1836a994" />
 
 
