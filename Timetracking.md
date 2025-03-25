@@ -23,6 +23,8 @@ More Information about Tasks/Issues and Kanban Board [Issue/Task Creation Doku](
 Start the timer. Make sure to add a description of your task (GitHub Ticket ID + Descrition or something like that), assign some tags if necessary and select Project 'IP2-2025 - Software'.
 When you are finished Stop the timer again inside of the opened ticket or via the Clockify-Website.
 
+## Adding Time Manually
+
 In the Clockify Web app, time tracking can be added manually. Under the "Time Tracking" section, you will find the following view:
 
 <img width="1227" alt="Bildschirmfoto 2025-03-23 um 22 05 05" src="https://github.com/user-attachments/assets/89bfa37a-b3bf-4b5a-bbca-b427848824c7" />
