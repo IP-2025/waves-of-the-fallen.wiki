@@ -27,7 +27,7 @@ In the Clockify Web app, time tracking can be added manually. Under the "Time Tr
 
 <img width="1227" alt="Bildschirmfoto 2025-03-23 um 22 05 05" src="https://github.com/user-attachments/assets/89bfa37a-b3bf-4b5a-bbca-b427848824c7" />
 
-Every time entry requires a description and can be assigned to a task for 2025. If the task does not exist, you have the option to create a new one.
+Every time entry requires a description and can be assigned to a task for IP2-2025. If the task does not exist, you have the option to create a new one.
 
 <img width="346" alt="image" src="https://github.com/user-attachments/assets/9902fde8-7dcf-4b25-849c-1d4c1836a994" />
 
