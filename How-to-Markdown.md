@@ -85,6 +85,8 @@ print("Hello, Markdown!")
 - [ ] Task 2 (Pending)
 - [ ] Task 3 (Pending)
 
+&nbsp;
+
 ## Style Guide
 
 ## 1. Structure & Headings
