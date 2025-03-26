@@ -6,14 +6,14 @@
 # Soll
 
 ## Details zum Spielprinzip
-  - Charaktere
-  - Waffen
-  - Gegner/Bosse
-  - Multiplayer
-- Skizzen zum Spielprinzip 
-- Erste Liste der Issues
+  - Charaktere @Bilal @Marko
+  - Waffen @Jack @Onur
+  - Gegner/Bosse @Bilal @Marko
+  - Multiplayer @Raphael
+- Skizzen zum Spielprinzip  @Lenny
+- Erste Liste der Issues @Paul D
 
-**Members**: Lenny, Marco, Bilal, Raphael, Jack, Onur, Paul D.
+**Members**: Lenny, Marko, Bilal, Raphael, Jack, Onur, Paul D.
 
 ## Schätzungen
 - FP
