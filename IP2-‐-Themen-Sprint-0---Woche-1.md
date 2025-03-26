@@ -1,18 +1,15 @@
-IP2 - Themen Sprint 0
+# Ist
+* Spielprinzip als Text
+* Github
+* Clockify
 
-Ist
-Spielprinzip als Text
-Github
-Clockify
+# Soll
 
-
-Soll
-
-Details zum Spielprinzip
-Charaktere
-Waffen
-Gegner/Bosse
-Multiplayer
+* Details zum Spielprinzip
+** Charaktere
+** Waffen
+** Gegner/Bosse
+** Multiplayer
 Skizzen zum Spielprinzip 
 Erste Liste der Issues
 Lenny, Marco, Bilal, Raphael, Jack, Onur, Paul D.
