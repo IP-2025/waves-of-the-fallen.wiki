@@ -34,3 +34,12 @@ JavaScript - 3
 Photoshop - 2
 Illustrator - 2
 Premiere - 2
+
+### Paul D.
+- Java - 4
+- Vue.js - 4
+- Go - 3
+- Flutter - 3
+- C/C++ - 3
+- Docker - 3
+- Kotlin - 2
