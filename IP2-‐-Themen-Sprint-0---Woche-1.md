@@ -28,6 +28,7 @@
 - Horizon of thousends
 - Story
 - Skizzen zum Spielaussehen
+
 **Members**: alle
 
 ## Definition Tech-Stack
