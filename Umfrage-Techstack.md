@@ -23,3 +23,14 @@ CSS - 2
 GIMP - 4
 Audacity - 2
 Gamemaker Studio - 1
+
+### Jack
+Java - 4
+C/ C++ - 2
+Python - 2
+HTML - 5
+CSS - 5
+JavaScript - 3
+Photoshop - 2
+Illustrator - 2
+Premiere - 2
