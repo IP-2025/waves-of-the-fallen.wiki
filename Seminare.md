@@ -1,3 +1,4 @@
 ## 2025-04-02 
-### Git Commit Convention
-Max Friebertshäuser 
+###Github 1: Paul Durz
+###Github 2: Manuel Holm
+###Conventional Commits: Max Fiebertshäuser
