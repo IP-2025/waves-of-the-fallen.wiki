@@ -3,7 +3,7 @@
 ## Projektname
 
 ## Vorwort:
-**"Team"** bezieht sich in folgendem Dokument auf alle mitwirkenden Personen des IP-2-SS-2025 der HFT-Stuttgart unter der Leitung von Prof. Dr.-Ing. Gerhard Wanner.
+**"Team"** bezieht sich in folgendem Dokument auf alle mitwirkenden Personen des **IP-2-SS-2025 der HFT-Stuttgart** unter der Leitung von Prof. Dr.-Ing. Gerhard Wanner.
 
 **Genauer umschließt dies:**\
 Raphael Haschka\
