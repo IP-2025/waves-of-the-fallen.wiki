@@ -51,8 +51,6 @@ Ron Seifried
 
 ## Inhalt
 
-## Inhalt
-
 1. [Projektdefinition](#projektdefinition)  
    1. [Hintergrund des Projektes](#hintergrund-des-projektes)
    2. [Gewünschte Ziele und Ergebnisse](#gewuenschte-ziele-und-ergebnisse)
