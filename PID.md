@@ -3,55 +3,6 @@
 ## Projektname
 
 ## Vorwort:
-**"Team"** bezieht sich in folgendem Dokument auf alle mitwirkenden Personen des **IP-2-SS-2025 der HFT-Stuttgart** unter der Leitung von Prof. Dr.-Ing. Gerhard Wanner.
-
-**Genauer umschließt dies:**\
-Raphael Haschka\
-Paul Kaufmann\
-Marko Piplica\
-Gabriele Cota\
-Paul Durz\
-Chris Rappold\
-Manuel Holm\
-Bilal Ibrahim\
-Jack Xie\
-Max Friebertshaeuser\
-York Koch\
-Benedikt Lang\
-Lenny Wilkens\
-Onur Özdemir\
-Ron Seifried
-
-## Metadaten
-**Autoren:**  Team\
-**Verantwortlich für den Inhalt:** Team\
-**Version:** 1.0\
-**Ausgabedatum:** 12.7.2010\
-**Status:**
-- [x] In Bearbeitung  
-- [ ] In Abstimmung  
-- [ ] Freigegeben
-
-**Qualitätssicherung:**\
-**Freigabe:**
-
----
-
-## Änderungsübersicht
-
-| Version | Datum | Geänderte Seiten, Kapitel | Bemerkungen |
-|---------|------------|-------------------------|-------------|
-| 0.1 | 26.03.2025 | Alle | Ersterstellung |
-
----
-
-## Inhalt
-
-# Projektleitdokument
-
-## Projektname
-
-## Vorwort:
 **"Team"** bezieht sich in folgendem Dokument auf alle mitwirkenden Personen des **IP-2-SS-2025 der HFT Stuttgart** unter der Leitung von Prof. Dr.-Ing. Gerhard Wanner.
 
 **Genauer umschließt dies:**\
