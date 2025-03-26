@@ -183,7 +183,7 @@ Definition der Art und Weise, wie das Projekt die im Business Case ausgewählte 
 
 ---
 
-## <a id="projektmanagementteamstruktur  "></a>4. Projektmanagementteamstruktur  
+## <a id="projektmanagementteamstruktur"></a>4. Projektmanagementteamstruktur  
 Beschreibung der Hierarchie des Projektmanagementteams.
 
 ---
@@ -193,7 +193,7 @@ Rollenbeschreibung für Teammitglieder und Ressourcen.
 
 ---
 
-## <a id="qualitätsmanagementstrategie"></a>6. Qualitätsmanagementstrategie
+## <a id="qualitaetsmanagementstrategie"></a>6. Qualitätsmanagementstrategie
 
 ### <a id="einfuehrung-inklusive-zweck-ziele-und-umfang"></a>6.i Einführung inklusive Zweck, Ziele und Umfang  
 ### <a id="qualitaetsmanagementverfahren"></a>6.ii Qualitätsmanagementverfahren  
@@ -271,7 +271,7 @@ Rollenbeschreibung für Teammitglieder und Ressourcen.
 
 ---
 
-## <a id="projektsteuerungsmittel  "></a>11. Projektsteuerungsmittel  
+## <a id="projektsteuerungsmittel"></a>11. Projektsteuerungsmittel  
 Beschreibung der Methoden und Werkzeuge, die zur Überwachung des Projektes verwendet werden.
 
 ---
