@@ -25,7 +25,7 @@
 ## Spielename
 - Waves of the Fallen
 - Endless Valor
-- (Infinity Dungeon)
+- Horizon of thousends
 - Story
 - Skizzen zum Spielaussehen
 **Members**: alle
