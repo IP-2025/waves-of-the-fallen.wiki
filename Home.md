@@ -4,3 +4,4 @@
 - [High Level Design](https://github.com/IP-2025/ip2-2025/wiki/High-Level-Design)  
 - [Timetracking](https://github.com/IP-2025/ip2-2025/wiki/Timetracking)
 - [Meilensteine](https://github.com/IP-2025/ip2-2025/wiki/Epics-and-Milestones)
+- [Lectures](https://github.com/IP-2025/ip2-2025/wiki/Lectures)
