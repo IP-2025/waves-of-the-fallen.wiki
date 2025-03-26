@@ -1,6 +1,4 @@
-# Project Lead Document
-
-## Waves of the Fallen
+# Waves of the Fallen
 
 ## Foreword:
 **"Team"** refers in the following document to all contributors of **IP-2-SS-2025 from HFT Stuttgart** under the leadership of Prof. Dr.-Ing. Gerhard Wanner.
