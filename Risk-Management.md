@@ -25,7 +25,7 @@
 | R3  | Medium      | High    | 6 (2x3)          | 🟠 Medium |
 | R4  | High        | Medium  | 6 (3x2)          | 🟠 Medium |
 | R5  | Medium      | High    | 6 (2x3)          | 🟠 Medium |
-| R6  | High        | High    | 9 (3x3)          | 🟠 Medium |
+| R6  | Medium        | High    | 6 (2x3)          | 🟠 Medium |
 | R7  | Medium      | Medium  | 4 (2x2)          | 🟠 Medium |
 | R8  | Medium      | Medium  | 4 (2x2)          | 🟠 Medium |
 | R9 | Low         | High    | 3 (1x3)          | 🟡 Low    |
