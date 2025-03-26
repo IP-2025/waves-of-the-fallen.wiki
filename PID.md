@@ -169,9 +169,17 @@ Definition of how the project delivers the option selected in the Business Case.
 
 ## <a id="businesscase"></a>3. Business Case
 
-### <a id="managementsummary"></a>3.i Management Summary  
+The business case documents the justification for executing the project in relation to benefits and costs.
+
+### <a id="managementsummary"></a>3.i Management Summary
+
+Management summary of the project, including benefits and revenue (Return on Investment).
+
 ### <a id="reasons"></a>3.ii Reasons  
 ### <a id="options"></a>3.iii Options  
+
+Options including the zero option (Do Nothing Option).
+
 ### <a id="expected-benefits-and-benefit-tolerance"></a>3.iv Expected Benefits and Benefit Tolerance  
 ### <a id="expected-negative-side-effects"></a>3.v Expected Negative Side Effects  
 ### <a id="timeline"></a>3.vi Timeline  
@@ -179,28 +187,46 @@ Definition of how the project delivers the option selected in the Business Case.
 ### <a id="investmentcalculation"></a>3.viii Investment Calculation  
 ### <a id="mainrisks"></a>3.x Main Risks  
 
+Establishment of an initial risk register (see A.5) according to the specifications of the risk management strategy (Chapter 8).
+
 ---
 
 ## <a id="projectmanagementteamstructure"></a>4. Project Management Team Structure  
-Description of the hierarchy of the project management team.
+
+Description of the hierarchy of the project management team, including the steering committee, project manager, all team managers, as well as all roles in project assurance and project support.
 
 ---
 
-## <a id="roledescription"></a>5. Role Description  
+## <a id="roledescription"></a>5. Role Description
+
 Role description for team members and resources.
 
 ---
 
 ## <a id="qualitymanagementstrategy"></a>6. Quality Management Strategy
 
+The quality management strategy defines the quality techniques and standards to be used and specifies the responsibilities regarding quality.
+
 ### <a id="introduction-including-purpose-goals-and-scope"></a>6.i Introduction including Purpose, Goals, and Scope  
 ### <a id="qualitymanagementprocedures"></a>6.ii Quality Management Procedures  
 #### <a id="qualityplanning"></a>6.ii.a Quality Planning
 #### <a id="qualitycontrol"></a>6.ii.b Quality Control
+
+Standards, templates, methods, measurement systems.
+
 #### <a id="qualityassurance"></a>6.ii.c Quality Assurance
+
+Responsibility of the steering committee, audits to verify compliance, and reviews by corporate or program management.
+
 ### <a id="tools-and-techniques"></a>6.iii Tools and Techniques  
 ### <a id="documentation"></a>6.iv Documentation  
-### <a id="reporting"></a>6.v Reporting  
+
+For example, format and storage of the quality register (see 12.iv).
+
+### <a id="reporting"></a>6.v Reporting
+
+Which reports, for what purpose, at what intervals, for whom?
+
 ### <a id="scheduling-of-quality-management-activities"></a>6.vi Scheduling of Quality Management Activities  
 ### <a id="roles-and-responsibilities"></a>6.vii Roles and Responsibilities  
 
@@ -208,41 +234,230 @@ Role description for team members and resources.
 
 ## <a id="configurationmanagementstrategy"></a>7. Configuration Management Strategy
 
+The configuration management strategy defines how, when, and by whom the products will be controlled and protected.
+
 ### <a id="introduction"></a>7.i Introduction  
 ### <a id="configurationmanagementprocedures"></a>7.ii Procedures for Configuration Management  
+
+Planning, identification, control, status monitoring, verification, audit.
+
 ### <a id="processes-for-managing-open-issues"></a>7.iii Processes for Managing Open Issues  
+
+Recording, investigation, evaluation, proposing actions, selecting actions. Implementing changes.
+
 ### <a id="techniques-and-methods"></a>7.iv Techniques and Methods  
-### <a id="documentation"></a>7.v Documentation  
-### <a id="reporting"></a>7.vi Reporting  
-### <a id="scheduling"></a>7.vii Scheduling  
+### <a id="documentation"></a>7.v Documentation
+
+Definition of the contents of the issues register (see A.1) and the configuration records (see 12.ii).
+
+### <a id="reporting"></a>7.vi Reporting
+
+Definition of the contents of the issues register (see A.1) and product status report (see 12.iii).
+
+### <a id="scheduling"></a>7.vii Scheduling
+
+Scheduling of activities for configuration management and control of open issues as well as changes.
+
 ### <a id="roles-and-responsibilities"></a>7.viii Roles and Responsibilities  
-### <a id="priorityratingscale"></a>7.ix Priority Rating Scale  
+### <a id="priorityratingscale"></a>7.ix Priority Rating Scale
+
+Assessment scale for the severity to determine which management level can decide on open issues of varying urgency.
+
 ### <a id="severityratingscale"></a>7.x Severity Rating Scale  
 
 ---
 
 ## <a id="riskmanagementstrategy"></a>8. Risk Management Strategy
 
-### <a id="introduction"></a>8.i Introduction  
-### <a id="riskmanagementprocedures"></a>8.ii Risk Management Procedures  
+The risk management strategy describes the risk management techniques used and their application within project management.
+
+### <a id="introduction"></a>8.i Introduction
+
+Including purpose, objectives, scope, and responsibilities.
+
+### <a id="riskmanagementprocedures"></a>8.ii Risk Management Procedures
+
+Listing of procedures that include the following activities: identification, assessment, planning, implementation, and reporting.
+
 ### <a id="tools-and-techniques"></a>8.iii Tools and Techniques  
-### <a id="documentation"></a>8.iv Documentation  
-### <a id="reporting"></a>8.v Reporting  
+### <a id="documentation"></a>8.iv Documentation
+
+Format und Zusammensetzung
+
+### <a id="reporting"></a>8.v Reporting
+
+Which reports, for what purpose, at what intervals, for whom?
+
 ### <a id="scheduling-of-risk-management-activities"></a>8.vi Scheduling of Risk Management Activities  
 ### <a id="roles-and-responsibilities"></a>8.vii Roles and Responsibilities  
 ### <a id="ratingscales-for-probability-and-impact"></a>8.viii Rating Scales for Probability and Impact  
-### <a id="timeproximity"></a>8.ix Time Proximity  
+### <a id="timeproximity"></a>8.ix Time Proximity
+
+For example: upcoming, in phase two, within the project, after project completion.
+
 ### <a id="riskcategories"></a>8.x Risk Categories  
 ### <a id="risktreatmentcategories"></a>8.xi Risk Treatment Categories  
 ### <a id="earlywarningindicators"></a>8.xii Early Warning Indicators  
-### <a id="risktolerances"></a>8.xiii Risk Tolerances  
+### <a id="risktolerances"></a>8.xiii Risk Tolerances
+
+Thresholds that, when exceeded, trigger an escalation to the next higher management level.
+
 ### <a id="riskbudget-and-usage-guidelines"></a>8.xiv Risk Budget and Usage Guidelines  
 
 ---
 
 ## <a id="communicationmanagementstrategy"></a>9. Communication Management Strategy
 
-### <a id="introduction"></a>9.i Introduction  
-### <a id="communicationprocedures"></a>9.ii Communication Procedures  
-### <a id="techniques-and-methods"></a>9.iii Techniques and Methods  
-###
+The communication management strategy describes the methods, processes, and frequency of information exchange with parties inside and outside the project. It facilitates stakeholder involvement in a controlled and mutually beneficial communication flow.
+
+### <a id="introduction"></a>9.i. Introduction
+### <a id="communicationprocedures"></a>9.ii. Communication Procedures
+### <a id="techniques-and-methods"></a>9.iii. Techniques and Methods
+### <a id="documentationrules"></a>9.iv. Documentation Rules
+### <a id="reportingrules"></a>9.v. Reporting Rules
+### <a id="scheduling"></a>9.vi. Scheduling
+### <a id="roles-and-responsibilities"></a>9.vii. Roles and Responsibilities
+### <a id="stakeholderanalysis"></a>9.viii. Stakeholder Analysis
+
+Identification of parties, current stakeholder relationships, targeted stakeholder relationships, interfaces, important information.
+
+### <a id="information-requirements-of-all-involved-parties"></a>9.ix. Information Requirements of All Involved Parties
+
+Information from the project, information for the project, information sources, recipients of information, communication intervals, communication methods, and formats.
+
+---
+
+## <a id="projectplan"></a>10. Project Plan
+
+A project plan describes how and when the goals of a project will be achieved. It lists essential products, activities, and resources.
+
+### <a id="planningdescription"></a>10.i. Planning Description
+A brief description of the planning subject and approach.
+
+### <a id="planningpreconditions"></a>10.ii. Planning Preconditions
+
+Conditions that must be met before the implementation of the plan can begin.
+
+### <a id="externaldependencies"></a>10.iii. External Dependencies
+### <a id="planningassumptions"></a>10.iv. Planning Assumptions
+### <a id="involvedexperiences"></a>10.v. Involved Experiences
+### <a id="monitoring-and-control"></a>10.vi. Monitoring and Control
+### <a id="budgetplanning"></a>10.vii. Budget Planning
+
+Budget planning for time and cost, considering risks and changes.
+
+### <a id="tolerance-for-scope-time-and-costs"></a>10.viii. Tolerance for Scope, Time, and Costs
+### <a id="product-description-including-quality-tolerances"></a>10.ix. Product Description including Quality Tolerances
+### <a id="scheduling"></a>10.x. Scheduling
+
+- Time planning with visualization:
+- Gantt chart or bar chart
+- Product structure plan or product flow diagram
+- Activity network plan
+- Listing of requested or assigned (personnel) resources.
+
+---
+
+## <a id="projectcontroltools"></a>11. Project Control Tools
+
+Description of the type and extent of control mechanisms needed between steering committees, project managers, and team managers.
+
+---
+
+## <a id="appendix"></a>12. Appendix
+
+### <a id="openissuesregister"></a>12.i. Open Issues Register
+
+The Issue Register captures and maintains all formally addressed issues that need to be processed. The project manager should review this register regularly.
+
+Composition:
+- Issue ID.
+- Type of issue (Change request, Specification deviation, Problem, Concerns, Requests).
+- Date of entry when the issue was reported.
+- Name of the person who reported the issue.
+- Name of the person who authored the associated issue report.
+- Description of the issue, including cause and impact.
+- Priority (should be reassessed after impact analysis and adjusted if necessary).
+- Urgency (which management level needs to decide on the issue?).
+
+### <a id="configurationitemrecor"></a>12.ii. Configuration Item Record
+
+The Configuration Item Record provides datasets that describe the status, version, variants, and relationships of configuration items.
+The set of information to be maintained is defined in the communication management strategy (see Chapter 9). The complete set of configuration item records is referred to as the Configuration Library.
+
+Composition:
+- Project identifier.
+- Configuration item identifier.
+- Current version.
+- Title, name of the configuration item.
+- Date of the last status change.
+- Owner.
+- Location (storage).
+- Recipients and users of copies.
+- Type (component, product, release).
+- Attributes of the configuration item.
+- Management phase of development and completion.
+- Users.
+- Status.
+- Product condition.
+- Variant.
+- Creator (production or procurement).
+- Date of assignment to the creator.
+- Source (e.g., internal or external).
+- Relationships to other products.
+- Cross-references.
+
+### <a id="productstatusaccount"></a>12.iii. Product Status Account
+
+The Product Status Account provides information on the status of products in a project or phase, or in relation to other parameters (e.g., technical phase, etc.).
+
+Composition:
+- Scope of the information (e.g., project, phase, technical phase, product type, supplier, etc.).
+- Creation date of the product status account.
+- The status of each product may include the following parameters:
+   - Product name and ID.
+   - Version.
+   - Status and date of status change.
+   - Product condition.
+   - Owner.
+   - Recipients and users of copies.
+   - Storage or location.
+   - Users.
+   - Creator and date of appointment as creator.
+   - Planned baseline date of product description.
+   - Actual baseline date of product description.
+   - Planned next baseline date.
+   - List of associated configuration items.
+   - List of associated open issues and risks.
+
+### <a id="qualityregister"></a>12.iv. Quality Register
+
+The Quality Register documents all planned and executed quality management activities. This information is used for the phase-end and project-end reports.
+
+Composition:
+- Quality control number.
+- Product identification number(s).
+- Product title.
+- Quality inspection method.
+- Roles and responsibilities.
+- Dates for quality activities and approvals (planned, expected, and actual dates).
+- Results of quality activities.
+- References to quality documentation.
+
+### <a id="riskregisterr"></a>12.v. Risk Register
+
+The purpose of the Risk Register is to record and maintain all information regarding the risks of a project.
+
+Composition:
+- Risk number.
+- Author.
+- Date of identification.
+- Risk category.
+- Risk description.
+- Probability of occurrence and impact.
+- Timing of occurrence.
+- Categories of risk mitigation.
+- Risk treatment.
+- Risk status.
+- Risk owner.
+- Risk handler.
