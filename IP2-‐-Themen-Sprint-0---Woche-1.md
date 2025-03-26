@@ -6,7 +6,7 @@
 # Soll
 
 * Details zum Spielprinzip
-- Charaktere
+ - Charaktere
 - Waffen
 - Gegner/Bosse
 - Multiplayer
