@@ -62,4 +62,12 @@ CSS - 3
 Photoshop - 2
 Illustrator - 2
 GIMP - 2
-Audacity - 3
+
+### Manuel
+- Java - 4
+- C++ - 4
+- HTML - 3
+- CSS - 3
+- Python - 2
+- Flutter - 1
+- Kotlin - 1
