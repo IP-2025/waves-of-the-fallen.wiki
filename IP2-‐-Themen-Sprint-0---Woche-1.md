@@ -5,40 +5,42 @@
 
 # Soll
 
-* Details zum Spielprinzip
+## Details zum Spielprinzip
   - Charaktere
   - Waffen
   - Gegner/Bosse
   - Multiplayer
-* Skizzen zum Spielprinzip 
-* Erste Liste der Issues
+- Skizzen zum Spielprinzip 
+- Erste Liste der Issues
 
-Lenny, Marco, Bilal, Raphael, Jack, Onur, Paul D.
+**Members**: Lenny, Marco, Bilal, Raphael, Jack, Onur, Paul D.
 
-2 Schätzungen
-FP
-Max, Chris
-Issues
-Ron, Manuel
+## Schätzungen
+- FP
+**Members**: Max, Chris
 
-Spielename
-Waves of the Fallen
-Endless Valor
-(Infinity Dungeon)
-Story
-Skizzen zum Spielaussehen
+- Issues
+**Members**: Ron, Manuel
 
-Definition Tech-Stack
-Gabriele, Benedikt, Paul K.
+## Spielename
+- Waves of the Fallen
+- Endless Valor
+- (Infinity Dungeon)
+- Story
+- Skizzen zum Spielaussehen
+**Members**: alle
 
-PID vorbereiten und für alle zugänglich machen
-Raphael
+## Definition Tech-Stack
+**Members**: Gabriele, Benedikt, Paul K.
 
-Risikomanagement
-Ron
+## PID vorbereiten und für alle zugänglich machen
+**Member**: Raphael
 
-Meetingstruktur
-Max
+## Risikomanagement
+**Member**: Ron
 
-Qualitätsanforderungen
-Paul D., Manuel
+## Meetingstruktur
+**Member**: Max
+
+## Qualitätsanforderungen
+**Members**: Paul D., Manuel
