@@ -18,7 +18,7 @@
 
 ### Architecture
 - [Risk Management](https://github.com/IP-2025/waves-of-the-fallen/wiki/Risk-Management)
-- [Quality Requirements](TODO)
+- [Quality Requirements](https://github.com/IP-2025/waves-of-the-fallen/wiki/Quality-Requirements)
 
 ### Lecture related 
 - [Lectures](https://github.com/IP-2025/ip2-2025/wiki/Lectures)
