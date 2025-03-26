@@ -1,11 +1,11 @@
-# Projektleitdokument
+# Project Lead Document
 
-## Projektname
+## Project Name
 
-## Vorwort:
-**"Team"** bezieht sich in folgendem Dokument auf alle mitwirkenden Personen des **IP-2-SS-2025 der HFT Stuttgart** unter der Leitung von Prof. Dr.-Ing. Gerhard Wanner.
+## Foreword:
+**"Team"** refers in the following document to all contributors of **IP-2-SS-2025 from HFT Stuttgart** under the leadership of Prof. Dr.-Ing. Gerhard Wanner.
 
-**Genauer umschließt dies:**\
+**This specifically includes:**\
 Raphael Haschka\
 Paul Kaufmann\
 Marko Piplica\
@@ -22,26 +22,26 @@ Lenny Wilkens\
 Onur Özdemir\
 Ron Seifried
 
-## Metadaten
-**Autoren:**  Team\
-**Verantwortlich für den Inhalt:** Team\
+## Metadata
+**Authors:** Team\
+**Responsible for content:** Team\
 **Version:** 1.0\
-**Ausgabedatum:** 12.7.2010\
+**Release Date:** 12.7.2010\
 **Status:**
-- [x] In Bearbeitung  
-- [ ] In Abstimmung  
-- [ ] Freigegeben
+- [x] In Progress  
+- [ ] Under Coordination  
+- [ ] Released
 
-**Qualitätssicherung:**\
-**Freigabe:**
+**Quality Assurance:**\
+**Release:** 
 
 ---
 
-## Änderungsübersicht
+## Change Overview
 
-| Version | Datum | Geänderte Seiten, Kapitel | Bemerkungen |
+| Version | Date | Changed Pages, Chapters | Remarks |
 |---------|------------|-------------------------|-------------|
-| 0.1 | 26.03.2025 | Alle | Ersterstellung |
+| 0.1 | 26.03.2025 | All | First Creation |
 
 ---
 
@@ -49,99 +49,99 @@ Ron Seifried
 
 &nbsp;
 
-## Inhalt
+## Contents
 
-1. [Projektdefinition](#projektdefinition)  
-   1. [Hintergrund des Projektes](#hintergrund-des-projektes)
-   2. [Gewünschte Ziele und Ergebnisse](#gewuenschte-ziele-und-ergebnisse)
-   3. [Projektumfang und Ausschlüsse](#projektumfang-und-ausschluesse)
-   4. [Einschränkungen, Randbedingungen und Ausnahmen](#einschraenkungen-randbedingungen-und-ausnahmen)
-   5. [Benutzer und alle anderen bekannten Interessengruppen](#benutzer-und-alle-anderen-bekannten-interessengruppen)
-   6. [Schnittstellen](#schnittstellen)
-2. [Projektlösungsansatz](#projektloesungsansatz)  
-3. [Business Case](#business-case)  
-   1. [Managementzusammenfassung](#managementzusammenfassung)
-   2. [Gründe](#gruende)
-   3. [Optionen](#optionen)
-   4. [Erwarteter Nutzen und Nutzentoleranz](#erwarteter-nutzen-und-nutzentoleranz)
-   5. [Erwartete negative Nebeneffekte](#erwartete-negative-nebeneffekte)
-   6. [Zeitrahmen](#zeitrahmen)
-   7. [Kosten](#kosten)
-   8. [Investitionsrechnung](#investitionsrechnung)
-   9. [Hauptrisiken](#hauptrisiken)
-4. [Projektmanagementteamstruktur](#projektmanagementteamstruktur)  
-5. [Rollenbeschreibung](#rollenbeschreibung)  
-6. [Qualitätsmanagementstrategie](#qualitaetsmanagementstrategie)
-   1. [Einführung inklusive Zweck, Ziele und Umfang](#einfuehrung-inklusive-zweck-ziele-und-umfang)
-   2. [Qualitätsmanagementverfahren](#qualitaetsmanagementverfahren)
-      1. [Qualitätsplanung](#qualitaetsplanung)
-      2. [Qualitätskontrolle](#qualitaetskontrolle)
-      3. [Qualitätssicherung](#qualitaetssicherung)
-   3. [Tools und Techniken](#tools-und-techniken)
-   4. [Dokumentation](#dokumentation)
-   5. [Berichterstattung](#berichterstattung)
-   6. [Zeitplanung der Qualitätsmanagementaktivitäten](#zeitplanung-der-qualitaetsmanagementaktivitaeten)
-   7. [Rollen und Verantwortlichkeiten](#rollen-und-verantwortlichkeiten)  
-7. [Konfigurationsmanagementstrategie](#konfigurationsmanagementstrategie)  
-   1. [Einführung](#einfuehrung)
-   2. [Verfahren für das Konfigurationsmanagement](#verfahren-fuer-das-konfigurationsmanagement)
-   3. [Prozesse zur Steuerung der offenen Punkte](#prozesse-zur-steuerung-der-offenen-punkte)
-   4. [Techniken und Methoden](#techniken-und-methoden)
-   5. [Dokumentation](#dokumentation)
-   6. [Berichterstattung](#berichterstattung)
-   7. [Zeitplanung](#zeitplanung)
-   8. [Rollen und Verantwortlichkeiten](#rollen-und-verantwortlichkeiten)
-   9. [Bewertungsskala für Priorität](#bewertungsskala-fuer-prioritaet)
-   10. [Bewertungsskala für den Schweregrad](#bewertungsskala-fuer-den-schweregrad)
-8. [Risiko-Managementstrategie](#risiko-managementstrategie)  
-   1. [Einführung](#einfuehrung)
-   2. [Risiko-Managementverfahren](#risiko-managementverfahren)
-   3. [Tools und Techniken](#tools-und-techniken)
-   4. [Dokumentation](#dokumentation)
-   5. [Berichterstattung](#berichterstattung)
-   6. [Zeitplanung der Risiko-Managementaktivitäten](#zeitplanung-der-risiko-managementaktivitaeten)
-   7. [Rollen und Verantwortlichkeiten](#rollen-und-verantwortlichkeiten)
-   8. [Bewertungsskalen für Wahrscheinlichkeit und Auswirkungen](#bewertungsskalen-fuer-wahrscheinlichkeit-und-auswirkungen)
-   9. [Zeitliche Eintrittsnähe](#zeitliche-eintrittsnaehe)
-   10. [Risikokategorien](#risikokategorien)
-   11. [Kategorien der Risikobehandlung](#kategorien-der-risikobehandlung)
-   12. [Frühwarnindikatoren](#fruehwarnindikatoren)
-   13. [Risikotoleranzen](#risikotoleranzen)
-   14. [Risikobudget und Verwendungsrichtlinien](#risikobudget-und-verwendungsrichtlinien)
-9. [Kommunikationsmanagementstrategie](#kommunikationsmanagementstrategie)  
-   1. [Einführung](#einfuehrung)
-   2. [Kommunikationsverfahren](#kommunikationsverfahren)
-   3. [Techniken und Methoden](#techniken-und-methoden)
-   4. [Regeln der Dokumentation](#regeln-der-dokumentation)
-   5. [Regeln der Berichterstattung](#regeln-der-berichterstattung)
-   6. [Zeitplanung](#zeitplanung)
-   7. [Rollen und Verantwortlichkeiten](#rollen-und-verantwortlichkeiten)
-   8. [Stakeholderanalyse](#stakeholderanalyse)
-   9. [Informationsbedarf aller beteiligten Parteien](#informationsbedarf-aller-beteiligten-parteien)
-10. [Projektplan](#projektplan)  
-    1. [Planungsbeschreibung](#planungsbeschreibung)
-    2. [Planungsvoraussetzungen](#planungsvoraussetzungen)
-    3. [Externe Abhängigkeiten](#externe-abhaengigkeiten)
-    4. [Planungsannahmen](#planungsannahmen)
-    5. [Einbezogene Erfahrungen](#einbezogene-erfahrungen)
-    6. [Überwachung und Steuerung](#ueberwachung-und-steuerung)
-    7. [Budgetplanung](#budgetplanung)
-    8. [Toleranzen in Umfang, Zeit und Kosten](#toleranzen-in-umfang-zeit-und-kosten)
-    9. [Produktbeschreibung inklusive Qualitätstoleranzen](#produktbeschreibung-inklusive-qualitaetstoleranzen)
-    10. [Zeitplanung](#zeitplanung)
-11. [Projektsteuerungsmittel](#projektsteuerungsmittel)  
-12. [Anhang](#anhang)
-    1. [Register offener Punkte (Issue Register)](#register-offener-punkte-issue-register)
-    2. [Konfigurationsdatensatz (Configuration Item Record)](#konfigurationsdatensatz-configuration-item-record)
-    3. [Produktstatusauskunft (Product Status Account)](#produktstatusauskunft-product-status-account)
-    4. [Qualitätsregister](#qualitaetsregister)
-    5. [Risikoregister](#risikoregister)
+1. [Project Definition](#projectdefinition)  
+   1. [Background of the Project](#background-of-the-project)
+   2. [Desired Goals and Results](#desired-goals-and-results)
+   3. [Project Scope and Exclusions](#projectscope-and-exclusions)
+   4. [Limitations, Constraints, and Exceptions](#limitations-constraints-and-exceptions)
+   5. [Users and all other known Stakeholders](#users-and-all-other-known-stakeholders)
+   6. [Interfaces](#interfaces)
+2. [Project Solution Approach](#projectsolutionapproach)  
+3. [Business Case](#businesscase)  
+   1. [Management Summary](#managementsummary)
+   2. [Reasons](#reasons)
+   3. [Options](#options)
+   4. [Expected Benefits and Benefit Tolerance](#expected-benefits-and-benefit-tolerance)
+   5. [Expected Negative Side Effects](#expected-negative-side-effects)
+   6. [Timeline](#timeline)
+   7. [Costs](#costs)
+   8. [Investment Calculation](#investmentcalculation)
+   9. [Main Risks](#mainrisks)
+4. [Project Management Team Structure](#projectmanagementteamstructure)  
+5. [Role Description](#roledescription)  
+6. [Quality Management Strategy](#qualitymanagementstrategy)
+   1. [Introduction including Purpose, Goals, and Scope](#introduction-including-purpose-goals-and-scope)
+   2. [Quality Management Procedures](#qualitymanagementprocedures)
+      1. [Quality Planning](#qualityplanning)
+      2. [Quality Control](#qualitycontrol)
+      3. [Quality Assurance](#qualityassurance)
+   3. [Tools and Techniques](#tools-and-techniques)
+   4. [Documentation](#documentation)
+   5. [Reporting](#reporting)
+   6. [Scheduling of Quality Management Activities](#scheduling-of-quality-management-activities)
+   7. [Roles and Responsibilities](#roles-and-responsibilities)  
+7. [Configuration Management Strategy](#configurationmanagementstrategy)  
+   1. [Introduction](#introduction)
+   2. [Configuration Management Procedures](#configurationmanagementprocedures)
+   3. [Processes for Managing Open Issues](#processes-for-managing-open-issues)
+   4. [Techniques and Methods](#techniques-and-methods)
+   5. [Documentation](#documentation)
+   6. [Reporting](#reporting)
+   7. [Scheduling](#scheduling)
+   8. [Roles and Responsibilities](#roles-and-responsibilities)
+   9. [Priority Rating Scale](#priorityratingscale)
+   10. [Severity Rating Scale](#severityratingscale)
+8. [Risk Management Strategy](#riskmanagementstrategy)  
+   1. [Introduction](#introduction)
+   2. [Risk Management Procedures](#riskmanagementprocedures)
+   3. [Tools and Techniques](#tools-and-techniques)
+   4. [Documentation](#documentation)
+   5. [Reporting](#reporting)
+   6. [Scheduling of Risk Management Activities](#scheduling-of-risk-management-activities)
+   7. [Roles and Responsibilities](#roles-and-responsibilities)
+   8. [Rating Scales for Probability and Impact](#ratingscales-for-probability-and-impact)
+   9. [Time Proximity](#timeproximity)
+   10. [Risk Categories](#riskcategories)
+   11. [Risk Treatment Categories](#risktreatmentcategories)
+   12. [Early Warning Indicators](#earlywarningindicators)
+   13. [Risk Tolerances](#risktolerances)
+   14. [Risk Budget and Usage Guidelines](#riskbudget-and-usage-guidelines)
+9. [Communication Management Strategy](#communicationmanagementstrategy)  
+   1. [Introduction](#introduction)
+   2. [Communication Procedures](#communicationprocedures)
+   3. [Techniques and Methods](#techniques-and-methods)
+   4. [Documentation Rules](#documentationrules)
+   5. [Reporting Rules](#reportingrules)
+   6. [Scheduling](#scheduling)
+   7. [Roles and Responsibilities](#roles-and-responsibilities)
+   8. [Stakeholder Analysis](#stakeholderanalysis)
+   9. [Information Requirements of All Involved Parties](#information-requirements-of-all-involved-parties)
+10. [Project Plan](#projectplan)  
+    1. [Planning Description](#planningdescription)
+    2. [Planning Preconditions](#planningpreconditions)
+    3. [External Dependencies](#externaldependencies)
+    4. [Planning Assumptions](#planningassumptions)
+    5. [Involved Experiences](#involvedexperiences)
+    6. [Monitoring and Control](#monitoring-and-control)
+    7. [Budget Planning](#budgetplanning)
+    8. [Tolerance for Scope, Time, and Costs](#tolerance-for-scope-time-and-costs)
+    9. [Product Description including Quality Tolerances](#product-description-including-quality-tolerances)
+    10. [Scheduling](#scheduling)
+11. [Project Control Tools](#projectcontroltools)  
+12. [Appendix](#appendix)
+    1. [Open Issues Register](#openissuesregister)
+    2. [Configuration Item Record](#configurationitemrecord)
+    3. [Product Status Account](#productstatusaccount)
+    4. [Quality Register](#qualityregister)
+    5. [Risk Register](#riskregister)
 
 ---
 
-## <a id="projektdefinition"></a>1. Projektdefinition
+## <a id="projectdefinition"></a>1. Project Definition
 
-### <a id="hintergrund-des-projektes"></a>1.i Hintergrund des Projektes  
+### <a id="background-of-the-project"></a>1.i Background of the Project  
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
@@ -149,7 +149,7 @@ Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolor
 
 Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
 
-### <a id="gewuenschte-ziele-und-ergebnisse"></a>1.ii Gewünschte Ziele und Ergebnisse 
+### <a id="desired-goals-and-results"></a>1.ii Desired Goals and Results 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
@@ -157,129 +157,94 @@ Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolor
 
 Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
 
-### <a id="projektumfang-und-ausschluesse"></a>1.iii Projektumfang und Ausschlüsse  
-### <a id="einschraenkungen-randbedingungen-und-ausnahmen"></a>1.iv Einschränkungen, Randbedingungen und Ausnahmen  
-### <a id="benutzer-und-alle-anderen-bekannten-interessengruppen"></a>1.v Benutzer und alle anderen bekannten Interessengruppen   
-### <a id="schnittstellen"></a>1.vi Schnittstellen  
+### <a id="projectscope-and-exclusions"></a>1.iii Project Scope and Exclusions  
+### <a id="limitations-constraints-and-exceptions"></a>1.iv Limitations, Constraints, and Exceptions  
+### <a id="users-and-all-other-known-stakeholders"></a>1.v Users and all other known Stakeholders   
+### <a id="interfaces"></a>1.vi Interfaces  
 
 ---
 
-## <a id="projektloesungsansatz"></a>2. Projektlösungsansatz  
-Definition der Art und Weise, wie das Projekt die im Business Case ausgewählte Option liefert.
+## <a id="projectsolutionapproach"></a>2. Project Solution Approach  
+Definition of how the project delivers the option selected in the Business Case.
 
 ---
 
-## <a id="business-case"></a>3. Business Case
+## <a id="businesscase"></a>3. Business Case
 
-### <a id="managementzusammenfassung"></a>3.i Managementzusammenfassung  
-### <a id="gruende"></a>3.ii Gründe  
-### <a id="optionen"></a>3.iii Optionen  
-### <a id="erwarteter-nutzen-und-nutzentoleranz"></a>3.iv Erwarteter Nutzen und Nutzentoleranz  
-### <a id="erwartete-negative-nebeneffekte"></a>3.v Erwartete negative Nebeneffekte  
-### <a id="zeitrahmen"></a>3.vi Zeitrahmen  
-### <a id="kosten"></a>3.vii Kosten  
-### <a id="investitionsrechnung"></a>3.viii Investitionsrechnung  
-### <a id="hauptrisiken"></a>3.x Hauptrisiken  
-
----
-
-## <a id="projektmanagementteamstruktur"></a>4. Projektmanagementteamstruktur  
-Beschreibung der Hierarchie des Projektmanagementteams.
+### <a id="managementsummary"></a>3.i Management Summary  
+### <a id="reasons"></a>3.ii Reasons  
+### <a id="options"></a>3.iii Options  
+### <a id="expected-benefits-and-benefit-tolerance"></a>3.iv Expected Benefits and Benefit Tolerance  
+### <a id="expected-negative-side-effects"></a>3.v Expected Negative Side Effects  
+### <a id="timeline"></a>3.vi Timeline  
+### <a id="costs"></a>3.vii Costs  
+### <a id="investmentcalculation"></a>3.viii Investment Calculation  
+### <a id="mainrisks"></a>3.x Main Risks  
 
 ---
 
-## <a id="rollenbeschreibung"></a>5. Rollenbeschreibung  
-Rollenbeschreibung für Teammitglieder und Ressourcen.
+## <a id="projectmanagementteamstructure"></a>4. Project Management Team Structure  
+Description of the hierarchy of the project management team.
 
 ---
 
-## <a id="qualitaetsmanagementstrategie"></a>6. Qualitätsmanagementstrategie
-
-### <a id="einfuehrung-inklusive-zweck-ziele-und-umfang"></a>6.i Einführung inklusive Zweck, Ziele und Umfang  
-### <a id="qualitaetsmanagementverfahren"></a>6.ii Qualitätsmanagementverfahren  
-#### <a id="qualitaetsplanung"></a>6.ii.a Qualitätsplanung
-#### <a id="qualitaetskontrolle"></a>6.ii.b Qualitätskontrolle
-#### <a id="qualitaetssicherung"></a>6.ii.c Qualitätssicherung
-### <a id="tools-und-techniken"></a>6.iii Tools und Techniken  
-### <a id="dokumentation"></a>6.iv Dokumentation  
-### <a id="berichterstattung"></a>6.v Berichterstattung  
-### <a id="zeitplanung-der-qualitaetsmanagementaktivitaeten"></a>6.vi Zeitplanung der Qualitätsmanagementaktivitäten  
-### <a id="rollen-und-verantwortlichkeiten"></a>6.vii Rollen und Verantwortlichkeiten  
+## <a id="roledescription"></a>5. Role Description  
+Role description for team members and resources.
 
 ---
 
-## <a id="konfigurationsmanagementstrategie"></a>7. Konfigurationsmanagementstrategie
+## <a id="qualitymanagementstrategy"></a>6. Quality Management Strategy
 
-### <a id="einfuehrung"></a>7.i Einführung  
-### <a id="verfahren-fuer-das-konfigurationsmanagement"></a>7.ii Verfahren für das Konfigurationsmanagement  
-### <a id="prozesse-zur-steuerung-der-offenen-punkte"></a>7.iii Prozesse zur Steuerung der offenen Punkte  
-### <a id="techniken-und-methoden"></a>7.iv Techniken und Methoden  
-### <a id="dokumentation"></a>7.v Dokumentation  
-### <a id="berichterstattung"></a>7.vi Berichterstattung  
-### <a id="zeitplanung"></a>7.vii Zeitplanung  
-### <a id="rollen-und-verantwortlichkeiten"></a>7.viii Rollen und Verantwortlichkeiten  
-### <a id="bewertungsskala-fuer-prioritaet"></a>7.ix Bewertungsskala für Priorität  
-### <a id="bewertungsskala-fuer-den-schweregrad"></a>7.x Bewertungsskala für den Schweregrad  
-
----
-
-## <a id="risiko-managementstrategie"></a>8. Risiko-Managementstrategie
-
-### <a id="einfuehrung"></a>8.i Einführung  
-### <a id="risiko-managementverfahren"></a>8.ii Risiko-Managementverfahren  
-### <a id="tools-und-techniken"></a>8.iii Tools und Techniken  
-### <a id="dokumentation"></a>8.iv Dokumentation  
-### <a id="berichterstattung"></a>8.v Berichterstattung  
-### <a id="zeitplanung-der-risiko-managementaktivitaeten"></a>8.vi Zeitplanung der Risiko-Managementaktivitäten  
-### <a id="rollen-und-verantwortlichkeiten"></a>8.vii Rollen und Verantwortlichkeiten  
-### <a id="bewertungsskalen-fuer-wahrscheinlichkeit-und-auswirkungen"></a>8.viii Bewertungsskalen für Wahrscheinlichkeit und Auswirkungen  
-### <a id="zeitliche-eintrittsnaehe"></a>8.ix Zeitliche Eintrittsnähe  
-### <a id="risikokategorien"></a>8.x Risikokategorien  
-### <a id="kategorien-der-risikobehandlung"></a>8.xi Kategorien der Risikobehandlung  
-### <a id="fruehwarnindikatoren"></a>8.xii Frühwarnindikatoren  
-### <a id="risikotoleranzen"></a>8.xiii Risikotoleranzen  
-### <a id="risikobudget-und-verwendungsrichtlinien"></a>8.xiv Risikobudget und Verwendungsrichtlinien  
+### <a id="introduction-including-purpose-goals-and-scope"></a>6.i Introduction including Purpose, Goals, and Scope  
+### <a id="qualitymanagementprocedures"></a>6.ii Quality Management Procedures  
+#### <a id="qualityplanning"></a>6.ii.a Quality Planning
+#### <a id="qualitycontrol"></a>6.ii.b Quality Control
+#### <a id="qualityassurance"></a>6.ii.c Quality Assurance
+### <a id="tools-and-techniques"></a>6.iii Tools and Techniques  
+### <a id="documentation"></a>6.iv Documentation  
+### <a id="reporting"></a>6.v Reporting  
+### <a id="scheduling-of-quality-management-activities"></a>6.vi Scheduling of Quality Management Activities  
+### <a id="roles-and-responsibilities"></a>6.vii Roles and Responsibilities  
 
 ---
 
-## <a id="kommunikationsmanagementstrategie"></a>9. Kommunikationsmanagementstrategie
+## <a id="configurationmanagementstrategy"></a>7. Configuration Management Strategy
 
-### <a id="einfuehrung"></a>9.i Einführung  
-### <a id="kommunikationsverfahren"></a>9.ii Kommunikationsverfahren  
-### <a id="techniken-und-methoden"></a>9.iii Techniken und Methoden  
-### <a id="regeln-der-dokumentation"></a>9.iv Regeln der Dokumentation  
-### <a id="regeln-der-berichterstattung"></a>9.v Regeln der Berichterstattung  
-### <a id="zeitplanung"></a>9.vi Zeitplanung  
-### <a id="rollen-und-verantwortlichkeiten"></a>9.vii Rollen und Verantwortlichkeiten  
-### <a id="stakeholderanalyse"></a>9.viii Stakeholderanalyse  
-### <a id="informationsbedarf-aller-beteiligten-parteien"></a>9.ix Informationsbedarf aller beteiligten Parteien  
-
----
-
-## <a id="projektplan"></a>10. Projektplan
-
-### <a id="planungsbeschreibung"></a>10.i Planungsbeschreibung  
-### <a id="planungsvoraussetzungen"></a>10.ii Planungsvoraussetzungen  
-### <a id="externe-abhaengigkeiten"></a>10.iii Externe Abhängigkeiten  
-### <a id="planungsannahmen"></a>10.iv Planungsannahmen  
-### <a id="einbezogene-erfahrungen"></a>10.v Einbezogene Erfahrungen  
-### <a id="ueberwachung-und-steuerung"></a>10.vi Überwachung und Steuerung  
-### <a id="budgetplanung"></a>10.vii Budgetplanung  
-### <a id="toleranzen-in-umfang-zeit-und-kosten"></a>10.viii Toleranzen in Umfang, Zeit und Kosten  
-### <a id="produktbeschreibung-inklusive-qualitaetstoleranzen"></a>10.ix Produktbeschreibung inklusive Qualitätstoleranzen  
-### <a id="zeitplanung"></a>10.x Zeitplanung  
+### <a id="introduction"></a>7.i Introduction  
+### <a id="configurationmanagementprocedures"></a>7.ii Procedures for Configuration Management  
+### <a id="processes-for-managing-open-issues"></a>7.iii Processes for Managing Open Issues  
+### <a id="techniques-and-methods"></a>7.iv Techniques and Methods  
+### <a id="documentation"></a>7.v Documentation  
+### <a id="reporting"></a>7.vi Reporting  
+### <a id="scheduling"></a>7.vii Scheduling  
+### <a id="roles-and-responsibilities"></a>7.viii Roles and Responsibilities  
+### <a id="priorityratingscale"></a>7.ix Priority Rating Scale  
+### <a id="severityratingscale"></a>7.x Severity Rating Scale  
 
 ---
 
-## <a id="projektsteuerungsmittel"></a>11. Projektsteuerungsmittel  
-Beschreibung der Methoden und Werkzeuge, die zur Überwachung des Projektes verwendet werden.
+## <a id="riskmanagementstrategy"></a>8. Risk Management Strategy
+
+### <a id="introduction"></a>8.i Introduction  
+### <a id="riskmanagementprocedures"></a>8.ii Risk Management Procedures  
+### <a id="tools-and-techniques"></a>8.iii Tools and Techniques  
+### <a id="documentation"></a>8.iv Documentation  
+### <a id="reporting"></a>8.v Reporting  
+### <a id="scheduling-of-risk-management-activities"></a>8.vi Scheduling of Risk Management Activities  
+### <a id="roles-and-responsibilities"></a>8.vii Roles and Responsibilities  
+### <a id="ratingscales-for-probability-and-impact"></a>8.viii Rating Scales for Probability and Impact  
+### <a id="timeproximity"></a>8.ix Time Proximity  
+### <a id="riskcategories"></a>8.x Risk Categories  
+### <a id="risktreatmentcategories"></a>8.xi Risk Treatment Categories  
+### <a id="earlywarningindicators"></a>8.xii Early Warning Indicators  
+### <a id="risktolerances"></a>8.xiii Risk Tolerances  
+### <a id="riskbudget-and-usage-guidelines"></a>8.xiv Risk Budget and Usage Guidelines  
 
 ---
 
-## <a id="anhang"></a>12. Anhang
+## <a id="communicationmanagementstrategy"></a>9. Communication Management Strategy
 
-### <a id="register-offener-punkte-issue-register"></a>12.i Register offener Punkte (Issue Register)  
-### <a id="konfigurationsdatensatz-configuration-item-record"></a>12.ii Konfigurationsdatensatz (Configuration Item Record)  
-### <a id="produktstatusauskunft-product-status-account"></a>12.iii Produktstatusauskunft (Product Status Account)  
-### <a id="qualitaetsregister"></a>12.iv Qualitätsregister  
-### <a id="risikoregister"></a>12.v Risikoregister  
+### <a id="introduction"></a>9.i Introduction  
+### <a id="communicationprocedures"></a>9.ii Communication Procedures  
+### <a id="techniques-and-methods"></a>9.iii Techniques and Methods  
+###
