@@ -187,7 +187,7 @@ Options including the zero option (Do Nothing Option).
 ### <a id="investmentcalculation"></a>3.viii Investment Calculation  
 ### <a id="mainrisks"></a>3.x Main Risks  
 
-Establishment of an initial risk register (see A.5) according to the specifications of the risk management strategy (Chapter 8).
+Establishment of an initial risk register (see 12.v) according to the specifications of the risk management strategy (Chapter 8).
 
 ---
 
@@ -248,11 +248,11 @@ Recording, investigation, evaluation, proposing actions, selecting actions. Impl
 ### <a id="techniques-and-methods"></a>7.iv Techniques and Methods  
 ### <a id="documentation"></a>7.v Documentation
 
-Definition of the contents of the issues register (see A.1) and the configuration records (see 12.ii).
+Definition of the contents of the issues register (see 12.i) and the configuration records (see 12.ii).
 
 ### <a id="reporting"></a>7.vi Reporting
 
-Definition of the contents of the issues register (see A.1) and product status report (see 12.iii).
+Definition of the contents of the issues register (see 12.i) and product status report (see 12.iii).
 
 ### <a id="scheduling"></a>7.vii Scheduling
 
@@ -350,7 +350,7 @@ Budget planning for time and cost, considering risks and changes.
 ### <a id="product-description-including-quality-tolerances"></a>10.ix Product Description including Quality Tolerances
 ### <a id="scheduling"></a>10.x Scheduling
 
-- Time planning with visualization:
+**Time planning with visualization:**
 - Gantt chart or bar chart
 - Product structure plan or product flow diagram
 - Activity network plan
@@ -370,7 +370,7 @@ Description of the type and extent of control mechanisms needed between steering
 
 The Issue Register captures and maintains all formally addressed issues that need to be processed. The project manager should review this register regularly.
 
-Composition:
+**Composition:**
 - Issue ID.
 - Type of issue (Change request, Specification deviation, Problem, Concerns, Requests).
 - Date of entry when the issue was reported.
@@ -385,7 +385,7 @@ Composition:
 The Configuration Item Record provides datasets that describe the status, version, variants, and relationships of configuration items.
 The set of information to be maintained is defined in the communication management strategy (see Chapter 9). The complete set of configuration item records is referred to as the Configuration Library.
 
-Composition:
+**Composition:**
 - Project identifier.
 - Configuration item identifier.
 - Current version.
@@ -411,7 +411,7 @@ Composition:
 
 The Product Status Account provides information on the status of products in a project or phase, or in relation to other parameters (e.g., technical phase, etc.).
 
-Composition:
+**Composition:**
 - Scope of the information (e.g., project, phase, technical phase, product type, supplier, etc.).
 - Creation date of the product status account.
 - The status of each product may include the following parameters:
@@ -434,7 +434,7 @@ Composition:
 
 The Quality Register documents all planned and executed quality management activities. This information is used for the phase-end and project-end reports.
 
-Composition:
+**Composition:**
 - Quality control number.
 - Product identification number(s).
 - Product title.
@@ -448,7 +448,7 @@ Composition:
 
 The purpose of the Risk Register is to record and maintain all information regarding the risks of a project.
 
-Composition:
+**Composition:**
 - Risk number.
 - Author.
 - Date of identification.
