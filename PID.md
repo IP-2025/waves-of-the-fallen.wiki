@@ -310,18 +310,18 @@ Thresholds that, when exceeded, trigger an escalation to the next higher managem
 
 The communication management strategy describes the methods, processes, and frequency of information exchange with parties inside and outside the project. It facilitates stakeholder involvement in a controlled and mutually beneficial communication flow.
 
-### <a id="introduction"></a>9.i. Introduction
-### <a id="communicationprocedures"></a>9.ii. Communication Procedures
-### <a id="techniques-and-methods"></a>9.iii. Techniques and Methods
-### <a id="documentationrules"></a>9.iv. Documentation Rules
-### <a id="reportingrules"></a>9.v. Reporting Rules
-### <a id="scheduling"></a>9.vi. Scheduling
-### <a id="roles-and-responsibilities"></a>9.vii. Roles and Responsibilities
-### <a id="stakeholderanalysis"></a>9.viii. Stakeholder Analysis
+### <a id="introduction"></a>9.i Introduction
+### <a id="communicationprocedures"></a>9.ii Communication Procedures
+### <a id="techniques-and-methods"></a>9.iii Techniques and Methods
+### <a id="documentationrules"></a>9.iv Documentation Rules
+### <a id="reportingrules"></a>9.v Reporting Rules
+### <a id="scheduling"></a>9.vi Scheduling
+### <a id="roles-and-responsibilities"></a>9.vii Roles and Responsibilities
+### <a id="stakeholderanalysis"></a>9.viii Stakeholder Analysis
 
 Identification of parties, current stakeholder relationships, targeted stakeholder relationships, interfaces, important information.
 
-### <a id="information-requirements-of-all-involved-parties"></a>9.ix. Information Requirements of All Involved Parties
+### <a id="information-requirements-of-all-involved-parties"></a>9.ix Information Requirements of All Involved Parties
 
 Information from the project, information for the project, information sources, recipients of information, communication intervals, communication methods, and formats.
 
@@ -331,24 +331,24 @@ Information from the project, information for the project, information sources, 
 
 A project plan describes how and when the goals of a project will be achieved. It lists essential products, activities, and resources.
 
-### <a id="planningdescription"></a>10.i. Planning Description
+### <a id="planningdescription"></a>10.i Planning Description
 A brief description of the planning subject and approach.
 
-### <a id="planningpreconditions"></a>10.ii. Planning Preconditions
+### <a id="planningpreconditions"></a>10.ii Planning Preconditions
 
 Conditions that must be met before the implementation of the plan can begin.
 
-### <a id="externaldependencies"></a>10.iii. External Dependencies
-### <a id="planningassumptions"></a>10.iv. Planning Assumptions
-### <a id="involvedexperiences"></a>10.v. Involved Experiences
-### <a id="monitoring-and-control"></a>10.vi. Monitoring and Control
-### <a id="budgetplanning"></a>10.vii. Budget Planning
+### <a id="externaldependencies"></a>10.iii External Dependencies
+### <a id="planningassumptions"></a>10.iv Planning Assumptions
+### <a id="involvedexperiences"></a>10.v Involved Experiences
+### <a id="monitoring-and-control"></a>10.vi Monitoring and Control
+### <a id="budgetplanning"></a>10.vii Budget Planning
 
 Budget planning for time and cost, considering risks and changes.
 
-### <a id="tolerance-for-scope-time-and-costs"></a>10.viii. Tolerance for Scope, Time, and Costs
-### <a id="product-description-including-quality-tolerances"></a>10.ix. Product Description including Quality Tolerances
-### <a id="scheduling"></a>10.x. Scheduling
+### <a id="tolerance-for-scope-time-and-costs"></a>10.viii Tolerance for Scope, Time, and Costs
+### <a id="product-description-including-quality-tolerances"></a>10.ix Product Description including Quality Tolerances
+### <a id="scheduling"></a>10.x Scheduling
 
 - Time planning with visualization:
 - Gantt chart or bar chart
@@ -366,7 +366,7 @@ Description of the type and extent of control mechanisms needed between steering
 
 ## <a id="appendix"></a>12. Appendix
 
-### <a id="openissuesregister"></a>12.i. Open Issues Register
+### <a id="openissuesregister"></a>12.i Open Issues Register
 
 The Issue Register captures and maintains all formally addressed issues that need to be processed. The project manager should review this register regularly.
 
@@ -380,7 +380,7 @@ Composition:
 - Priority (should be reassessed after impact analysis and adjusted if necessary).
 - Urgency (which management level needs to decide on the issue?).
 
-### <a id="configurationitemrecor"></a>12.ii. Configuration Item Record
+### <a id="configurationitemrecord"></a>12.ii Configuration Item Record
 
 The Configuration Item Record provides datasets that describe the status, version, variants, and relationships of configuration items.
 The set of information to be maintained is defined in the communication management strategy (see Chapter 9). The complete set of configuration item records is referred to as the Configuration Library.
@@ -407,7 +407,7 @@ Composition:
 - Relationships to other products.
 - Cross-references.
 
-### <a id="productstatusaccount"></a>12.iii. Product Status Account
+### <a id="productstatusaccount"></a>12.iii Product Status Account
 
 The Product Status Account provides information on the status of products in a project or phase, or in relation to other parameters (e.g., technical phase, etc.).
 
@@ -430,7 +430,7 @@ Composition:
    - List of associated configuration items.
    - List of associated open issues and risks.
 
-### <a id="qualityregister"></a>12.iv. Quality Register
+### <a id="qualityregister"></a>12.iv Quality Register
 
 The Quality Register documents all planned and executed quality management activities. This information is used for the phase-end and project-end reports.
 
@@ -444,7 +444,7 @@ Composition:
 - Results of quality activities.
 - References to quality documentation.
 
-### <a id="riskregisterr"></a>12.v. Risk Register
+### <a id="riskregister"></a>12.v Risk Register
 
 The purpose of the Risk Register is to record and maintain all information regarding the risks of a project.
 
