@@ -52,3 +52,14 @@ HTML - 2
 CSS - 3
 GIMP - 1
 MS Paint - 3
+
+### Bilal
+Java - 4
+C# - 3
+Python - 1
+HTML - 4
+CSS - 3
+Photoshop - 2
+Illustrator - 2
+GIMP - 2
+Audacity - 3
