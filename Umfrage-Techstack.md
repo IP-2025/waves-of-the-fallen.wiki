@@ -13,3 +13,12 @@ Flutter - 4
 Docker - 3
 K8s - 2
 C / C++ - 1
+
+### Paul K
+Java - 4
+C/ C++ - 1
+Python - 2
+HTML - 2
+CSS - 2
+GIMP - 4
+Audacity - 2
