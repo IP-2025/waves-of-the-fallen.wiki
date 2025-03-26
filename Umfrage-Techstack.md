@@ -43,3 +43,12 @@ Premiere - 2
 - C/C++ - 3
 - Docker - 3
 - Kotlin - 2
+
+### Marko
+Java - 4
+C/ C++ - 3
+Python - 1
+HTML - 2
+CSS - 3
+GIMP - 1
+MS Paint - 3
