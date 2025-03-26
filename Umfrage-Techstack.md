@@ -22,3 +22,4 @@ HTML - 2
 CSS - 2
 GIMP - 4
 Audacity - 2
+Gamemaker Studio - 1
