@@ -12,6 +12,7 @@
   - Multiplayer
 * Skizzen zum Spielprinzip 
 * Erste Liste der Issues
+
 Lenny, Marco, Bilal, Raphael, Jack, Onur, Paul D.
 
 2 Schätzungen
