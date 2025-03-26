@@ -2,3 +2,8 @@
 ### Github 1: Paul Durz
 ### Github 2: Manuel Holm
 ### Conventional Commits: Max Fiebertshäuser
+
+## 2025-04-09
+### TeckStack 1:
+### TeckStack 2:
+### Clockify ???:
