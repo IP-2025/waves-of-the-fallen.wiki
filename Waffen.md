@@ -76,6 +76,9 @@ Kann mehrere (Messer) schnell hintereinander werfen
 
 
 # Issue Liste Waffen
+###Schwert:
+Beim Kämpfen wird das Schwert mit einer schwungvollen Bewegung eingesetzt. Es trifft immer nur ein einzelnes Ziel direkt vor dem Charakter. Die Animation zeigt ein kurzes Schwingen des Schwerticons. Durch die moderate Attack Speed sind die Angriffe weder zu langsam noch zu schnell.
+
 ### Kriegshammer:
 Beim Zuschlagen mit dem Kriegshammer werden alle Gegner im direkten Umfeld getroffen. Die Animation zeigt eine kurze Ausholbewegung, bevor der Hammer mit Wucht auf den Boden trifft. Der Einschlagbereich wird als Kreis markiert, alle Gegner darin nehmen Schaden. Der Charakter bleibt von seinem eigenen Angriff unbetroffen. Aufgrund der niedrigen Attack Speed gibt es eine sichtbare Verzögerung zwischen den Angriffen.
 
@@ -87,6 +90,9 @@ Der Charakter spannt den Bogen und schießt einen Pfeil in gerader Linie auf den
 
 ### Armbrust:
 Die Armbrust feuert einen einzelnen, starken Bolzen mit hoher Durchschlagskraft ab. Die Animation zeigt das Spannen und Schießen der Armbrust. Nach jedem Schuss gibt es eine Verzögerung, bevor der nächste Bolzen abgeschossen werden kann. Getroffene Gegner nehmen hohen Schaden, der Bolzen verschwindet beim Aufprall.
+
+###Zauberstab:
+Beim Aktivieren des Zauberstabs leuchtet dieser kurz auf, bevor der Angriff ausgelöst wird. Der Schaden wird an mehreren Gegnern innerhalb eines Bereichs in Reichweite verteilt. Die Animation zeigt das kurze Aufleuchten des Stabs, bevor der Angriff die Gegner trifft. Aufgrund der niedrigen Attack Speed erfolgen die Angriffe mit sichtbarer Verzögerung.
 
 ### Blitzstab:
 Beim Aktivieren des Blitzstabs wird ein Blitzstrahl direkt auf einen Gegner abgefeuert. Der Blitz erscheint sofort und trifft den Gegner direkt. Die Animation zeigt eine kurze Licht- oder Energiebewegung am Stab. Der Blitz verschwindet direkt nach dem Treffer, es gibt keine Flugzeit.
