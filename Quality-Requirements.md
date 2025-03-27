@@ -33,6 +33,8 @@
 - easy and fast lobby creation
 
 ### Flexibility 
-### Performance Efficiency 
+### Performance Efficiency
+---
 ## Quality-Scenarios 
+---
 ## Quality-Tree
