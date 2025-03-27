@@ -80,7 +80,7 @@ Flutter - 2
 HTML - 2
 CSS - 2
 
-### Chris
+### Max
 Java - 4
 Python - 2
 C/C++ - 2
