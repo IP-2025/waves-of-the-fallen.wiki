@@ -25,7 +25,8 @@ Beim Kämpfen wird der Dolchicon nach vorn bewegt.
 Für das Kampf soll der Zauberstab kurz leuchten für einen Angriff und Schaden, an mehreren Gegnern in einen Bereich in Reichweite, verursachen.
 
 ### Bogen:
-![BogenMitPfeil](https://github.com/user-attachments/assets/c73664dc-f729-45f7-a0c6-7b2e2ef9e9be)
+![KleinBogenMitPfeil](https://github.com/user-attachments/assets/0d45566d-80f7-45e2-89da-cb379c590977)
+
 
 
 
