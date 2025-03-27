@@ -2,22 +2,22 @@
 
 ## Szenarios
 
-### Functional 
+### 1. Functionality
 - Feature Completeness: The game must implement all described mechanics (combat, shop system, character upgrades, wave 
 - Correctness: The XP and Gold systems should accurately calculate and reward players based on kills and boss fights.
 - Appropriateness: The game should provide a fun and engaging experience with a clear difficulty progression.
 
-### Compatibility
+### 2. Compatibility
 - The game should run the same on IOS and Android
 
-### Reliability
+### 3. Reliability
 - Game Stability: The game should not crash, even during high enemy density situations.
 
-### Safety
+### 4. Safety
 - Data Integrity: Player progress (XP, Gold, unlocked characters) must be stored securely and not be lost due to bugs or crashes.
 - Cheat Protection: Prevent exploits (e.g., infinite XP or Gold farming).
 
-### Maintainability
+### 5. Maintainability
 - New weapons, enemies, and maps should be easy to integrate.
 - The game should allow updates and patches without breaking existing mechanics.
 
@@ -25,15 +25,15 @@
 - Documentation: ensure efficient maintenance and future development
 - Testability: The code should be structured to allow testing
 
-### Performance 
+### 6. Performance 
 - smooth gameplay without noticible latenzy 
 - scalable 
 
-### Interaction Capabilities
+### 7. Interaction Capabilities
 - easy and fast lobby creation
 
-### Flexibility 
-### Performance Efficiency
+### 8. Flexibility 
+### 9. Performance Efficiency
 ---
 ## Quality-Scenarios 
 ---
