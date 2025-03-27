@@ -11,6 +11,7 @@
 - enemy behavior works correctly
 - Fully integrate all intended character classes and special abilities to allow diverse playstyles
 - progression systems (XP, leveling, unlocks) function properly
+
 **Correctness**: 
 - The XP and Gold systems should accurately calculate and reward players based on kills and boss fights
 - Shop offers correct weapons
@@ -18,6 +19,7 @@
 - Enemy spawn rates and waves trigger as designed
 - Player stats, upgrades, and class perks apply correctly
 - Multiplayer sync ensures consistent game state across clients
+
 **Appropriateness**: 
 - Game mechanics align with the "Vampire Survivors" genre expectations
 - The game should provide a fun and engaging experience with a clear difficulty progression
