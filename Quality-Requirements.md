@@ -28,8 +28,11 @@
 - Controls are intuitive and responsive
 
 ### 2. Compatibility
+**Coexistence**: 
 - The game should run the same on IOS and Android
 - game should function well across different network environments and with various internet speeds (multiplayer)
+
+**Interoperability**: 
 
 ### 3. Reliability
 - **Game Stability**: The game should not crash, even during high enemy density situations.
