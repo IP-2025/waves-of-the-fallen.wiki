@@ -3,9 +3,12 @@
 ## Szenarios
 
 ### 1. Functionality
-- **Feature Completeness**: The game must implement all described mechanics (combat, shop system, character upgrades, waves)
-- **Correctness**: The XP and Gold systems should accurately calculate and reward players based on kills and boss fights
-- **Appropriateness**: The game should provide a fun and engaging experience with a clear difficulty progression
+**Feature Completeness**: 
+- The game must fully implement all core mechanics (combat systems, shop system, player upgrades, wave progression).
+- Fully implement multiplayer features (lobby creation, matchmaking, enemy and XP synchronization).
+- Design all maps and environments to support gameplay mechanics 
+- Integrate boss mechanics with unique tactics and attacks to challenge players
+- Fully integrate all intended character classes and special abilities to allow diverse playstyles
 
 ### 2. Compatibility
 - The game should run the same on IOS and Android
@@ -37,6 +40,7 @@
 - **Learnability**: Gameplay should be intuitive 
 - **Satisfaction**: Gameplay must be enjoyable and engaging (but not too easy)
 - **Efficiency**: players don’t need to take unnecessary steps and can quickly engage with the game
+- Ensure seamless interaction between systems 
 
 ### 8. Flexibility 
 ### 9. Performance Efficiency
