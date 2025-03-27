@@ -71,3 +71,12 @@ GIMP - 2
 - Python - 2
 - Flutter - 1
 - Kotlin - 1
+
+### Chris
+Java - 3
+Python - 4
+C/C++ - 2
+Flutter - 2
+HTML - 2
+CSS - 2
+
