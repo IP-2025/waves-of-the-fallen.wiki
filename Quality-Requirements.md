@@ -161,8 +161,8 @@
 ---
 # Quality-Scenarios 
 ## 1. Performant Enemy Waves
-**Quality Attribute:** Performance (Scalability)
-**Environment:** High enemy count (endgame wave)
+**Quality Attribute:** Performance (Scalability) <br>
+**Environment:** High enemy count (endgame wave) 
 
 - Source: Game system
 - Trigger: The game generates a new wave with 100+ enemies
@@ -171,8 +171,8 @@
 - Response Measure: In 90% of cases, FPS remains above 60 even with the maximum number of enemies
 
 ## 2. Intuitive Shop Navigation
-**Quality Attribute:** Usability (Comprehensibility & Efficiency)
-**Environment:** Player accesses the in-game shop
+**Quality Attribute:** Usability (Comprehensibility & Efficiency) <br>
+**Environment:** Player accesses the in-game shop <br>
 **Source: Player**
 
 - Trigger: The player opens the shop and looks for a new weapon
@@ -181,8 +181,8 @@
 - Response Measure: 95% of players can complete a purchase within 5 seconds without guidance
 
 ## 3. Stable Multiplayer Connection
-**Quality Attribute:** Reliability (Availability)
-**Environment:** Normal network load
+**Quality Attribute:** Reliability (Availability) <br>
+**Environment:** Normal network load <br>
 **Source:** Player
 
 - Trigger: A player joins a multiplayer session
