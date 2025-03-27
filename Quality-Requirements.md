@@ -2,7 +2,7 @@
 
 # ISO 25010
 
-### 1. Functionality
+## 1. Functionality
 **Feature Completeness**: 
 - game must fully implement all core mechanics (combat systems, shop system, player upgrades, wave progression)
 - fully implement multiplayer features (lobby creation, matchmaking, enemy and XP synchronization).
@@ -27,7 +27,7 @@
 - UI elements provide clear and accurate feedback (health, XP, shop options)
 - Controls are intuitive and responsive
 
-### 2. Compatibility
+## 2. Compatibility
 **Coexistence**: 
 - The game should run smoothly on IOS and Android
 - game should function well across different network environments and with various internet speeds (multiplayer)
@@ -36,7 +36,7 @@
 - Multiplayer works across different devices and network conditions
 - Supports various screen resolutions and aspect ratios without UI issues
 
-### 3. Reliability
+## 3. Reliability
 **Game Stability** 
 - game should not crash/freeze or loose performance, even during high enemy density situations or high attack frequency
 - no degradation after long playing sessions
@@ -52,7 +52,7 @@
 - In the case of an error, the game saves data and restores gameplay after 
 - Players can rejoin a match if disconnected (if applicable)
 
-### 4. Safety/Security
+## 4. Safety/Security
 **Data Integrity**
 - Player progress (XP, Gold, unlocked characters) must be stored securely and not be lost due to bugs or crashes
 - Ensures consistent game state across sessions and multiplayer matches
@@ -62,7 +62,7 @@
 - Prevent exploits and data corruption (e.g., infinite XP or Gold farming, speed hacks, damage manipulation)
 - provide validation of key actions (e.g., XP gain, item purchases)
 
-### 5. Maintainability
+## 5. Maintainability
 **Modularity**
 - Codebase structured with clear separation of concerns (e.g., movement, combat, UI, enemies, wave system, multiplayer)
 - New content (eapons, enemies, and maps) should be easy to integrate
@@ -95,7 +95,7 @@
 - Unit tests for ( especially critical) functions (e.g., damage calculation, XP gain)
 - debug mode for quick testing of features
 
-### 6. Performance 
+## 6. Performance 
 **Scalability**
 - game should scale well across different devices and configs (multiplayer) 
 
@@ -118,7 +118,7 @@
 - Supports simultaneous playeractions well
 - all background processes are managed well
 
-### 7. Interaction Capabilities/usability
+## 7. Interaction Capabilities/usability
 **Comprehensibility**
 - Clear UI design (health, XP, shop, abilities)
 - Intuitive controls 
@@ -149,7 +149,7 @@
 - Well-designed UI with consistent fonts, colors, and icons
 - Sound design and music enhancing immersion and gameplay feedback
 
-### 8. Flexibility/Transferability
+## 8. Flexibility/Transferability
 **Installability**
 - Simple and fast installation process 
 - No complex setup required
