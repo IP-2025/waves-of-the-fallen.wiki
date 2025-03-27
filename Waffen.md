@@ -37,8 +37,14 @@ Schießt Pfeile schnell auf den Gegner
 * 8 range
 Hoher Schaden, aber langsames Nachladen
 ## Magier:
-### Blitzstab
+### Zauberstab:
 ![SmallZauberstab](https://github.com/user-attachments/assets/eac8daee-1024-4605-af1f-d751aea2faea)
+* 2 attack speed
+* 2 damage
+* 7 range
+* AOE Damage
+Für das Kampf soll der Zauberstab kurz leuchten für einen Angriff und Schaden, an mehreren Gegnern in einen Bereich in Reichweite, verursachen.
+### Blitzstab
 * 3 attack speed 
 * 5 damage  
 * 6 range
