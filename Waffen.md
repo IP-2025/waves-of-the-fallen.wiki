@@ -18,13 +18,7 @@ Schlägt auf den Boden und Trofft alle Gegner im direkten Umfeld
 * 4 damage  
 * 3 range
 Trifft zwei Gegener gleichzeitig, falls sie nebeneinander stehen.
-### Dolch:
-![Dolch](https://github.com/user-attachments/assets/13fcf992-5508-409c-8133-fba2092aab12)
-* 5 attack speed
-* 5 damage
-* 3 range
-* Single Target
-Beim Kämpfen wird der Dolchicon nach vorn bewegt.  
+
 ## Fernkampf
 ### Bogen:
 ![KleinBogenMitPfeil](https://github.com/user-attachments/assets/0d45566d-80f7-45e2-89da-cb379c590977)
@@ -73,6 +67,8 @@ Heilt alle Verbündeten in einem kleinen Radius
 * 3 range
 Schnelle Angriffe mit kurzer Reichweite
 ### (Wurfmesser):
+![Dolch](https://github.com/user-attachments/assets/32e56241-9059-40d6-8abc-6b030d7c3675)
+
 * 5 attack speed 
 * 4 damage  
 * 6 range
