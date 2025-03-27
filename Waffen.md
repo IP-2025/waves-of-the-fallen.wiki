@@ -19,6 +19,7 @@ Schlägt auf den Boden und Trofft alle Gegner im direkten Umfeld
 * 3 range
 Trifft zwei Gegener gleichzeitig, falls sie nebeneinander stehen.
 ### Dolch:
+![Dolch](https://github.com/user-attachments/assets/13fcf992-5508-409c-8133-fba2092aab12)
 * 5 attack speed
 * 5 damage
 * 3 range
