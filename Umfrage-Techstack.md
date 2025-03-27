@@ -31,8 +31,8 @@ Python - 2
 HTML - 5
 CSS - 5
 JavaScript - 3
-Photoshop - 2
-Illustrator - 2
+Photoshop - 1
+Illustrator - 1
 Premiere - 2
 
 ### Paul D.
