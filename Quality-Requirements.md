@@ -159,6 +159,36 @@
 - Cross-platform compatibility
 
 ---
-## Quality-Scenarios 
+# Quality-Scenarios 
+## 1. Performant Enemy Waves
+**Quality Attribute:** Performance (Scalability)
+**Environment:** High enemy count (endgame wave)
+
+- Source: Game system
+- Trigger: The game generates a new wave with 100+ enemies
+- Artifact: Wave spawning mechanism
+- Reaction: The wave is spawned correctly without the frame rate dropping below 60 FPS
+- Response Measure: In 90% of cases, FPS remains above 60 even with the maximum number of enemies
+
+## 2. Intuitive Shop Navigation
+**Quality Attribute:** Usability (Comprehensibility & Efficiency)
+**Environment:** Player accesses the in-game shop
+**Source: Player**
+
+- Trigger: The player opens the shop and looks for a new weapon
+- Artifact: Shop user interface
+- Reaction: Weapons and prices are clearly displayed, and the purchase process can be completed within a maximum of two clicks
+- Response Measure: 95% of players can complete a purchase within 5 seconds without guidance
+
+## 3. Stable Multiplayer Connection
+**Quality Attribute:** Reliability (Availability)
+**Environment:** Normal network load
+**Source:** Player
+
+- Trigger: A player joins a multiplayer session
+- Artifact: Connection to the multiplayer lobby
+- Reaction: The connection is established within 3 seconds and remains stable throughout the session
+- Response Measure: In 95% of cases, the connection is successful without disconnections or latency spikes over 100ms
+
 ---
-## Quality-Tree
+# Quality-Tree
