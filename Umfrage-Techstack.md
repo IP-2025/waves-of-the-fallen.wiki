@@ -80,3 +80,11 @@ Flutter - 2
 HTML - 2
 CSS - 2
 
+### Chris
+Java - 4
+Python - 2
+C/C++ - 2
+Flutter - 1
+HTML - 2
+CSS - 2
+
