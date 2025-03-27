@@ -173,7 +173,7 @@
 ## 2. Intuitive Shop Navigation
 **Quality Attribute:** Usability (Comprehensibility & Efficiency) <br>
 **Environment:** Player accesses the in-game shop <br>
-**Source: Player**
+**Source:** Player**
 
 - Trigger: The player opens the shop and looks for a new weapon
 - Artifact: Shop user interface
