@@ -31,17 +31,30 @@
 
 ![created_lobby 1](https://github.com/user-attachments/assets/3d5ca76a-d2ed-40b4-b24a-9eb9e112f699)
 
-### Lobby erstellen
+### Lobby beitreten
+
 ![join_lobby 1](https://github.com/user-attachments/assets/f6bfbb52-01c6-4319-9239-50798332b47e)
+
+## im Spiel
 
 ![game 1](https://github.com/user-attachments/assets/82c3d453-bae8-4726-96b9-c94ff31a127f)
 
+## neue Waffe auswählen 
+
 ![new_weapon 1](https://github.com/user-attachments/assets/0c815827-bcce-4e5c-b9a1-9e06b4ad8439)
+
+## Waffe/Stats upgraden
 
 ![upgrade_ingame 1](https://github.com/user-attachments/assets/2ac25e46-bfd5-47c2-9ff9-7ed4d7f780eb)
 
+## Spieler stribt in Runde
+
 ![you_died 1](https://github.com/user-attachments/assets/55a98b5f-bf14-432f-9fb0-a181616ec7b3)
 
+## Endscreen
+
 ![endscreen 1](https://github.com/user-attachments/assets/678e04e7-66da-4544-921a-722b02cf3f72)
+
+### ein Spieler hat bereits die Runde verlassen
 
 ![endscreen_user_left 1](https://github.com/user-attachments/assets/6d6604f0-3d28-4ed4-a5b1-9842f3ac8211)
