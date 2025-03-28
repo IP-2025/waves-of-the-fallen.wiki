@@ -96,3 +96,15 @@ CSS - 2
 - Python - 2
 - Kotlin - 1
 
+### York  
+Node.js - 4
+Python - 1
+Java - 3 
+Angular - 5
+Angular mit Ionic - 5
+Docker - 2
+HTML/CSS - 5
+C / C++ - 1
+Photoshop - 3
+Illustrator - 3
+
