@@ -167,8 +167,8 @@
 - Source: Game system
 - Trigger: The game generates a new wave with 100+ enemies
 - Artifact: Wave spawning mechanism
-- Reaction: The wave is spawned correctly without the frame rate dropping below 60 FPS
-- Response Measure: In 90% of cases, FPS remains above 60 even with the maximum number of enemies
+- Reaction: The wave is spawned correctly without the frame rate dropping
+- Response Measure: In 90% of cases, FPS remains even with the maximum number of enemies
 
 ## 2. Intuitive Shop Navigation
 **Quality Attribute:** Usability (Comprehensibility & Efficiency) <br>
