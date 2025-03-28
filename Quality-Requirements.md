@@ -93,7 +93,6 @@
 **Testability**
 - The code should be structured to allow testing
 - Unit tests for ( especially critical) functions (e.g., damage calculation, XP gain)
-- debug mode for quick testing of features
 
 ## 6. Performance 
 **Scalability**
@@ -101,8 +100,8 @@
 
 **Responsiveness**
 - Gameplay mechanics (movement, attacks, wave spawns) must respond quickly and smoothly
-- gameplay should be smooth without noticible latenzy 
-- player control should be precise
+- Gameplay should be smooth without noticeable latency 
+- Player control should be precise
 - Immediate feedback for actions (attacks, damage, UI interactions)
 - Smooth animations and transitions without noticeable delay
 
@@ -115,7 +114,7 @@
 
 **capacity**
 - Handles high enemy densities without performance loss
-- Supports simultaneous playeractions well
+- Supports simultaneous player actions well
 - all background processes are managed well
 
 ## 7. Interaction Capabilities/usability
@@ -140,12 +139,7 @@
 - players don’t need to take unnecessary steps and can quickly engage with the game
 - Ensure seamless interaction between systems 
 
-**error prevention**
-- ??? Warnings for irreversible actions (e.g., spending resources, quitting a match) ??? 
-- ??? Auto-aim or aim assist options for easier targeting (if applicable) ???
-
 **aesthetics**
-- Visually appealing art style matching the game’s theme
 - Well-designed UI with consistent fonts, colors, and icons
 - Sound design and music enhancing immersion and gameplay feedback
 
@@ -156,7 +150,6 @@
 
 **Interchangeability**
 - Modular design allowing future content updates or expansions without breaking the core game
-- Cross-platform compatibility
 
 ---
 # Quality-Scenarios 
