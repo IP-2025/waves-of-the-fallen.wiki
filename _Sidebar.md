@@ -16,6 +16,7 @@
 - [Multiplayer](https://github.com/IP-2025/waves-of-the-fallen/wiki/Multiplayer)
 - [Charaktere](https://github.com/IP-2025/waves-of-the-fallen/wiki/Charaktere)
 - [Waffen](https://github.com/IP-2025/waves-of-the-fallen/wiki/Waffen)
+- [Skizzen](https://github.com/IP-2025/waves-of-the-fallen/wiki/Skizzen)
 
 ---
 
