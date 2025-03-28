@@ -108,3 +108,12 @@ C / C++ - 1
 Photoshop - 3
 Illustrator - 3
 
+### Ron
+- Java - 4
+- C# - 4
+- Python - 3
+- Godot - 3
+- Gimp - 3
+- Node.js -3
+- Angular - 3
+- Docker - 2
