@@ -335,9 +335,9 @@ Information from the project, information for the project, information sources, 
 A project plan describes how and when the goals of a project will be achieved. It lists essential products, activities, and resources.
 
 ### <a id="fpestimation"></a>10.i Functional Point Estimation
-# Calculation
 
-## Basic FP Weights
+
+#### Basic FP Weights
 
 | Functional Unit          | Simple | Medium | Complex |
 |--------------------------|-----|---------|------|
@@ -347,7 +347,7 @@ A project plan describes how and when the goals of a project will be achieved. I
 | Internal Logic Files (ILF)| 7   | 10      | 15   |
 | External Interface Files (EIF)| 5   | 7       | 10   |
 
-### External Inputs (EI)
+#### External Inputs (EI)
 
 Data that enters the system
 
@@ -363,7 +363,7 @@ Data that enters the system
 
 --- 
 
-### External Outputs (EO)
+#### External Outputs (EO)
 
 Data that the system sends out
 
@@ -377,7 +377,7 @@ Data that the system sends out
 
 --- 
 
-### External Enquired (EQ)
+#### External Enquired (EQ)
 
 External systems or files the software interacts with
 
@@ -392,7 +392,7 @@ External systems or files the software interacts with
 
 --- 
 
-### Internal Logic Files (ILF)
+#### Internal Logic Files (ILF)
 
 Internal data files or databases that are used by the system
 
@@ -407,7 +407,7 @@ Internal data files or databases that are used by the system
 
 --- 
 
-### External Interface Files (EIF)
+#### External Interface Files (EIF)
 
 External data files or databases that are used by the system
 
@@ -416,7 +416,7 @@ External data files or databases that are used by the system
 | Multiplayer Sync (Positions, Events) | EIF | Complex | 10 |
 |**SUM** | | | **10**|
 
-## Sum All FP
+### Sum All FP
 | Functional Unit          | Points |
 |--------------------------|-----|
 | External Inputs (EI)     | 25   |
@@ -426,13 +426,13 @@ External data files or databases that are used by the system
 | External Interface Files (EIF)| 10   |
 | **Result** | **146**   |
 
-## Estimated Time 
+### Estimated Time 
 
 good Industrial Standart 1FP = 5 hours 
 
 $146 * 5·h = 730·h$
 
-## Our State 
+### Our State 
 
 - new Tech Stack 
 - less experience 
@@ -446,7 +446,7 @@ $16h * person * sprint = 16 * 14 * 5 = 1120·h$
 
 A more precise estimation could be made based on tech stack (language, experience)  
 
-
+--- 
 ### <a id="planningdescription"></a>10.i Planning Description
 A brief description of the planning subject and approach.
 
