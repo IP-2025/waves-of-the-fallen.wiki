@@ -21,7 +21,7 @@ Data that enters the system
 | Weapon/Item Selection | EI | Medium | 4 |
 | InGame Character Shop | EI | Medium | 4 |
 | Settings (Sound, Graphics, Language) | EI | Simple | 3 |
-| **SUM** | **21**|
+| **SUM** | | | **21**|
 
 --- 
 
