@@ -17,11 +17,12 @@ Data that enters the system
 | Feature | Category | Complexity | Points (estimated) |
 |---------|----------|------------|--------------------|
 | Player login | EI | Medium | 4 |
+| Account Management (Password reset) | EI | Medium | 4 |
 | Controls (Touch, Movement) | EI | Complex | 6 |
 | Weapon/Item Selection | EI | Medium | 4 |
 | In Game Character Shop | EI | Medium | 4 |
 | Settings (Sound, Graphics, Language) | EI | Simple | 3 |
-| **SUM** | | | **21**|
+| **SUM** | | | **25**|
 
 --- 
 
@@ -81,12 +82,12 @@ External data files or databases that are used by the system
 ## Sum All FP
 | Functional Unit          | Points |
 |--------------------------|-----|
-| External Inputs (EI)     | 21   |
+| External Inputs (EI)     | 25   |
 | External Outputs (EO)    | 19   |
 | External Enquired (EQ)   | 22   |
 | Internal Logic Files (ILF)| 70   |
 | External Interface Files (EIF)| 10   |
-| **Result** | **142**   |
+| **Result** | **146**   |
 
 
 
