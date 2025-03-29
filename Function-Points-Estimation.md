@@ -21,7 +21,7 @@ Data that enters the system
 | Weapon/Item Selection | EI | Medium | 4 |
 | InGame Character Shop | EI | Medium | 4 |
 | Settings (Sound, Graphics, Language) | EI | Simple | 3 |
-| | | SUM | 21|
+| | | **SUM** | **21**|
 
 --- 
 
@@ -35,7 +35,7 @@ Data that the system sends out
 | Players Location | EO | Medium | 5 |
 | Game UI (HP, EXP, Wave, Time) | EO | Medium | 5 |
 | Push Notifications (e.g. Events) | EO | Simple | 4 |
-| | | SUM | 19|
+| | | **SUM** | **19**|
 
 --- 
 
@@ -49,7 +49,7 @@ External systems or files the software interacts with
 | Continue in endless mode | EQ | Medium | 4 |
 | Game history | EQ | Complex | 6 |
 | Character levels | EQ | Complex | 6 |
-| | | SUM | 22|
+| | | **SUM** | **22**|
 
 
 --- 
@@ -65,7 +65,7 @@ Internal data files or databases that are used by the system
 | Character Management (Stats, Level, Upgrades) | ILF | Complex | 15 |
 | Enemy Logic (HP, Behavior, Spawn Rate) | ILF | Complex | 15 |
 | Map Management/Design | ILF | Medium | 10 |
-| | | SUM | 70|
+| | | **SUM** | **70**|
 
 --- 
 
@@ -76,7 +76,7 @@ External data files or databases that are used by the system
 | Feature | Category | Complexity | Points (estimated) |
 |---------|----------|------------|--------------------|
 | Multiplayer Sync (Positions, Events) | EIF | Complex | 10 |
-| | | SUM | 10|
+| | | **SUM** | **10**|
 
 ### Sum All FP
 | Functional Unit          | Points |
@@ -86,8 +86,7 @@ External data files or databases that are used by the system
 | External Enquired (EQ)   | 22   |
 | Internal Logic Files (ILF)| 70   |
 | External Interface Files (EIF)| 10   |
-|--------------------------|-----|
-| Result | 142   |
+| **Result** | **142**   |
 
 
 
