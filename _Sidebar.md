@@ -30,5 +30,11 @@
 
 ---
 
+### Estimation 
+- [Functional Point](https://github.com/IP-2025/waves-of-the-fallen/wiki/Seminare)
+
+
+---
+
 ### Sprints
 - [Sprint 0 Woche 1](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Themen-Sprint-0---Woche-1)
