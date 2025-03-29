@@ -116,17 +116,20 @@ Ron Seifried
    7. [Roles and Responsibilities](#roles-and-responsibilities)
    8. [Stakeholder Analysis](#stakeholderanalysis)
    9. [Information Requirements of All Involved Parties](#information-requirements-of-all-involved-parties)
-10. [Project Plan](#projectplan)  
-    1. [Planning Description](#planningdescription)
-    2. [Planning Preconditions](#planningpreconditions)
-    3. [External Dependencies](#externaldependencies)
-    4. [Planning Assumptions](#planningassumptions)
-    5. [Involved Experiences](#involvedexperiences)
-    6. [Monitoring and Control](#monitoring-and-control)
-    7. [Budget Planning](#budgetplanning)
-    8. [Tolerance for Scope, Time, and Costs](#tolerance-for-scope-time-and-costs)
-    9. [Product Description including Quality Tolerances](#product-description-including-quality-tolerances)
-    10. [Scheduling](#scheduling)
+10. [Project Plan](#projectplan)
+    1. [Functional Point Estimation](#fpestimation)
+    2. [Planning Description](#planningdescription)
+    3. [Planning Preconditions](#planningpreconditions)
+    4. [External Dependencies](#externaldependencies)
+    5. [Planning Assumptions](#planningassumptions)
+    6. [Involved Experiences](#involvedexperiences)
+    7. [Monitoring and Control](#monitoring-and-control)
+    8. [Budget Planning](#budgetplanning)
+    9. [Tolerance for Scope, Time, and Costs](#tolerance-for-scope-time-and-costs)
+    10. [Product Description including Quality Tolerances](#product-description-including-quality-tolerances)
+    11. [Scheduling](#scheduling)
+
+
 11. [Project Control Tools](#projectcontroltools)  
 12. [Appendix](#appendix)
     1. [Open Issues Register](#openissuesregister)
@@ -330,6 +333,119 @@ Information from the project, information for the project, information sources, 
 ## <a id="projectplan"></a>10. Project Plan
 
 A project plan describes how and when the goals of a project will be achieved. It lists essential products, activities, and resources.
+
+### <a id="fpestimation"></a>10.i Functional Point Estimation
+# Calculation
+
+## Basic FP Weights
+
+| Functional Unit          | Simple | Medium | Complex |
+|--------------------------|-----|---------|------|
+| External Inputs (EI)     | 3   | 4       | 6    |
+| External Outputs (EO)    | 4   | 5       | 7    |
+| External Enquired (EQ)   | 3   | 4       | 6    |
+| Internal Logic Files (ILF)| 7   | 10      | 15   |
+| External Interface Files (EIF)| 5   | 7       | 10   |
+
+### External Inputs (EI)
+
+Data that enters the system
+
+| Feature | Category | Complexity | Points (estimated) |
+|---------|----------|------------|--------------------|
+| Player login | EI | Medium | 4 |
+| Account Management (Password reset) | EI | Medium | 4 |
+| Controls (Touch, Movement) | EI | Complex | 6 |
+| Weapon/Item Selection | EI | Medium | 4 |
+| In Game Character Shop | EI | Medium | 4 |
+| Settings (Sound, Graphics, Language) | EI | Simple | 3 |
+| **SUM** | | | **25**|
+
+--- 
+
+### External Outputs (EO)
+
+Data that the system sends out
+
+| Feature | Category | Complexity | Points (estimated) |
+|---------|----------|------------|--------------------|
+| Matchmaking / Lobby Display | EO | Medium | 5 |
+| Players Location | EO | Medium | 5 |
+| Game UI (HP, EXP, Wave, Time) | EO | Medium | 5 |
+| Push Notifications (e.g. Events) | EO | Simple | 4 |
+| **SUM** | | | **19**|
+
+--- 
+
+### External Enquired (EQ)
+
+External systems or files the software interacts with
+
+| Feature | Category | Complexity | Points (estimated) |
+|---------|----------|------------|--------------------|
+| Creating/Joining Multiplayer Lobby | EQ | Complex | 6 |
+| Continue in endless mode | EQ | Medium | 4 |
+| Game history | EQ | Complex | 6 |
+| Character levels | EQ | Complex | 6 |
+| **SUM** | | | **22**|
+
+
+--- 
+
+### Internal Logic Files (ILF)
+
+Internal data files or databases that are used by the system
+
+| Feature | Category | Complexity | Points (estimated) |
+|---------|----------|------------|--------------------|
+| Weapon Control (Attack) | ILF | Complex | 15 |
+| Wave Logic / Enemy Spawn | ILF | Complex | 15 |
+| Character Management (Stats, Level, Upgrades) | ILF | Complex | 15 |
+| Enemy Logic (HP, Behavior, Spawn Rate) | ILF | Complex | 15 |
+| Map Management/Design | ILF | Medium | 10 |
+| **SUM** | | | **70**|
+
+--- 
+
+### External Interface Files (EIF)
+
+External data files or databases that are used by the system
+
+| Feature | Category | Complexity | Points (estimated) |
+|---------|----------|------------|--------------------|
+| Multiplayer Sync (Positions, Events) | EIF | Complex | 10 |
+|**SUM** | | | **10**|
+
+## Sum All FP
+| Functional Unit          | Points |
+|--------------------------|-----|
+| External Inputs (EI)     | 25   |
+| External Outputs (EO)    | 19   |
+| External Enquired (EQ)   | 22   |
+| Internal Logic Files (ILF)| 70   |
+| External Interface Files (EIF)| 10   |
+| **Result** | **146**   |
+
+## Estimated Time 
+
+good Industrial Standart 1FP = 5 hours 
+
+$146 * 5·h = 730·h$
+
+## Our State 
+
+- new Tech Stack 
+- less experience 
+- new Environment
+
+Estimation Rather 1 FP = 8 hours
+
+$146 * 8·h = 1164·h$
+
+$16h * person * sprint = 16 * 14 * 5 = 1120·h$   
+
+A more precise estimation could be made based on tech stack (language, experience)  
+
 
 ### <a id="planningdescription"></a>10.i Planning Description
 A brief description of the planning subject and approach.
