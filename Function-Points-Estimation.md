@@ -89,6 +89,14 @@ External data files or databases that are used by the system
 | External Interface Files (EIF)| 10   |
 | **Result** | **146**   |
 
+## Estimated Time 
+
+good Industrial Standart 1FP = 5 hours 
+
+$146 * 5 hours = 730·hour$
+
+###
+
 
 
 
