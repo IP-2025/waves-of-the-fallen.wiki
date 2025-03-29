@@ -105,7 +105,7 @@ Estimation Rather 1 FP = 8 hours
 
 $146 * 8·h = 1164·h$
 
-$16h * person * sprint = 16 * 14 * 5 = 1120$   
+$16h * person * sprint = 16 * 14 * 5 = 1120·h$   
 
 
 
