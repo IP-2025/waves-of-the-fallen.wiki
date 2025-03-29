@@ -95,17 +95,17 @@ good Industrial Standart 1FP = 5 hours
 
 $146 * 5·h = 730·h$
 
-### Our State 
+## Our State 
 
 - new Tech Stack 
 - less experience 
 - new Environment
 
-Rather 1 FP = 8 hours
+Estimation Rather 1 FP = 8 hours
 
 $146 * 8·h = 1164·h$
 
-$16h person * sprint = 16 * 14 * 5 = 1120$   
+$16h * person * sprint = 16 * 14 * 5 = 1120$   
 
 
 
