@@ -1,5 +1,9 @@
 ### Basics
+
 $F.P = UFP X CAF$
-Where,
+
+Where
+
 $UFP = Unadjusted Functional Point$
+
 $CAF = Complexity Adjustment$
