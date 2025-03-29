@@ -117,3 +117,13 @@ Illustrator - 3
 - Node.js -3
 - Angular - 3
 - Docker - 2
+
+### Lenny
+- Java - 4
+- C/C++ - 3
+- HTML - 2
+- CSS - 2
+- Gimp - 1 
+- unity- 1 
+- JavaScript - 1
+
