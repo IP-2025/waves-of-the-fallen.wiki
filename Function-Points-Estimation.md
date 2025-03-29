@@ -107,6 +107,8 @@ $146 * 8·h = 1164·h$
 
 $16h * person * sprint = 16 * 14 * 5 = 1120·h$   
 
+A more precise estimation could be made based on tech stack (language, experience)  
+
 
 
 
