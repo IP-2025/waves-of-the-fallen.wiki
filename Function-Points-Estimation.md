@@ -16,10 +16,10 @@ Data that enters the system
 
 | Feature | Category | Complexity | Points (estimated) |
 |---------|----------|------------|--------------------|
-| Player login (Email / Guest) | EI | Medium | 4 |
-| Controls (Touch, Movement, Attack) | EI | Complex | 6 |
-| Weapon/Item Selection Before Start | EI | Medium | 4 |
-| In-game Shop (Skins, Items) | EI | Medium | 4 |
+| Player login | EI | Medium | 4 |
+| Controls (Touch, Movement) | EI | Complex | 6 |
+| Weapon/Item Selection | EI | Medium | 4 |
+| InGame Character Shop | EI | Medium | 4 |
 | Settings (Sound, Graphics, Language) | EI | Simple | 3 |
 
 --- 
@@ -31,8 +31,9 @@ Data that the system sends out
 | Feature | Category | Complexity | Points (estimated) |
 |---------|----------|------------|--------------------|
 | Matchmaking / Lobby Display | EO | Medium | 5 |
+| Players Location | EO | Medium | 5 |
 | Game UI (HP, EXP, Wave, Time) | EO | Medium | 5 |
-| Push Notifications (e.g., Events, Friends) | EO | Simple | 3 |
+| Push Notifications (e.g. Events) | EO | Simple | 4 |
 
 --- 
 
@@ -43,6 +44,8 @@ External systems or files the software interacts with
 | Feature | Category | Complexity | Points (estimated) |
 |---------|----------|------------|--------------------|
 | Creating/Joining Multiplayer Lobby | EQ | Complex | 6 |
+| Continue in endless mode | EQ | Medium | 4 |
+| Game history | EQ | Complex | 6 |
 
 --- 
 
@@ -52,6 +55,7 @@ Internal data files or databases that are used by the system
 
 | Feature | Category | Complexity | Points (estimated) |
 |---------|----------|------------|--------------------|
+| Weapon Control (Attack) | ILF | Medium | 10 |
 | Wave Logic / Enemy Spawn | ILF | Complex | 10 |
 | Character Management (Stats, Level, Upgrades) | ILF | Complex | 10 |
 | Enemy Logic (HP, Behavior, Spawn Rate) | ILF | Complex | 10 |
