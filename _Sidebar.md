@@ -31,7 +31,7 @@
 ---
 
 ### Estimation 
-- [Functional Point](https://github.com/IP-2025/waves-of-the-fallen/wiki/Seminare)
+- [Functional Point](https://github.com/IP-2025/waves-of-the-fallen/wiki/_new)
 
 
 ---
