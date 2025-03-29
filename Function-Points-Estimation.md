@@ -2,7 +2,7 @@
 
 ## Basic FP Weights
 
-| Functional Unit          | Low | Average | High |
+| Functional Unit          | Simple | Medium | Complex |
 |--------------------------|-----|---------|------|
 | External Inputs (EI)     | 3   | 4       | 6    |
 | External Outputs (EO)    | 4   | 5       | 7    |
