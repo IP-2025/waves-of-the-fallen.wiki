@@ -1,6 +1,6 @@
 ### Basics
 
-$F.P = UFP X CAF$
+$F.P = UFP * CAF$
 
 Where
 
