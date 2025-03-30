@@ -42,4 +42,4 @@
 ---
 
 ### Communication Management Strategy
-- Communication Management Strategy
+- [Communication Management Strategy](https://github.com/IP-2025/waves-of-the-fallen/wiki/Communication-Management-Strategy)
