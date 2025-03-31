@@ -28,8 +28,8 @@
 ---
 
 ## 🔄 Breakout Discussions  
-| Topic | Participants | Action Items |  
-|--------|--------------|--------------|  
-| [Topic 1] | [Names] | [Next Steps] |  
-| [Topic 2] | [Names] | [Next Steps] |  
+
+### [TOPIC]
+### [TOPIC]
+### [TOPIC]
 
