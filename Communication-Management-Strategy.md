@@ -1,13 +1,13 @@
 # Channels of Communication  
 
 ## Discord  
-The Discord server serves as the primary communication channel, offering both chat and call functionalities.  
-- Team members can join different voice channels for real-time issue resolution.  
-- Various chat rooms are available for discussions on specific topics, ensuring organized and efficient communication.  
+The Discord server serves as the primary communication channel for smaller issues and quick exchanges.
+- Team members can join different voice channels to resolve issues or discuss current topics.
+- Various chat rooms are available for discussions on specific topics, ensuring fast and easy communication.
 
 ## In-Person Lectures  
-- Weekly meetings provide updates on the current sprint and the assignment of tasks to team members.  
-- These sessions are the central point for aligning the team, ensuring clarity on individual responsibilities, and tracking project progress.  
+- Weekly meetings provide updates on the current sprint and assign tasks to team members.  
+- A central exchange point for planning the upcoming sprint and its tasks.  
 
 ---
 
