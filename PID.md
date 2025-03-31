@@ -168,6 +168,27 @@ Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit la
 ## <a id="projectsolutionapproach"></a>2. Project Solution Approach  
 Definition of how the project delivers the option selected in the Business Case.
 
+### 2.1 Techstack
+The project will use a modern, modular tech stack optimized for simplicity and practicality for all team members:
+
+Overview:
+The game will offer both online and offline multiplayer modes.
+In offline mode, one client acts as the host and provides a game instance to other players via IP:Port.
+In online mode, a centralized server acts as the host, providing a headless (no UI) game instance for all clients to connect to.
+
+Godot 4 (GDScript/C#) is the core game engine for both client and server.
+A headless server instance runs the same codebase, handling authoritative game logic, entity synchronization, and player interactions using Godot’s built-in multiplayer API with ENet (UDP).
+GDScript is Godot’s internal scripting language — beginner-friendly and easy to use thanks to its Python-like syntax, making it accessible for all team members.
+
+A Node.js backend with Express serves as the matchmaking server.
+It manages game room creation, matchmaking logic, player statistics, and dynamically assigns clients to available game servers.
+
+A Kubernetes cluster will host all active game server instances, efficiently managing their lifecycle and connections while optimizing for performance and cost.
+
+Git and GitHub will be used for version control and collaborative development, enabling streamlined code management, issue tracking, and team coordination.
+
+
+
 ---
 
 ## <a id="businesscase"></a>3. Business Case
