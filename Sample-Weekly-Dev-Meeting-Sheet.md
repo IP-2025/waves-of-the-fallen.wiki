@@ -1,4 +1,4 @@
-# 📝 Weekly Meeting 
+# Weekly Meeting 
 
 ## 📌 Sprint Overview & Status  (5 Min)
 **Date:** 02.04.2025
