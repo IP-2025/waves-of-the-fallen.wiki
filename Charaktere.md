@@ -1,6 +1,6 @@
 # Charaktere
 
-Konkrete Stats können sich im Laufe der Entwicklung des Spiels durch Balancing verändern.
+Konkrete Stats werden sich im Laufe der Entwicklung des Spiels durch Balancing verändern.
 
 ## Generelles zu Charakteren 
 
@@ -66,3 +66,7 @@ Basiswerte:
 Spezialfähigkeit:
 1. Erhöht die Geschwindigkeit um 20% und den Schadensbonus um 100% (10 Sekunden)
 2. Ignoriert Schaden (5 Sekunden)
+
+## Charakter Skizzen 2D
+
+![charakterskizzen_2_5d](https://github.com/user-attachments/assets/aef48970-a130-413e-8d71-9764c4c082f9)
