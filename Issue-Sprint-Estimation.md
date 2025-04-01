@@ -17,7 +17,7 @@ Mobile-capable Godot project with offline LAN multiplayer and basic gameplay fun
 - Initial UI: Connection screen (enter IP), basic HUD (health, player ID)
 
 **Estimated Time:**  
-Approx. 350–450 total team hours
+Approx. 250–350 total team hours
 
 ---
 
@@ -34,7 +34,7 @@ Fully navigable UI including main menu and an initial online matchmaking system.
 - Manual server start (headless), still outside Kubernetes
 
 **Estimated Time:**  
-Approx. 400–500 total team hours
+Approx. 300–400 total team hours
 
 ---
 
@@ -53,7 +53,7 @@ First fully playable round with enemies, waves, and core combat mechanics.
 - UI: Health bars, wave counter, basic effects (hit, death)
 
 **Estimated Time:**  
-Approx. 450–550 total team hours
+Approx. 350–450 total team hours
 
 ---
 
@@ -70,7 +70,7 @@ Online game server instances are managed automatically with persistent player da
 - UI: Persistent display of stats or end-of-round summary
 
 **Estimated Time:**  
-Approx. 400–500 total team hours
+Approx. 300–400 total team hours
 
 ---
 
@@ -88,12 +88,12 @@ Final improvements, testing, bugfixes and balancing.
 - Code cleanup and performance tuning
 
 **Estimated Time:**  
-Approx. 350–450 total team hours
+Approx. 250–350 total team hours
 
 ---
 
 ## Combined
 
 **Total Estimated Time:**  
-- Min. 1950 hours = Approx. 81 Days
-- Max. 2450 hours = Approx. 102 Days
+- Min. 1450 hours = Approx. 60 Days
+- Max. 1950 hours = Approx. 82 Days
