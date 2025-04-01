@@ -95,5 +95,5 @@ Approx. 350–450 total team hours
 ## Combined
 
 **Total Estimated Time:**  
-Min. 1950 hours = Approx. 81 Days
-Max. 2450 hours = Approx. 102 Days
+- Min. 1950 hours = Approx. 81 Days
+- Max. 2450 hours = Approx. 102 Days
