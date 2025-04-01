@@ -69,4 +69,6 @@ Spezialfähigkeit:
 
 ## Charakter Skizzen 2D
 
+Hier sind die ersten vorläufigen Skizzen zu dem Spieler ohne eine Klasse, als Nahkämpfer und als Fernkämpfer 
+
 ![charakterskizzen_2_5d](https://github.com/user-attachments/assets/aef48970-a130-413e-8d71-9764c4c082f9)
