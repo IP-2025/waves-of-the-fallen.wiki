@@ -32,7 +32,7 @@
 
 ### Estimation 
 - [Functional Point](https://github.com/IP-2025/waves-of-the-fallen/wiki/Function-Points-Estimation)
--[Issues](https://github.com/IP-2025/waves-of-the-fallen/wiki/Issue-Sprint-Estimation)
+- [Issues](https://github.com/IP-2025/waves-of-the-fallen/wiki/Issue-Sprint-Estimation)
 
 
 ---
