@@ -27,14 +27,14 @@ The Discord server serves as the primary communication channel for smaller issue
  
 ## 1. Sprint Overview & Status (5 min)  
 - Review the current sprint's progress.  
-- Identify any blocked tasks or dependencies that need to be addressed.  
+- Identify any blocked tasks or dependencies.  
 
 ## 2. Team Member Updates (1 min per person)  
 Each team member provides a brief update on:  
 - **Current tasks** – What they are working on.  
 - **Dependencies & blockers** – Any challenges or support needed.  
-- **Upcoming tasks** – What’s next on their plate.  
+- **Upcoming tasks** – What’s next on their Tasks.  
 
 ## 3. Breakout Discussions (15 min)  
 - Team members with shared dependencies or specific topics break out into smaller groups.  
-- Focused discussions to resolve issues, align on tasks, and coordinate 
+- Focused discussions to resolve issues, and coordinate 
