@@ -9,6 +9,16 @@ The Discord server serves as the primary communication channel for smaller issue
 - Weekly meetings provide updates on the current sprint and assign tasks to team members.  
 - A central exchange point for planning the upcoming sprint and its tasks.  
 
+## GitHub as Task Communication
+- GitHub Issues serve as the main task documentation to structure, plan, and organize issues and sprints.  
+- To be effective, issues should be clear and well-described.
+
+## Meeting Time
+
+- Wednesday
+  - **08:00 – 11:30**: Seminar / Planning Session  
+  - **11:30 – open end**: Further exchange & collaboration
+
 ---
 
 # Weekly Meeting Structure: 
