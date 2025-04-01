@@ -3,7 +3,7 @@
 ## Discord  
 The Discord server serves as the primary communication channel for smaller issues and quick exchanges.
 - Team members can join different voice channels to resolve issues or discuss current topics.
-- Various chat rooms are available for discussions on specific topics, ensuring fast and easy communication.
+- Chat rooms are available for discussions on specific topics, for fast and easy communication.
 
 ## In-Person Lectures  
 - Weekly meetings provide updates on the current sprint and assign tasks to team members.  
@@ -11,7 +11,8 @@ The Discord server serves as the primary communication channel for smaller issue
 
 ---
 
-# Weekly Meeting Structure:  
+# Weekly Meeting Structure: 
+ 
 
 ## 1. Sprint Overview & Status (5 min)  
 - Review the current sprint's progress.  
