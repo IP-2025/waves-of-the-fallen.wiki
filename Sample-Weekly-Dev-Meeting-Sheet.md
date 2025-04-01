@@ -1,33 +1,34 @@
 # 📝 Weekly Meeting 
 
 ## 📌 Sprint Overview & Status  (5 Min)
-**Date:** [YYYY-MM-DD]  
-**Current Milestone:**
+**Date:** 02.04.2025
+**Current Milestone:** Sprint 0
 
-### 🔹 Blocked Tasks & Dependencies  
-- [List any tasks that are on hold and need discussion]  
+### 🔹 Blocked Tasks & Dependencies
+-  
+
+
+### 📝 Possible seminar for next week
+- 
+
 
 ---
 ## 👥 Team Member Updates (1 Min) 
 
-### 🧑‍💻 [Team Member 1]
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]  
-### 🧑‍💻 [Team Member 1]    
+### Max:
+### Paul:
+### Ron:
+### Gabriele:
+### Chris:
+### Manuel:
+### Lenny:
+### ...
+
+  
 
 ---
 
-## 🔄 Breakout Discussions  
+## 🔄 Breakout Discussions (10 min) 
 
 ### [TOPIC]
 ### [TOPIC]
