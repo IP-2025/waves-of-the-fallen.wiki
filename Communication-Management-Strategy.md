@@ -12,6 +12,7 @@ The Discord server serves as the primary communication channel for smaller issue
 ---
 
 # Weekly Meeting Structure: 
+https://github.com/IP-2025/waves-of-the-fallen/wiki/Sample-Weekly-Dev-Meeting-Sheet
  
 
 ## 1. Sprint Overview & Status (5 min)  
