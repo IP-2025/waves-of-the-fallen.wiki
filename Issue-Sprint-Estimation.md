@@ -21,7 +21,7 @@ Approx. 350–450 total team hours
 
 ---
 
-## Sprint 2 – UI Framework and Online Matchmaking (Prototype)
+## Sprint 2
 
 **MVP Goal:**  
 Fully navigable UI including main menu and an initial online matchmaking system.
@@ -38,7 +38,7 @@ Approx. 400–500 total team hours
 
 ---
 
-## Sprint 3 – Core Gameplay Loop and Combat
+## Sprint 3
 
 **MVP Goal:**  
 First fully playable round with enemies, waves, and core combat mechanics.
@@ -57,7 +57,7 @@ Approx. 450–550 total team hours
 
 ---
 
-## Sprint 4 – Kubernetes Deployment and Progress Tracking
+## Sprint 4
 
 **MVP Goal:**  
 Online game server instances are managed automatically with persistent player data.
@@ -74,7 +74,7 @@ Approx. 400–500 total team hours
 
 ---
 
-## Sprint 5 – Polish, Improvements and QA
+## Sprint 5
 
 **MVP Goal:**  
 Final improvements, testing, bugfixes and balancing.
