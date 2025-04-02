@@ -12,7 +12,7 @@
 * 2 attack speed 
 * 8 damage  
 * 4 range
-* Schlägt auf den Boden und Trofft alle Gegner im direkten Umfeld
+* Schlägt auf den Boden und Trifft alle Gegner im direkten Umfeld
 ### Doppelklingen:
 * 6 attack speed 
 * 4 damage  
