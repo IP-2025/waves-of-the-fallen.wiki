@@ -329,21 +329,46 @@ Thresholds that, when exceeded, trigger an escalation to the next higher managem
 ### <a id="riskbudget-and-usage-guidelines"></a>8.xiv Risk Budget and Usage Guidelines  
 
 ---
+# Channels of Communication  
 
-## <a id="communicationmanagementstrategy"></a>9. Communication Management Strategy
+## Discord  
+The Discord server serves as the primary communication channel for smaller issues and quick exchanges.
+- Team members can join different voice channels to resolve issues or discuss current topics.
+- Chat rooms are available for discussions on specific topics, for fast and easy communication.
 
-The communication management strategy describes the methods, processes, and frequency of information exchange with parties inside and outside the project. It facilitates stakeholder involvement in a controlled and mutually beneficial communication flow.
+## In-Person Lectures  
+- Weekly meetings provide updates on the current sprint and assign tasks to team members.  
+- A central exchange point for planning the upcoming sprint and its tasks.  
 
-### <a id="introduction"></a>9.i Introduction
-### <a id="communicationprocedures"></a>9.ii Communication Procedures
-### <a id="techniques-and-methods"></a>9.iii Techniques and Methods
-### <a id="documentationrules"></a>9.iv Documentation Rules
-### <a id="reportingrules"></a>9.v Reporting Rules
-### <a id="scheduling"></a>9.vi Scheduling
-### <a id="roles-and-responsibilities"></a>9.vii Roles and Responsibilities
-### <a id="stakeholderanalysis"></a>9.viii Stakeholder Analysis
+## GitHub as Task Communication
+- GitHub Issues serve as the main task documentation to structure, plan, and organize issues and sprints.  
+- To be effective, issues should be clear and well-described.
 
-Identification of parties, current stakeholder relationships, targeted stakeholder relationships, interfaces, important information.
+## Meeting Time
+
+- Wednesday
+  - **08:00 – 11:30**: Seminar / Planning Session  
+  - **11:30 – open end**: Further exchange & collaboration
+
+---
+
+# Weekly Meeting Structure: 
+
+[Weekly Meeting Sample](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sample-Weekly-Dev-Meeting-Sheet)
+ 
+## 1. Sprint Overview & Status (5 min)  
+- Review the current sprint's progress.  
+- Identify any blocked tasks or dependencies.  
+
+## 2. Team Member Updates (1 min per person)  
+Each team member provides a brief update on:  
+- **Current tasks** – What they are working on.  
+- **Dependencies & blockers** – Any challenges or support needed.  
+- **Upcoming tasks** – What’s next on their Tasks.  
+
+## 3. Breakout Discussions (15 min)  
+- Team members with shared dependencies or specific topics break out into smaller groups.  
+- Focused discussions to resolve issues, and coordinate 
 
 ### <a id="information-requirements-of-all-involved-parties"></a>9.ix Information Requirements of All Involved Parties
 
