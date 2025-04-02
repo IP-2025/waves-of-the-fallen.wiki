@@ -73,7 +73,7 @@ Ron Seifried
 
 
 
-   1. [Introduction including Purpose, Goals, and Scope](#introduction-including-purpose-goals-and-scope)
+   1. [Quality Requirements](#qualityRequirements)
    2. [Quality Management Procedures](#qualitymanagementprocedures)
       1. [Quality Planning](#qualityplanning)
       2. [Quality Control](#qualitycontrol)
@@ -231,7 +231,7 @@ Role description for team members and resources.
 ---
 
 ## <a id="qualitymanagementstrategy"></a>6. Quality Management
-
+### <a id="qualityReqirements"></a>6.i Quality Requirements  
 # ISO 25010
 
 ## 1. Functionality
@@ -427,7 +427,7 @@ Role description for team members and resources.
 
 The quality management strategy defines the quality techniques and standards to be used and specifies the responsibilities regarding quality.
 
-### <a id="introduction-including-purpose-goals-and-scope"></a>6.i Introduction including Purpose, Goals, and Scope  
+
 ### <a id="qualitymanagementprocedures"></a>6.ii Quality Management Procedures  
 #### <a id="qualityplanning"></a>6.ii.a Quality Planning
 #### <a id="qualitycontrol"></a>6.ii.b Quality Control
