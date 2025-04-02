@@ -15,16 +15,23 @@
 ---
 ## 👥 Team Member Updates (1 Min) 
 
-### Max:
-### Paul:
-### Ron:
-### Gabriele:
-### Chris:
-### Manuel:
-### Lenny:
-### ...
+### Raphael Haschka
+### Paul Kaufmann
+### Marko Piplica
+### Gabriele Cota
+### Paul Durz
+### Chris Rappold
+### Manuel Holm
+### Bilal Ibrahim
+### Jack Xie
+### Max Friebertshaeuser
+### York Koch
+### Benedikt Lang
+### Lenny Wilkens
+### Onur Özdemir
+### Ron Seifried
 
-  
+
 
 ---
 
