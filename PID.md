@@ -69,7 +69,10 @@ Ron Seifried
    9. [Main Risks](#mainrisks)
 4. [Project Management Team Structure](#projectmanagementteamstructure)  
 5. [Role Description](#roledescription)  
-6. [Quality Management Strategy](#qualitymanagementstrategy)
+6. [Quality Management](#qualitymanagementstrategy)
+
+
+
    1. [Introduction including Purpose, Goals, and Scope](#introduction-including-purpose-goals-and-scope)
    2. [Quality Management Procedures](#qualitymanagementprocedures)
       1. [Quality Planning](#qualityplanning)
