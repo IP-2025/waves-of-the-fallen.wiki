@@ -9,7 +9,8 @@
 
 
 ### 📝 Possible seminar for next week
-- 
+- GODOT 
+- Implementation Language (GDScript/C#)
 
 
 ---
