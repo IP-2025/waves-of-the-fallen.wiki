@@ -39,6 +39,7 @@
 
 ### Sprints
 - [Sprint 0 Woche 1](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Themen-Sprint-0---Woche-1)
+- [Sprint 1 Woche 1](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sprint-1-Week-1)
 
 ---
 
