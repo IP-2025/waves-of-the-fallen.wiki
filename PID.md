@@ -231,7 +231,7 @@ Role description for team members and resources.
 ---
 
 ## <a id="qualitymanagementstrategy"></a>6. Quality Management
-### <a id="qualityReqirements"></a>6.i Quality Requirements  
+### <a id="qualityRequirements"></a>6.i Quality Requirements  
 # ISO 25010
 
 ## 1. Functionality
