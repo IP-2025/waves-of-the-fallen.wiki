@@ -39,7 +39,7 @@
 * 7 range
 * AOE Damage
 * Für den Kampf soll der Zauberstab kurz leuchten für einen Angriff und Schaden, an mehreren Gegnern in einen Bereich in Reichweite, verursachen.
-### Blitzstab
+### (Blitzstab)
 * 3 attack speed 
 * 5 damage  
 * 6 range
@@ -66,7 +66,7 @@
 * 5 damage  
 * 3 range
 * Schnelle Angriffe mit kurzer Reichweite
-### (Wurfmesser):
+### Wurfmesser:
 ![Dolch](https://github.com/user-attachments/assets/32e56241-9059-40d6-8abc-6b030d7c3675)
 
 * 5 attack speed 
