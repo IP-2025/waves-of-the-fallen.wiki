@@ -127,3 +127,11 @@ Illustrator - 3
 - unity- 1 
 - JavaScript - 1
 
+###Onur
+
+- Java - 4 
+- Python - 2 
+- C/C++ - 2 
+- JavaScript - 2
+- HTML - 3 
+- CSS - 3
