@@ -5,7 +5,7 @@
 - [Issue and Kanban Board](https://github.com/IP-2025/ip2-2025/wiki/Issue-and-Kanban-Board)
 - [Timetracking](https://github.com/IP-2025/ip2-2025/wiki/Timetracking)  
 - [How to Markdown](https://github.com/IP-2025/ip2-2025/wiki/How-to-Markdown)
-- [Godot Installation](https://github.com/IP-2025/waves-of-the-fallen/wiki/Godot-requirements-and-installation)
+- [Godot Installation](https://github.com/IP-2025/waves-of-the-fallen/wiki/Godot-C%23-requirements-and-installation)
 
 ---
 
