@@ -165,6 +165,66 @@ Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit la
 ### <a id="limitations-constraints-and-exceptions"></a>1.iv Limitations, Constraints, and Exceptions  
 ### <a id="users-and-all-other-known-stakeholders"></a>1.v Users and all other known Stakeholders   
 ### <a id="interfaces"></a>1.vi Interfaces  
+Mainmenu
+
+![Homescreen 1](https://github.com/user-attachments/assets/22e8cd8b-b009-461e-96f8-89cbc87457be)
+
+Charactermenu
+Character which can be upgegraded
+
+![Character_menu_unlock 1](https://github.com/user-attachments/assets/e3dad1df-1191-499c-a1f1-3d6592b090da)
+
+Character which need to be unlocked
+
+![Character_menu_upgrade 1](https://github.com/user-attachments/assets/5fdd233f-7300-4131-8b9c-63d68d268f03)
+
+choose gamemode
+
+![choose_team 1](https://github.com/user-attachments/assets/57f897dc-cc04-484f-b83d-3b410a771b2d)
+
+select a map
+
+![select_map 1](https://github.com/user-attachments/assets/a14d4f36-1e03-451e-a240-5a3cf0d73712)
+
+select a character for game
+
+![Character selection](https://github.com/user-attachments/assets/7f9274d0-7f07-454c-89a2-0f8430942369)
+
+play with friends (via Lobby code) 
+
+![play_with_friends 1](https://github.com/user-attachments/assets/3c302c19-19b5-40ba-889f-259a8cd256c2)
+
+create lobby
+
+![created_lobby 1](https://github.com/user-attachments/assets/3d5ca76a-d2ed-40b4-b24a-9eb9e112f699)
+
+join lobby
+
+![join_lobby 1](https://github.com/user-attachments/assets/f6bfbb52-01c6-4319-9239-50798332b47e)
+
+in game 
+
+![game 1](https://github.com/user-attachments/assets/82c3d453-bae8-4726-96b9-c94ff31a127f)
+
+choose a new weapon
+
+![new_weapon 1](https://github.com/user-attachments/assets/0c815827-bcce-4e5c-b9a1-9e06b4ad8439)
+
+upgrade weapon/stat
+
+![upgrade_ingame 1](https://github.com/user-attachments/assets/2ac25e46-bfd5-47c2-9ff9-7ed4d7f780eb)
+
+one player dies 
+
+![you_died 1](https://github.com/user-attachments/assets/55a98b5f-bf14-432f-9fb0-a181616ec7b3)
+
+endscreen
+
+![endscreen 1](https://github.com/user-attachments/assets/678e04e7-66da-4544-921a-722b02cf3f72)
+
+one player already left
+
+![endscreen_user_left 1](https://github.com/user-attachments/assets/6d6604f0-3d28-4ed4-a5b1-9842f3ac8211)
 
 ---
 
