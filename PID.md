@@ -167,7 +167,12 @@ Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit la
 ### <a id="interfaces"></a>1.vi Interfaces  
 Mainmenu
 
-![Homescreen 1](https://github.com/user-attachments/assets/22e8cd8b-b009-461e-96f8-89cbc87457be)
+![Homescreen V2](https://github.com/user-attachments/assets/a66f05c1-fcf9-4ce7-80d3-16f8e9667e7a)
+
+Settings
+
+![settings](https://github.com/user-attachments/assets/1b2faa85-1e34-4bb6-ae5a-c982f1361a3e)
+
 
 Charactermenu
 Character which can be upgegraded
