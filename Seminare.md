@@ -4,6 +4,6 @@
 - **Conventional Commits**: Max Fiebertshäuser
 
 ## 2025-04-09
-- **TeckStack 1**:
+- **TeckStack 1**: Benedikt Lang
 - **TeckStack 2**:
 - **Clockify ???**:
