@@ -2,6 +2,7 @@
 
 Stats will likely be changed throughout the development process, because of balancing.
 
+
 ## General information 
 
 * The Character is selected before the game and you cannot switch to other owned characters 
@@ -16,6 +17,7 @@ Stats will likely be changed throughout the development process, because of bala
 * In singleplayer when the character dies, the game will end 
 * In multiplayer when the character dies, they will respawn in the next wave, unless every character dies, because then the game will end 
 
+
 ## Melee: 
 ### Base Stats: 
 * Health Points: 10 
@@ -27,6 +29,7 @@ Stats will likely be changed throughout the development process, because of bala
 1. Heals themselves (10% Health Points each sec for 10 secs) 
 2. Boosts Damage and Attackspeed 50% (10 secs)  
 
+
 ## Ranger: 
 ### Base Stats: 
 * Health Points: 5 
@@ -37,6 +40,7 @@ Stats will likely be changed throughout the development process, because of bala
 ### Special Ability: 
 1. Boosts Attackspeed 100% (10 secs) 
 2. Shoots an arrow in the direction of the highest health enemy (Damage based on 300% of Damage Up) 
+
  
 ## Mage: 
 ### Base Stats: 
@@ -49,6 +53,7 @@ Stats will likely be changed throughout the development process, because of bala
 1. Fires a lightning bolt on every enemy in a Range of 10 Character-widths (Damage based on 100% of Damage Up) 
 2. Fires a Fireball on the highest health enemy, which explodes on impact (Damage based on 200% of Damage Up, Explosionradius 3 Character-widths) 
 
+
 ## Healer: 
 ### Base Stats: 
 * Health Points: 8 
@@ -59,6 +64,7 @@ Stats will likely be changed throughout the development process, because of bala
 ### Special Ability: 
 1. Heals all allies (Healing based on 100% of Health Poins, Range 5 Character-widths) 
 2. Boosts Damage Up of all allies 50% (10 secs) 
+
  
 ## Assassine: 
 ### Base Stats: 
