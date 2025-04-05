@@ -106,10 +106,10 @@ Heilt den Charakter oder, falls ein Verb체ndeter in Reichweite ist, diesen Verb�
 ### Medizinbeutel:
 Heilt den Charakter oder, falls ein Verb체ndeter in Reichweite ist, diesen Verb체ndeten. In beiden F채llen wird ein Heilkreis um den anvisierten Charakter gezeichnet. Der Medizinbeutel wird w채hrend der Aktion leicht gesch체ttelt. Ist die Lebensanzeige eines Verb체ndeten bei 0, so wird dieser nicht mehr anvisiert.
 
-### Kurzschwert:
+### Dolch:
 Greift einen Gegner mehrmals an. Der verursachte Schaden wird nicht summiert angezeigt. Die Animation des Kurzschwerts zeigt einen Stichangriff.
 
-### Wurfmesser:
+### Wurfmesser(kunai):
 Wurfmesser verschwinden bei der Aktion aus der Hand des Charakters. Sie fliegen auf Gegner zu, verschwinden beim Aufprall und verursachen Schaden. Nach der Aktion respawnen die Wurfmesser in der Hand des Charakters.
 
 
