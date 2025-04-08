@@ -30,30 +30,13 @@ This endpoint is used to check the health status of the application. It checks t
 }
 ```
 
-Example Request:
-```bash
-GET /api/v1/healthz
-```
-Example Response (Success):
-```json
-{
-  "status": "ok"
-}
-```
-Example Response (Failure):
-```json
-{
-  "status": "error",
-  "message": "Database is not healthy"
-}
-```
+---
 
 ### Authentication Endpoints
 #### POST `/api/v1/auth/login`
 This endpoint allows users to log in by providing their username and password.
 
 Request Body:
-
 ```json
 {
   "username": "string",
@@ -70,21 +53,6 @@ Response:
 ```json
 {
   "message": "Login successful for username"
-}
-```
-Example Request:
-```bash
-POST /api/v1/auth/login
-Content-Type: application/json
-{
-  "username": "john_doe",
-  "password": "secretpassword"
-}
-```
-Example Response (Success):
-```json
-{
-  "message": "Login successful for john_doe"
 }
 ```
 
@@ -108,20 +76,5 @@ Response:
 ```json
 {
   "message": "User username registered"
-}
-```
-Example Request:
-```bash
-POST /api/v1/auth/register
-Content-Type: application/json
-{
-  "username": "john_doe",
-  "password": "newpassword"
-}
-```
-Example Response (Success):
-```json
-{
-  "message": "User john_doe registered"
 }
 ```
