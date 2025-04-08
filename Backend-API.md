@@ -20,8 +20,8 @@ This endpoint is used to check the health status of the application. It checks t
 {
   "status": "ok"
 }
-
-- 500 Internal Server Error: The system or database is not healthy.
+```
+- **500 Internal Server Error**: The system or database is not healthy.
 ```json
 
 {
@@ -60,12 +60,12 @@ Request Body:
   "password": "string"
 }
 ```
-- username: The username of the user.
+- **username**: The username of the user.
 
-- password: The password of the user.
+- **password**: The password of the user.
 
 Response:
-200 OK: Login was successful.
+**200 OK**: Login was successful.
 
 ```json
 {
@@ -91,7 +91,6 @@ Example Response (Success):
 This endpoint allows new users to register by providing a username and password.
 
 Request Body:
-
 ```json
 {
   "username": "string",
@@ -103,7 +102,7 @@ Request Body:
 
 Response:
 
-201 Created: User was successfully registered.
+**201 Created**: User was successfully registered.
 
 ```json
 {
