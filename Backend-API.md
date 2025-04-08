@@ -7,6 +7,8 @@ This document describes the REST API available for the system.
 The base URL for all endpoints is:
 `/api/v1`
 
+---
+
 ### Health Check Endpoint
 
 #### `GET /api/v1/healthz`
