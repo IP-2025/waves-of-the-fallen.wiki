@@ -28,7 +28,7 @@
 #### Backend
 - [Docker](https://github.com/IP-2025/waves-of-the-fallen/wiki/Docker)
 - [Testcontainers](https://github.com/IP-2025/waves-of-the-fallen/wiki/Testcontainers)
-- [API](https://github.com/IP-2025/waves-of-the-fallen/wiki/Backend-API)
+- [API](https://github.com/IP-2025/waves-of-the-fallen/wiki/API-Documentation)
 
 #### Godot Game
 
