@@ -1,54 +1,54 @@
 # High-Level Design
 
-## Allgemeines
+## General
 
-- **Gold** = übergreifende Währung für Charakter Upgrades
-- **XP** = Währung innerhalb eines Spiels
+- **Gold** = overarching currency for character upgrades
+- **XP** = currency within a game
 
-Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt schwerer werden. Alle 3 Wellen gelangt der Spieler in den Shop.
+The game consists of multiple waves that become more difficult as the game progresses. Every 3 waves, the player enters the shop.
 
-***Kursiv = Optionale Features (abhängig von der verfügbaren Zeit)***
+***Italic = Optional features (depending on available time)***
 
 &nbsp;
 
 ---
 
-## Gegner
+## Enemies
 
-### Bewegung / Verhalten:
+### Movement / Behavior:
 
-- Laufen direkt auf den Spieler zu, ohne komplexes Pathfinding.
-- In höheren Wellen steigt der Schwierigkeitsgrad → Gegner haben mehr Leben, sind schneller etc.
-- Verschiedenes Movement je Gegnertyp.
+- Run directly towards the player without complex pathfinding.
+- In higher waves, the difficulty increases → enemies have more health, are faster, etc.
+- Different movement per enemy type.
 
-### Angriffstypen:
+### Attack Types:
 
-- Primär Nahkampf (Schlagen, Beißen, Rammen etc.)
-- Später auch Fernkampf (Pfeile, Magie, Projektile)
-- Spezialgegner/Bosse mit besonderen Attacken:
-  - Explosionsangriffen / Area Damage
-  - Spawnen von zusätzlichen Gegnern um sich herum
-  - Sprungangriffe nach vorne
-  - Erhöhte Angriffsgeschwindigkeit etc.
-- Spezialgegner/Bosse haben ein einzigartiges Design zur klaren Unterscheidung.
-- *Verschiedene Ranges (z. B. Gegner, die am Rand stehen und eine "Base" um sich haben).*
+- Primarily melee (punching, biting, ramming, etc.)
+- Later also ranged (arrows, magic, projectiles)
+- Special enemies/bosses with unique attacks:
+  - Explosion attacks / area damage
+  - Spawning additional enemies around themselves
+  - Jump attacks forward
+  - Increased attack speed, etc.
+- Special enemies/bosses have a unique design for clear distinction.
+- *Different ranges (e.g., enemies standing at the edge with a “base” around them).*
 
-### Eigenschaften:
+### Attributes:
 
-- Unterschiedliche Lebenspunkte, Schadenswerte, Angriffsgeschwindigkeiten, Bewegungsgeschwindigkeiten und Special Attacks
-- Spezialgegner/Bosse mit besonderen Fähigkeiten wie Schild oder Heilung anderer Gegner
-- **Spawnrate variiert je nach aktueller Gegneranzahl:**
-  - Wenige Gegner → erhöhte Spawnrate
-  - Viele Gegner → reduzierte Spawnrate
+- Varying health points, damage values, attack speeds, movement speeds, and special attacks
+- Special enemies/bosses with special abilities like shields or healing other enemies
+- **Spawn rate varies depending on current enemy count:**
+  - Few enemies → increased spawn rate
+  - Many enemies → reduced spawn rate
 
-### Belohnungen:
+### Rewards:
 
-- Spieler erhält **XP pro Kill**, schwerere Gegner geben mehr XP
-- *Seltene Spezial-Items können bei schwierigen Gegnern droppen:*
+- Player receives **XP per kill**, tougher enemies grant more XP
+- *Rare special items can drop from tough enemies:*
   - ***Nuke***
-  - ***Doppelte Punkte***
-  - ***Temporäre Buffs (z. B. durch Tränke)***
-- *Spezialitems bleiben bis zum Ende der Welle liegen*
+  - ***Double points***
+  - ***Temporary buffs (e.g., from potions)***
+- *Special items remain on the ground until the end of the wave*
 
 &nbsp;
 
@@ -56,26 +56,26 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ## Player
 
-### Inventar:
+### Inventory:
 
-- Während der Wellen stehen stets alle Waffenslots zur Verfügung
+- All weapon slots are always available during waves
 
 ### Level:
 
-- Spieler startet immer bei Welle 1.
-- Kein übergreifendes Leveln zwischen Spielen (außer Gold für Charakter-Upgrades)
+- Player always starts at wave 1.
+- No overarching leveling between games (except gold for character upgrades)
 
-### Basiswerte:
+### Base Stats:
 
-- **Leben**: Startwert von 100 HP, kann durch Stats erhöht werden
-- **Geschwindigkeit und andere Stats** können durch XP im Shop oder Gold im Charakter-Hauptmenü verbessert werden
-- **Stats und Upgrades sind für jeden Charakter individuell**
+- **Health**: Starting value of 100 HP, can be increased via stats
+- **Speed and other stats** can be improved via XP in the shop or gold in the character main menu
+- **Stats and upgrades are individual per character**
 
-### *Spezialfähigkeiten:*
+### *Special Abilities:*
 
-- *Einige Charaktere besitzen Spezialfähigkeiten (z. B. Heilung, Explosionen, Schutzschild)*
-- *Spezialfähigkeit kann einmal pro **Runde** (zwischen Shop-Besuchen) eingesetzt werden*
-- *Nach jedem Shop-Besuch wird sie erneut aufgeladen*
+- *Some characters have special abilities (e.g., healing, explosions, shield)*
+- *Special ability can be used once per **round** (between shop visits)*
+- *It is recharged after each shop visit*
 
 &nbsp;
 
@@ -83,48 +83,48 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ## Shop System
 
-### Wie bekommt man neue Waffen?
+### How to get new weapons?
 
-- Siehe **Kaufmöglichkeiten**
+- See **Purchase Options**
 
-### Wie verbessert man Stats und Waffen?
+### How to upgrade stats and weapons?
 
-- Siehe **Kaufmöglichkeiten**
+- See **Purchase Options**
 
-### Zugriff:
+### Access:
 
-- Nach einem erfolgreichen Bosskampf gelangt man automatisch in den Shop
-- **Singleplayer:** Shop schließt nach **1 Minute** automatisch oder jederzeit durch Button
-- **Waffenauswahl:** 10 Sek. Zeit, sonst zufällige Auswahl
+- After a successful boss fight, the player automatically enters the shop
+- **Singleplayer:** Shop closes automatically after **1 minute** or anytime via button
+- **Weapon selection:** 10 sec time limit, otherwise random selection
 
-### Währung:
+### Currency:
 
-- **Nur In-Game-Währung (XP/Gold), kein Echtgeld**
-- XP durch Kills und spezielle Drops verdient
-- **Multiplayer:** XP ist spielerindividuell und nicht übertragbar
-- XP wird pro Kill verdient, Bosse geben nach jeder 3. Welle Gold
+- **Only in-game currency (XP/Gold), no real money**
+- XP earned through kills and special drops
+- **Multiplayer:** XP is player-specific and non-transferable
+- XP is earned per kill, bosses grant gold every 3rd wave
 
-### Kaufmöglichkeiten:
+### Purchase Options:
 
-- Stats und Waffen-Upgrades sind **limitiert**
-- Alle Charaktere haben Zugriff auf dieselben Käufe, aber bestimmte Klassen erhalten **spezifische Vorteile** (z. B. Bogenschütze +5 Reichweite, +10 Schussgeschwindigkeit)
-- Nach jedem Boss erscheinen **zwei Menüs mit je 3 Items**:
-  1. **Neue Waffe auswählen** (eine muss gewählt werden)
-  2. **Stats/Waffe verbessern** (null oder eine Auswahl, erneutes "Würfeln" möglich)
-  - **Neue Waffen sind kostenlos, Upgrades kosten XP** (steigende Kosten pro Stufe)
+- Stats and weapon upgrades are **limited**
+- All characters have access to the same purchases, but specific classes receive **specific advantages** (e.g., archer +5 range, +10 shot speed)
+- After each boss, **two menus with 3 items each** appear:
+  1. **Choose new weapon** (one must be chosen)
+  2. **Upgrade stats/weapon** (zero or one choice, reroll possible)
+  - **New weapons are free, upgrades cost XP** (increasing cost per level)
 
 &nbsp;
 
 ---
 
-## Charaktere
+## Characters
 
-- Unterschiedliche Charaktere mit individuellen Stärken/Schwächen
-- Manche haben mehr Leben, andere mehr Angriffskraft, schnellere Bewegung etc.
-- **Charakter wird im Startmenü gewählt und bleibt bis zum Ende**
-- Zu Beginn nur **ein Charakter verfügbar**, weitere mit **Gold** freischaltbar
-- **Gold wird pro Spiel gesammelt**, Charakter-Upgrades nur nach Erreichen des Endlos-Modus verfügbar
-- Charakter-Stats können mit Gold im Menü gelevelt werden
+- Different characters with individual strengths/weaknesses
+- Some have more health, others more attack power, faster movement, etc.
+- **Character is selected in the start menu and remains until the end**
+- At the beginning only **one character available**, others unlockable with **gold**
+- **Gold is earned per game**, character upgrades only available after reaching endless mode
+- Character stats can be leveled with gold in the menu
 
 &nbsp;
 
@@ -132,55 +132,55 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ## Items
 
-### Waffen:
+### Weapons:
 
-- Nahkampf- und Fernkampfwaffen
-- Attribute: **Reichweite, Angriffsgeschwindigkeit, Schaden, Gewicht** (hohes Gewicht verlangsamt Movement)
-
-&nbsp;
-
----
-
-## Spielablauf
-
-### Wellen:
-
-- Nach einer steigenden Anzahl an Wellen gibt es einen **Bosskampf**, dann Shop
-- **Wellen-Intensität nimmt zu** (ähnlich COD Zombies): Mehr Gegner / Schwerere Gegner / Mehr Mini-Bosse
-- Vor dem Shop & nach einem Bosskampf erhält man eine **neue Waffe** (Auswahl aus 3 Waffen)
-- Jede Welle dauert **30 Sekunden**, danach 5 Sek. Pause
-- HUD zeigt die aktuelle Welle
-
-### Modi:
-
-- **Standardmodus:** ca. **15 Minuten**, *danach kann man weiterspielen oder beenden*
-- ***Endlosmodus:*** *unendlich viele Wellen mit steigendem Schwierigkeitsgrad*
+- Melee and ranged weapons
+- Attributes: **Range, attack speed, damage, weight** (high weight slows down movement)
 
 &nbsp;
 
 ---
 
-## Steuerung und Gameplay
+## Gameplay
 
-### Steuerung:
+### Waves:
 
-- **Automatisches Zielen & Schießen**
+- After an increasing number of waves, there is a **boss fight**, then shop
+- **Wave intensity increases** (similar to COD Zombies): more enemies / tougher enemies / more mini-bosses
+- Before the shop & after a boss fight, the player gets a **new weapon** (choose 1 of 3)
+- Each wave lasts **30 seconds**, then 5 sec break
+- HUD shows the current wave
+
+### Modes:
+
+- **Standard mode:** approx. **15 minutes**, *after that, continue or end game*
+- ***Endless mode:*** *infinite waves with increasing difficulty*
+
+&nbsp;
+
+---
+
+## Controls and Gameplay
+
+### Controls:
+
+- **Auto-aim & auto-shooting**
 
 ### UI / UX:
 
-- Übersichtliches HUD mit **Leben, XP, Waffenslots, aktuelle Welle**
-- ***Run History*** *auf dem Home-Screen (Stats)*
+- Clear HUD with **health, XP, weapon slots, current wave**
+- ***Run history*** *on the home screen (stats)*
 
-### Schwierigkeitsanpassung:
+### Difficulty Scaling:
 
-- Gegner skalieren mit der Spielzeit
-- Vor dem Spiel **Map-Auswahl → Schwierigkeitsgrad** (Easy, Advanced, Hard)
-- Höherer Schwierigkeitsgrad = mehr Gold
+- Enemies scale with playtime
+- Before the game: **map selection → difficulty** (Easy, Advanced, Hard)
+- Higher difficulty = more gold
 
-### Sterben / Wiederbeleben:
+### Death / Revive:
 
-- **Singleplayer:** Stirbt der Spieler, ist das Spiel **beendet**
-- **Multiplayer:** Stirbt ein Spieler, wird er am **Ende der Welle wiederbelebt**
+- **Singleplayer:** If the player dies, the game is **over**
+- **Multiplayer:** If a player dies, they are **revived at the end of the wave**
 
 &nbsp;
 
@@ -188,11 +188,11 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ## Multiplayer
 
-- Multiplayer ist möglich (ggf. lokal über Hotspot)
-- **Bis zu 4 Spieler**
-- Verlässt ein Spieler vor dem Endlosmodus → Wellen passen sich an, Spieler erhält kein Gold
-- **Mehr Spieler = mehr/härtere Gegner**
-- Spieler außerhalb des Bildes → **als Dreieck am Rand angezeigt** (kein Zoom-Out)
+- Multiplayer is possible (possibly local via hotspot)
+- **Up to 4 players**
+- If a player leaves before endless mode → waves adapt, player receives no gold
+- **More players = more/tougher enemies**
+- Players outside of the screen → **shown as triangle at the edge** (no zoom-out)
 
 &nbsp;
 
@@ -200,6 +200,6 @@ Das Spiel besteht aus mehreren Wellen, die mit fortlaufendem Spielfortschritt sc
 
 ## Maps
 
-- Maps werden **nicht live generiert**
-- Map wird **zu Beginn** gewählt & bleibt bis zum Ende
-- Maps unterscheiden sich durch **Thema, Hindernisse & Schwierigkeit**
+- Maps are **not generated live**
+- Map is **chosen at the beginning** & remains until the end
+- Maps differ by **theme, obstacles & difficulty**
