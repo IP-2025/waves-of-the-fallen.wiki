@@ -585,50 +585,6 @@ A Kubernetes cluster will host all active game server instances, efficiently man
 
 Git and GitHub will be used for version control and collaborative development, enabling streamlined code management, issue tracking, and team coordination.
 
-
-
----
-
-## <a id="businesscase"></a>3. Business Case
-
-The business case documents the justification for executing the project in relation to benefits and costs.
-
-### <a id="managementsummary"></a>3.i Management Summary
-
-Management summary of the project, including benefits and revenue (Return on Investment).
-
-### <a id="reasons"></a>3.ii Reasons  
-### <a id="options"></a>3.iii Options  
-
-Options including the zero option (Do Nothing Option).
-
-### <a id="expected-benefits-and-benefit-tolerance"></a>3.iv Expected Benefits and Benefit Tolerance  
-### <a id="expected-negative-side-effects"></a>3.v Expected Negative Side Effects  
-### <a id="timeline"></a>3.vi Timeline  
-### <a id="costs"></a>3.vii Costs  
-### <a id="investmentcalculation"></a>3.viii Investment Calculation  
-### <a id="mainrisks"></a>3.x Main Risks  
-
-Establishment of an initial risk register (see 12.v) according to the specifications of the risk management strategy (Chapter 8).
-
----
-
-## <a id="projectmanagementteamstructure"></a>4. Project Management Team Structure  
-
-Description of the hierarchy of the project management team, including the steering committee, project manager, all team managers, as well as all roles in project assurance and project support.
-
----
-
-## <a id="roledescription"></a>5. Role Description
-
-Role description for team members and resources.
-
----
-
-## <a id="qualitymanagementstrategy"></a>6. Quality Management
-### <a id="qualityRequirements"></a>6.i Quality Requirements  
-# ISO 25010
-
 ## 1. Functionality
 **Feature Completeness**: 
 - game must fully implement all core mechanics (combat systems, shop system, player upgrades, wave progression)
