@@ -813,10 +813,6 @@ Each team member provides a brief update on:
 - Team members with shared dependencies or specific topics break out into smaller groups.  
 - Focused discussions to resolve issues, and coordinate 
 
-### <a id="information-requirements-of-all-involved-parties"></a>9.ix Information Requirements of All Involved Parties
-
-Information from the project, information for the project, information sources, recipients of information, communication intervals, communication methods, and formats.
-
 ---
 
 ## <a id="projectplan"></a>10. Project Plan
