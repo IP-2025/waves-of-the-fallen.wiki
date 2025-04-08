@@ -11,7 +11,7 @@ The base URL for all endpoints is:
 
 ### Health Check Endpoint
 
-#### `GET /api/v1/healthz`
+#### GET `/api/v1/healthz`
 
 This endpoint is used to check the health status of the application. It checks the overall system health, including the database.
 
