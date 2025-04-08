@@ -88,7 +88,7 @@ Example Response (Success):
 }
 ```
 
-#### `POST /api/v1/auth/register`
+#### POST `/api/v1/auth/register`
 This endpoint allows new users to register by providing a username and password.
 
 Request Body:
