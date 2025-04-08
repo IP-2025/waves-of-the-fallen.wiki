@@ -16,6 +16,9 @@ docker compose version
 ### Docker Compose
 - The Docker images for both the backend and database are built and managed using Docker Compose.
 - For Docker Compose to work correctly, a .env file is required in the backend/ directory. This file contains important environment variables such as the database URL, ports, and secrets.
+
+> [!CAUTION]
+> Never commit a `.env` file.
 - The repository includes a .env-template file that can be used as a starting point.
 ```bash
 # Navigate to the backend directory
