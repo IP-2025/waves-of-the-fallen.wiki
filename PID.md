@@ -493,11 +493,7 @@ These are initial assumptions and may change depending on the software stack, su
 - Latency should be kept low and stable
 - In case of connection issues, a timeout will automatically send the player back to the main menu
   - A corresponding info screen will be displayed
-  - Rejoining during a round is not possible
-
-### <a id="projectscope-and-exclusions"></a>1.iv Project Scope and Exclusions  
-### <a id="limitations-constraints-and-exceptions"></a>1.v Limitations, Constraints, and Exceptions  
-### <a id="users-and-all-other-known-stakeholders"></a>1.vi Users and all other known Stakeholders   
+  - Rejoining during a round is not possible  
 ### <a id="interfaces"></a>1.vii Interfaces  
 Mainmenu
 
