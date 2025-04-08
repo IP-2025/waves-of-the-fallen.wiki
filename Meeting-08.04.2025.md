@@ -32,6 +32,7 @@
 ### York Koch:
 ### Benedikt Lang:
 ### Lenny Wilkens:
+- UI - main menu (settings, charactermenu)
 ### Onur Özdemir:
 ### Ron Seifried:
 
