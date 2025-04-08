@@ -51,5 +51,15 @@
 
 ### Communication Management Strategy
 - [Communication Management Strategy](https://github.com/IP-2025/waves-of-the-fallen/wiki/Communication-Management-Strategy)
+
+---
+
+### Weekly Meeting Overview
+##Sample
 - [Weekly Meeting Sample](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sample-Weekly-Dev-Meeting-Sheet)
+##Meetings
+-- [08.04.2025](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sample-Weekly-Dev-Meeting-Sheet)
+
+
+
 
