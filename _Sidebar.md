@@ -29,7 +29,7 @@
 - [Docker](https://github.com/IP-2025/waves-of-the-fallen/wiki/Docker)
 - [Testcontainers](https://github.com/IP-2025/waves-of-the-fallen/wiki/Testcontainers)
 - [API](https://github.com/IP-2025/waves-of-the-fallen/wiki/API-Documentation)
-- [Database](https://github.com/IP-2025/waves-of-the-fallen/wiki/API-Documentation)
+- [Database](https://github.com/IP-2025/waves-of-the-fallen/wiki/Database)
 
 
 #### Godot Game
