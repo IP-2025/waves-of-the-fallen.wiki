@@ -1,5 +1,3 @@
-## API Documentation
-
 This document describes the REST API available for the system.
 
 ### Base URL
