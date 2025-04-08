@@ -26,6 +26,9 @@
 ### Bilal Ibrahim:
 ### Jack Xie:
 ### Max Friebertshaeuser:
+- CICD Setup
+- Docker Testcontainer
+- ER Modell 
 ### York Koch:
 ### Benedikt Lang:
 ### Lenny Wilkens:
