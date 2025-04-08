@@ -52,7 +52,7 @@ Ron Seifried
 1. [Project Definition](#projectdefinition)  
    1. [High Level Design](#high-level-design)
    2. [Desired Goals and Results](#desired-goals-and-results)
-   3. [Multiplayer](#multiplayer)
+   3. [Multiplayer](#multiplayer-overview)
    4. [Project Scope and Exclusions](#projectscope-and-exclusions)
    5. [Limitations, Constraints, and Exceptions](#limitations-constraints-and-exceptions)
    6. [Users and all other known Stakeholders](#users-and-all-other-known-stakeholders)
@@ -437,7 +437,7 @@ Stats will likely be changed throughout the development process, because of bala
 
 
 
-### <a id="multiplayer"></a>1.iii Multiplayer
+### <a id="multiplayer-overview"></a>1.iii Multiplayer
 
 #### Lobby System  
 
