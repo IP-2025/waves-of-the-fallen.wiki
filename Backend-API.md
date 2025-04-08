@@ -87,6 +87,7 @@ Example Response (Success):
   "message": "Login successful for john_doe"
 }
 ```
+
 #### `POST /api/v1/auth/register`
 This endpoint allows new users to register by providing a username and password.
 
