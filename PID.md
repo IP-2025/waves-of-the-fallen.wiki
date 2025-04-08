@@ -51,11 +51,12 @@ Ron Seifried
 
 1. [Project Definition](#projectdefinition)  
    1. [Background of the Project](#background-of-the-project)
-   2. [Desired Goals and Results](#desired-goals-and-results)
-   3. [Project Scope and Exclusions](#projectscope-and-exclusions)
-   4. [Limitations, Constraints, and Exceptions](#limitations-constraints-and-exceptions)
-   5. [Users and all other known Stakeholders](#users-and-all-other-known-stakeholders)
-   6. [Interfaces](#interfaces)
+   2. [Desired Goals and Results](#desired-goals-and-results)multiplayer
+   3. [Multiplayer](#multiplayer)
+   4. [Project Scope and Exclusions](#projectscope-and-exclusions)
+   5. [Limitations, Constraints, and Exceptions](#limitations-constraints-and-exceptions)
+   6. [Users and all other known Stakeholders](#users-and-all-other-known-stakeholders)
+   7. [Interfaces](#interfaces)
 2. [Project Solution Approach](#projectsolutionapproach)  
 3. [Business Case](#businesscase)  
    1. [Management Summary](#managementsummary)
@@ -147,11 +148,6 @@ Ron Seifried
 
 ### <a id="background-of-the-project"></a>1.i Background of the Project  
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
-
-Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur?
 
 ### <a id="desired-goals-and-results"></a>1.ii Desired Goals and Results 
 
@@ -236,10 +232,70 @@ Stats will likely be changed throughout the development process, because of bala
 
 
 
-### <a id="projectscope-and-exclusions"></a>1.iii Project Scope and Exclusions  
-### <a id="limitations-constraints-and-exceptions"></a>1.iv Limitations, Constraints, and Exceptions  
-### <a id="users-and-all-other-known-stakeholders"></a>1.v Users and all other known Stakeholders   
-### <a id="interfaces"></a>1.vi Interfaces  
+
+
+### <a id="multiplayer"></a>1.iii Multiplayer
+
+#### Lobby System  
+
+- In the main menu, players can choose between "Singleplayer" and "Multiplayer"
+- Selecting Multiplayer gives two options: "Join Game" and "New Session"
+  - **"Join Game":** A text field appears where players can enter a session ID. Clicking "Join" connects them to that lobby
+  - **"New Session":** A new session is created and the session ID is displayed permanently on the screen
+- Once 2 to 4 players have joined the game can be started with "Play"
+- Players in the lobby can change their name. Only ASCII letters and numbers are accepted. The maximum length is 10 characters 
+
+#### Round System  
+
+- Once a round starts, players fight together against mobs
+
+##### Death / Quitting
+
+- If one or more players die, they are revived at the end of the wave (as long as at least one player survives)
+- If all players die, the game ends, and they return to the lobby menu
+- A death player is visually indicated (with something like a tombstone) so teammates can recognize it
+- If one or more players leave the game, it continues as long as at least one player remains. If all players leave, the lobby is closed
+- Leaving a game returns the player to the main menu
+  - The difficulty adjusts accordingly for the remaining players
+
+##### Rewards (Gold, XP)
+
+- Each player has their own independent inventory and earned XP
+- Each player gains the same amount of XP per kill of a standard mob
+- In boss fights (before visiting a shop) all players receive the same amount of XP and gold
+- Players cannot trade items or currencies (Gold, XP) with each other
+- All players who reach Endless Mode receive their earned gold as a reward
+- Players who leave before reaching Endless Mode receive no gold as a reward
+
+##### UI/UX
+
+- If a player is off screen, a small player icon appears at the edge of the screen
+- If a player is on screen, they are fully displayed
+  - Their name and health are shown above them
+- All current players are permanently listed at the edge of the screen, making it clear when a player quits
+
+#### Shop System
+
+- The shop (weapons and upgrades) is independent for each player
+  - Each player receives a unique selection of weapons and upgrades
+
+#### Backend
+
+These are initial assumptions and may change depending on the software stack, such as the game engine
+
+- A central server hosts the multiplayer game
+- When starting a lobby or joining an existing one, the players device connects as a client to the server
+- The server hosts the game, streaming enemy and player positions and other necessary data
+- The client renders the game based on this data and sends its own updates, such as position changes and player actions back to the server
+- Latency should be kept low and stable
+- In case of connection issues, a timeout will automatically send the player back to the main menu
+  - A corresponding info screen will be displayed
+  - Rejoining during a round is not possible
+
+### <a id="projectscope-and-exclusions"></a>1.iv Project Scope and Exclusions  
+### <a id="limitations-constraints-and-exceptions"></a>1.v Limitations, Constraints, and Exceptions  
+### <a id="users-and-all-other-known-stakeholders"></a>1.vi Users and all other known Stakeholders   
+### <a id="interfaces"></a>1.vii Interfaces  
 Mainmenu
 
 ![Homescreen V2](https://github.com/user-attachments/assets/a66f05c1-fcf9-4ce7-80d3-16f8e9667e7a)
