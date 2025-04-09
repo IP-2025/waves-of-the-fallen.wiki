@@ -4,6 +4,9 @@
 - **Conventional Commits**: Max Fiebertshäuser
 
 ## 2025-04-09
-- **TeckStack 1**: Benedikt Lang
-- **TeckStack 2**:
-- **Clockify ???**:
+- **C#: Ron
+- **Godot 1: Benedikt
+- **Godot 2: Paul K.
+
+## 2025-04-16
+- **
