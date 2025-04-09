@@ -10,7 +10,7 @@
 
 ### 📝 Possible seminar for next week
 - **CI-CD Godot**: ?
-- **Docker**: 
+- **Docker**: York Koch
 
 
 
