@@ -12,3 +12,7 @@
 - **kubernetes**: Gabriele Cota
 - **Docker**:York Koch
 - **CI-CD Godot**: ?
+
+
+- **Appstore**
+- **Playstore**
