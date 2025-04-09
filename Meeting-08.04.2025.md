@@ -9,8 +9,10 @@
 
 
 ### 📝 Possible seminar for next week
-- GODOT 
-- Implementation Language (GDScript/C#)
+- **CI-CD Godot**: ?
+- **Docker**: 
+
+
 
 
 ---
