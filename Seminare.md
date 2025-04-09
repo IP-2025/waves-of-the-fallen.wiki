@@ -11,6 +11,7 @@
 ## 2025-04-16
 - **kubernetes**: Gabriele Cota
 - **Docker**:York Koch
+- **Assets and Animations**: Chris Rappold
 - **CI-CD Godot**: ?
 
 ---
