@@ -4,9 +4,9 @@
 - **Conventional Commits**: Max Fiebertshäuser
 
 ## 2025-04-09
-- **C#: Ron
-- **Godot 1: Benedikt
-- **Godot 2: Paul K.
+- **C#**: Ron
+- **Godot 1**: Benedikt
+- **Godot 2**: Paul K.
 
 ## 2025-04-16
-- **
+- **tbd**
