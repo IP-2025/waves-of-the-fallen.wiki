@@ -9,4 +9,5 @@
 - **Godot 2**: Paul K.
 
 ## 2025-04-16
-- **tbd**
+- **kubernetes**: Gabriele Cota
+- **Docker**:
