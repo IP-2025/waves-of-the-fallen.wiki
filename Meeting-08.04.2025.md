@@ -25,6 +25,8 @@
 ### Manuel Holm:
 ### Bilal Ibrahim:
 ### Jack Xie:
+- Waffen Design
+- Styleguide
 ### Max Friebertshaeuser:
 - CICD Setup
 - Docker Testcontainer
@@ -42,6 +44,3 @@
 
 ## 🔄 Breakout Discussions (10 min) 
 
-### [TOPIC]
-### [TOPIC]
-### [TOPIC]
