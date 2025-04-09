@@ -20,6 +20,8 @@
 ### Paul Kaufmann:
 ### Marko Piplica:
 ### Gabriele Cota:
+- Setup Express Backend
+- Setup docker-compose 
 ### Paul Durz:
 ### Chris Rappold:
 ### Manuel Holm:
