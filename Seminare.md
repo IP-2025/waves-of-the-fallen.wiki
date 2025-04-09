@@ -10,4 +10,4 @@
 
 ## 2025-04-16
 - **kubernetes**: Gabriele Cota
-- **Docker**:
+- **Docker**:York Koch
