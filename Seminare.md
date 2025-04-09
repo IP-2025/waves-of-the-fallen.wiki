@@ -13,7 +13,8 @@
 - **Docker**:York Koch
 - **Assets and Animations**: Chris Rappold
 - **CI-CD Godot**: ?
-
+## 2025-04-23
+- **Balancing**: Jack Xie
 ---
 - **Appstore**
 - **Playstore**
