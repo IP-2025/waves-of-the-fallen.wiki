@@ -1,7 +1,5 @@
 # Risk Management Plan
 
-
-
 ## First Iteration
 
 | ID  | Risk Description                           | Category        | Probability | Impact  | Risk Level (PxI) | Priority  | Mitigation Strategy |
@@ -17,3 +15,6 @@
 | R9  | Legal issues with third parties            | Compliance      | Low         | High    | 3 (1x3)          | 🟡 Low    | Only use open-source/commercial-use assets; verify licenses. |
 
 ---
+
+## Second Iteration
+[Link to Survey](https://forms.gle/4shL7pDtQTmyLofF6)
