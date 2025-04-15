@@ -18,6 +18,7 @@
 - [Charaktere](https://github.com/IP-2025/waves-of-the-fallen/wiki/Charaktere)
 - [Waffen](https://github.com/IP-2025/waves-of-the-fallen/wiki/Waffen)
 - [Skizzen](https://github.com/IP-2025/waves-of-the-fallen/wiki/Skizzen)
+- [Styleguide](https://github.com/IP-2025/waves-of-the-fallen/wiki/Game-Art-Style-Guide)
 
 ---
 
