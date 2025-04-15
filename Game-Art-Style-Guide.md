@@ -37,7 +37,7 @@ Flat shading only is used — there are no gradients, lighting effects, or shado
 
 - **hit**: A quick reaction frame that shows the character taking damage.
 
-- **death**: work in progress
+- **death**: Grave of the Character
 
 ### Weapons
 - **attack**: Each weapon should have a simple and clear animation or frames for when it's used — whether it's a crossbow firing, a sword swinging, or a spell being cast.
