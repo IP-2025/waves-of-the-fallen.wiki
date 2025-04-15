@@ -31,16 +31,16 @@ Flat shading only is used — there are no gradients, lighting effects, or shado
 
 ## Animation Guidelines
 ### Characters
-- **Idle**: Provide at least one frame for the character's standing/neutral pose. This will be used when the player is not moving.
+- **idle**: Provide at least one frame for the character's standing/neutral pose. This will be used when the player is not moving.
 
-- **Walk/Run**: Only a single direction (right-facing) needs to be animated. Animations will be mirrored in-engine (Godot) for other directions. Keep movement loops smooth and readable with 4–6 frames preferred.
+- **walk**: Only a single direction (right-facing) needs to be animated. Animations will be mirrored in-engine (Godot) for other directions. Keep movement loops smooth and readable with 4–6 frames preferred.
 
-- **Hit**: A quick reaction frame that shows the character taking damage.
+- **hit**: A quick reaction frame that shows the character taking damage.
 
-- **Death**: work in progress
+- **death**: work in progress
 
 ### Weapons
-- **Attack**: Each weapon should have a simple and clear animation or frames for when it's used — whether it's a crossbow firing, a sword swinging, or a spell being cast.
+- **attack**: Each weapon should have a simple and clear animation or frames for when it's used — whether it's a crossbow firing, a sword swinging, or a spell being cast.
 
 ---
 
