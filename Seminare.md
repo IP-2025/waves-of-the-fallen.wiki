@@ -9,6 +9,7 @@
 - **Godot 2**: Paul K.
 
 ## 2025-04-16
+- **Integrating VS Code in Godot / Debugging / Testing**: Raphael Haschka
 - **kubernetes**: Gabriele Cota
 - **Docker**:York Koch
 - **Assets and Animations**: Chris Rappold
