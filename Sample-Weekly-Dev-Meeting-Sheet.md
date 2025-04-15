@@ -28,6 +28,7 @@
 ### Max Friebertshaeuser:
 ### York Koch:
 ### Benedikt Lang:
+- Default Map
 ### Lenny Wilkens:
 ### Onur Özdemir:
 ### Ron Seifried:
