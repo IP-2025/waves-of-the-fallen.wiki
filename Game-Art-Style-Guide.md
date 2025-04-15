@@ -3,42 +3,29 @@
 ## Table of Contents
 - [Overview](#overview)
 - [Art Style Summary](#art-style-summary)
-- [Character Design](#character-design)
-- [Weapons](#weapons)
 - [Animation Guidelines](#animation-guidelines)
-- [Do's & Don'ts](#dos--donts)
 - [File Format & Naming Conventions](#file-format--naming-conventions)
 
 ---
 
 ## Overview
-Describe the overall theme of your game, tone, and genre.
 
-> Example: A lighthearted fantasy RPG with a whimsical, heroic tone. Characters are stylized and colorful, appealing to a wide audience.
+This game is a fantasy-themed, top-down survival action game where the player must withstand endless waves of enemies using a growing arsenal of magical and medieval weapons. Inspired by titles like Vampire Survivors, the game focuses on fast-paced combat, character progression, and simple, readable visuals.
 
 ---
 
 ## Art Style Summary
-- **Perspective**: *(e.g., Isometric, side-scroller, top-down)*
-- **Shape Language**: *(e.g., Chunky, geometric, simple silhouettes)*
-- **Detail Level**: *(e.g., Low-poly, flat-shaded, no textures)*
-- **Shading**: *(e.g., Flat shading only)*
-- **Outline**: *(Yes/No — describe thickness or color if used)*
-- **Emotion**: *(e.g., Whimsical, heroic, eerie)*
+- Perspective:
+The game uses a top-down perspective with a slight 45-degree tilt, giving characters a pseudo-3D feel while remaining within 2D plane logic. This allows for clear visibility of character designs and animations during intense combat and wave survival gameplay.
 
----
+- Shape Language:
+Characters and weapons are built from geometric, low-detail shapes with an emphasis on simple and easily readable silhouettes. For example, the mage’s tall hat, the archer’s quiver, and the ninja’s mask create quick visual identification even when scaled down during gameplay.
 
-## Character Design
+- Detail Level:
+The design is low-poly and textureless, focusing on solid blocks of color instead of gradients, materials, or surface detail. This supports performance and visual clarity, especially when many enemies and effects are on screen. Characters should look clean and iconic at a glance.
 
-
-
-## Weapons
-
-### [Weapon Name]
-- **Style**: 
-- **States**: (Idle, Loaded, Fired, etc.)
-- **Colors**: 
-- **Used By**: (Which class uses this?)
+- Shading:
+Flat shading only is used — there are no gradients, lighting effects, or shadows on characters or weapons. This minimalist rendering makes it easier to animate, enhances contrast, and supports the fantasy yet arcade-like style reminiscent of Vampire Survivors and similar games.
 
 ---
 
@@ -48,20 +35,6 @@ Describe the overall theme of your game, tone, and genre.
 - **Walk/Run**: 
 - **Victory/Death**: 
 - **Other (e.g., Casting, Stealth)**: 
-
----
-
-## Do’s & Don’ts
-
-### Do:
-- Use bold, simple shapes
-- Maintain consistency in proportions
-- Emphasize silhouettes
-
-### Don’t:
-- Use realistic textures
-- Add lighting effects or gradients
-- Break color harmony with neon colors
 
 ---
 
