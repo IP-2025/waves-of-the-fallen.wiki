@@ -54,6 +54,11 @@
 
 ---
 
+### Retros
+- [Sprint 1](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Retro-Sprint1)
+
+---
+
 ### Communication Management Strategy
 - [Communication Management Strategy](https://github.com/IP-2025/waves-of-the-fallen/wiki/Communication-Management-Strategy)
 
