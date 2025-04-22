@@ -1,4 +1,4 @@
-![DockerBackend](https://github.com/user-attachments/assets/f82a3a30-0ea4-45af-8c4d-248a8b7d79af)
+![DockerBackend](https://github.com/user-attachments/assets/8f859b29-da9e-4062-bcf5-96723300a096)
 
 This project uses Docker to containerize both the backend and the database. Follow the steps below to get the application up and running in your local environment.
 
@@ -40,9 +40,13 @@ docker ps
 The docker compose will create 3 docker containers:
 1. For the nodejs express backend
 2. For the postgreSQL databse 
-3. For the prisma studio UI
+3. For pgamdin (tool to look into dbs)
 
-#### Prisma Studio
-- prisma studio is a helpful web UI
-- makes it possible to look into the database and the tables 
-- after the containers is running you can check the web ui under http://localhost:5555
+#### PgAdmin
+- pgAdmin is a web-based tool to manage PostgreSQL databases.
+- Then open your browser at http://localhost:5050/ and log in.
+- the login information can be adjusted and found inside of the `.env`
+- after logging in create a connection to the db by:
+1. pressing on `Add new Server`
+2. give the database a name in the general tab
+3. in the connections tab enter `Hostname`, `Password` and `Username` all these values can be found in the `.env`
