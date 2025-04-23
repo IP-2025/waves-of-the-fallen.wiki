@@ -15,7 +15,7 @@
 - [PID](https://github.com/IP-2025/ip2-2025/wiki/PID)
 - [Teckstack](https://github.com/IP-2025/waves-of-the-fallen/wiki/Umfrage-Techstack)
 - [Multiplayer](https://github.com/IP-2025/waves-of-the-fallen/wiki/Multiplayer)
-- [Charaktere](https://github.com/IP-2025/waves-of-the-fallen/wiki/Charaktere)
+- [Characters](https://github.com/IP-2025/waves-of-the-fallen/wiki/Charaktere)
 - [Waffen](https://github.com/IP-2025/waves-of-the-fallen/wiki/Waffen)
 - [Skizzen](https://github.com/IP-2025/waves-of-the-fallen/wiki/Skizzen)
 - [Styleguide](https://github.com/IP-2025/waves-of-the-fallen/wiki/Game-Art-Style-Guide)
