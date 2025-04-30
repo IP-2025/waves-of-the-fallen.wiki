@@ -14,6 +14,7 @@
 
 ### Fixes
 - Multiplayer
+- Refactor: Project-Structure, imports
 
 
 ### Workflow: progress
