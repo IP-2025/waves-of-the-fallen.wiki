@@ -59,6 +59,7 @@
 
 ### Retros
 - [Sprint 1](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Retro-Sprint1)
+- [Sprint 2](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Retro-Sprint2)
 
 ---
 
