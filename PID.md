@@ -200,6 +200,54 @@ The game consists of multiple waves that become more difficult as the game progr
 
 &nbsp;
 
+## Map-Specific Enemies
+
+### Map 1: Sumpf / Ödland / Verseuchtes Gebiet / Wald
+#### Normal Enemies:
+- **Kriecher-Skelett**: Very low health (one-shot), very low damage, slow movement, follows the player continuously, spawns in larger groups.
+- **Skelett-Krieger**: Medium health (1–2 hits), moderate damage, normal movement, follows the player.
+- **Skelett-Bogenschütze**: Low health (one-shot in melee, 1–2 hits from range), medium damage, stationary or slow movement, attacks from a distance.
+- **Skelett-Reiter**: High health (several hits), high damage, fast movement, actively chases the player, vulnerable to magic or traps (can be slowed).
+
+#### Bosses:
+- **Skelett-Kommandant**: Very high health, high damage, normal movement, leads smaller skeleton units and buffs them.
+- **Geisterhafter König**: Extremely high health, very high damage, slow movement, summons ghosts, can become temporarily invulnerable.
+
+---
+
+### Map 2: Ödland / Brachland / Schlachtfeld
+#### Normal Enemies:
+- **Ork-Krieger**: High health, moderate damage, normal movement, directly follows the player.
+- **Ork-Schamane**: Medium health, moderate damage, stationary or slow movement, keeps distance and heals allies.
+- **Ork-Wolfsreiter**: Low to medium health, high damage, very fast movement, aggressively chases the player, can be slowed.
+- **Ork-Berserker**: High health, variable damage (increases at low health), becomes faster at low health, vulnerable to ranged/magic attacks.
+
+#### Bosses:
+- **Ork-Häuptling**: Very high health, high damage, normal movement, grants bonuses to nearby orcs.
+- **Berserker-Kommandant**: Extremely high health, very high damage, medium movement, enters a frenzy at low health.
+
+---
+
+### Map 3: Verzauberter Wald / Magisches Reich
+#### Normal Enemies:
+- **Waldgeist**: Medium health, low damage, normal movement, teleports near the player.
+- **Elfen-Bogenschütze**: Low health, high damage, medium movement, keeps distance and fires precise shots.
+- **Elfen-Krieger**: Medium to high health, medium damage, fast movement, attacks with quick sword combos.
+
+#### Bosses:
+- **Elfen-Zaubermeister**: High health, very high damage, stationary, uses magic to defend and summon enemies.
+- **Baumriese**: Extremely high health, very high damage, slow movement, creates roots to trap the player.
+
+---
+
+### Map 4: Himmel / Drachenhort
+#### Normal Enemies:
+- **Wyvern-Späher**: Medium health, medium damage, fast movement, flies around the player and attacks from the air.
+- **Drakin-Krieger**: High health, high damage, normal movement, charges towards the player.
+
+#### Bosses:
+- **Wyvern-König**: Extremely high health, very high damage, fast movement, flies and uses dive attacks.
+- **Uralter Drache**: Extremely high health, extremely high damage, slow movement, uses fire breath and area damage.
 ---
 
 #### Player
