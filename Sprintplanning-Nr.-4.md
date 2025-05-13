@@ -12,7 +12,7 @@ Make the game fun and playable with a working gameflow.
 - level up characters (with coins)
 - shopsystem?
 
-#### high score list 
+#### high score list (make competetive)
 - rounds survived
 
 #### player
