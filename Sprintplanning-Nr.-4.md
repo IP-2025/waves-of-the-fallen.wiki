@@ -1,5 +1,5 @@
 ## Main Goal
-
+Make the game fun and playable with a working gameflow. 
 
 ### Goals
 
@@ -10,6 +10,7 @@
 #### progress system in general 
 - unlocking characters (with coins)
 - level up characters (with coins)
+- shopsystem?
 
 #### high score list 
 - rounds survived
@@ -20,5 +21,12 @@
     - switchable weapons
 
 #### Multiplayer
+- make multiplayer online
 
 #### Testing 
+- setup
+
+#### fixes
+- rider
+- game end
+- switch spectated player after death
