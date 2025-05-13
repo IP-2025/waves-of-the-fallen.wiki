@@ -36,3 +36,4 @@ Make the game fun and playable with a working gameflow.
     - revive dead player after some time?
     - possibility to leave game?
     - make wave timer visable for spectator
+    - spectating player can move the player a bit
