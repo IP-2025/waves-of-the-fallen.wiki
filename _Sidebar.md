@@ -53,7 +53,9 @@
 - [Sprint 1 Woche 1](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sprint-1-Week-1)
 - [Sprint 2 Woche 1](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sprint-2-Week-1)
 
-
+### Planning
+- [Sprint 3](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sprintplanning-Nr.-3)
+- [Sprint 4](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sprintplanning-Nr.-4)
 
 ---
 
