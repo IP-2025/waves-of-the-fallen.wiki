@@ -7,7 +7,7 @@
 - receive new weapons
 - get rewards (coins - connect to backend)
 #### progress system in general 
-- unlocking characters
+- unlocking characters (with coins)
 - level up characters
 #### high score list 
 
