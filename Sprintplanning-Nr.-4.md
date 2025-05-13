@@ -38,3 +38,4 @@ Make the game fun and playable with a working gameflow.
     - make wave timer visable for spectator
     - spectating player can move the player a bit
 - Multiplayer: One hosts, other starts solo - weird  behavior
+- sound cleanup
