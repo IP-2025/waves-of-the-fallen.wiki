@@ -29,7 +29,7 @@ Make the game fun and playable with a working gameflow.
 
 #### fixes
 - rider
-- game end / death screen
+- game end / death screen (single player)
 - multiplayer death screen
     - switch spectated player after death
     - background dark for spectator
