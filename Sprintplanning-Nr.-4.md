@@ -16,7 +16,8 @@ Make the game fun and playable with a working gameflow.
 - rounds survived
 
 #### player
-- animate players (sprites) 
+- animate players (sprites)
+    - flip x when left/right movement
 - starter weapon for each player
     - switchable weapons
 
@@ -28,5 +29,5 @@ Make the game fun and playable with a working gameflow.
 
 #### fixes
 - rider
-- game end
+- game end / death screen
 - switch spectated player after death
