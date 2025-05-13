@@ -30,4 +30,9 @@ Make the game fun and playable with a working gameflow.
 #### fixes
 - rider
 - game end / death screen
-- switch spectated player after death
+- multiplayer death screen
+    - switch spectated player after death
+    - background dark for spectator
+    - revive dead player after some time?
+    - possibility to leave game?
+    - make wave timer visable for spectator
