@@ -33,6 +33,10 @@ Make the game fun and playable with a working gameflow that really catches abd m
 
 #### More maps
 
+#### Bosses
+
+#### special skills for characters
+
 #### fixes
 - rider
 - game end / death screen (single player)
