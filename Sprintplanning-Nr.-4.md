@@ -3,7 +3,7 @@ Make the game fun and playable with a working gameflow that really catches abd m
 
 ### Goals
 
-#### progress system ingame
+#### progress system ingame 
 - receive new weapons
     - shop? 
     - found ingame? 
@@ -38,15 +38,15 @@ Make the game fun and playable with a working gameflow that really catches abd m
 #### special skills for characters
 
 #### fixes
-- rider
-- game end / death screen (single player)
+- rider ✅
+- game end / death screen (single player) ✅
 - multiplayer death screen
-    - switch spectated player after death
+    - switch spectated player after death ✅
     - background dark for spectator
     - revive dead player after some time?
     - possibility to leave game?
     - make wave timer visable for spectator
     - spectating player can move the player a bit
-- Multiplayer: One hosts, other starts solo - weird  behavior
+- Multiplayer: One hosts, other starts solo - weird  behavior ✅
 - sound cleanup
 - map: collisionhandling
