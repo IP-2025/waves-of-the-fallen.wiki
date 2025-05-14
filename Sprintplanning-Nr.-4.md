@@ -2,7 +2,7 @@
 Make the game fun and playable with a working gameflow that really catches abd makes players want to play the game. 
 
 ## First steps:
-❗ merge dagger and map PRs, afterwards make refactoring of project structure and backend structure ❗
+❗ merge dagger and map PRs, afterwards make and merge refactoring of project structure and backend structure ❗
 
 ## Goals
 
