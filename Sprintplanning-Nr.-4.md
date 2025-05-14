@@ -6,33 +6,33 @@ Make the game fun and playable with a working gameflow that really catches abd m
 
 ## Goals
 
-#### progress system ingame ✅ 
+### progress system ingame ✅ 
 - receive new weapons ✅
     - ingsame shop ✅
 - get rewards (coins - connect to backend) ✅ 
     - round based (after each round, every 10 rounds more, ...) ✅
     - after some kills ✅
 
-#### progress system in general ✅
+### progress system in general ✅
 - unlocking characters (with coins) ✅
 - level up characters (with coins) ✅
 
-#### high score list (make game more competetive) ✅
+### high score list (make game more competetive) ✅
 - scoresystem ✅
 - rounds survived / kills ✅
 
-#### player
+### player
 - animate players (sprites) ✅
     - flip x when left/right movement ✅
 - starter weapon for each player ✅
     - switchable weapons? ✅
 
-#### Multiplayer ✅
+### Multiplayer ✅
 - make multiplayer online ✅
 
-#### Bosses ✅
+### Bosses ✅
 
-#### fixes
+### fixes
 - rider ✅
 - game end / death screen (single player) ✅
 - multiplayer death screen ✅
@@ -48,11 +48,11 @@ Make the game fun and playable with a working gameflow that really catches abd m
 - map: collisionhandling ✅
 
 
-### Maybe more: 
+## Maybe more: 
 
-#### Testing 
+### Testing 
 - setup
 
-#### More maps
+### More maps
 
-#### special skills for characters
+### special skills for characters
