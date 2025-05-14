@@ -4,20 +4,20 @@ Make the game fun and playable with a working gameflow that really catches abd m
 ### Goals
 
 #### progress system ingame 
-- receive new weapons
-    - shop? 
+- receive new weapons ✅
+    - ingsame shop ✅
+- get rewards (coins - connect to backend)✅ 
+    - round based (after each round, every 10 rounds more, ...)✅
     - found ingame? 
-- get rewards (coins - connect to backend)
-    - round based (after each round, every 10 rounds more, ...)
-    - found ingame 
-    - after some kills
+    - after some kills✅
 
 #### progress system in general 
-- unlocking characters (with coins)
-- level up characters (with coins)
+- unlocking characters (with coins) ✅
+- level up characters (with coins) ✅
 
-#### high score list (make game more competetive)
-- rounds survived
+#### high score list (make game more competetive) ✅
+- scoresystem ✅
+- rounds survived / kills ✅
 
 #### player
 - animate players (sprites)
@@ -25,15 +25,15 @@ Make the game fun and playable with a working gameflow that really catches abd m
 - starter weapon for each player
     - switchable weapons? 
 
-#### Multiplayer
-- make multiplayer online
+#### Multiplayer ✅
+- make multiplayer online ✅
 
 #### Testing 
 - setup
 
 #### More maps
 
-#### Bosses
+#### Bosses ✅
 
 #### special skills for characters
 
@@ -42,11 +42,11 @@ Make the game fun and playable with a working gameflow that really catches abd m
 - game end / death screen (single player) ✅
 - multiplayer death screen
     - switch spectated player after death ✅
-    - background dark for spectator
-    - revive dead player after some time?
-    - possibility to leave game?
-    - make wave timer visable for spectator
-    - spectating player can move the player a bit
+    - background dark for spectator ✅
+    - revive dead player after some time? ✅
+    - possibility to leave game?✅
+    - make wave timer visable for spectator ✅
+    - spectating player can move the player a bit ✅
 - Multiplayer: One hosts, other starts solo - weird  behavior ✅
 - sound cleanup
 - map: collisionhandling
