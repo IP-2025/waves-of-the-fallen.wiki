@@ -1,31 +1,37 @@
 ## Main Goal
-Make the game fun and playable with a working gameflow. 
+Make the game fun and playable with a working gameflow that really catches abd makes players want to play the game. 
 
 ### Goals
 
 #### progress system ingame
 - receive new weapons
+    - shop? 
+    - found ingame? 
 - get rewards (coins - connect to backend)
+    - round based (after each round, every 10 rounds more, ...)
+    - found ingame 
+    - after some kills
 
 #### progress system in general 
 - unlocking characters (with coins)
 - level up characters (with coins)
-- shopsystem?
 
-#### high score list (make competetive)
+#### high score list (make game more competetive)
 - rounds survived
 
 #### player
 - animate players (sprites)
     - flip x when left/right movement
 - starter weapon for each player
-    - switchable weapons
+    - switchable weapons? 
 
 #### Multiplayer
 - make multiplayer online
 
 #### Testing 
 - setup
+
+#### More maps
 
 #### fixes
 - rider
@@ -39,3 +45,4 @@ Make the game fun and playable with a working gameflow.
     - spectating player can move the player a bit
 - Multiplayer: One hosts, other starts solo - weird  behavior
 - sound cleanup
+- map: collisionhandling
