@@ -8,3 +8,8 @@
 ## Bug fixes
 - fix the bugs that are tracked as tickets
 
+
+## Small add-ons
+- use coins in lobby shop
+- use better values for characters -> shop 
+
