@@ -56,6 +56,7 @@
 ### Planning
 - [Sprint 3](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sprintplanning-Nr.-3)
 - [Sprint 4](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sprintplanning-Nr.-4)
+- [Sprint 5](https://github.com/IP-2025/waves-of-the-fallen/wiki/Sprintplanning-Nr.-5)
 
 ---
 
