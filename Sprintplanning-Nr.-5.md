@@ -4,6 +4,7 @@
 ## Main Goal
 - follow up sprint
 - finish the missing ticket of sprint nr. 4
+-Scaling Characters
 
 ## Bug fixes
 - fix the bugs that are tracked as tickets
