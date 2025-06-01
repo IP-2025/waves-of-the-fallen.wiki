@@ -71,3 +71,53 @@
 ## Forth Iteration
 
 [Link to Survey](https://forms.gle/rY5C6mbhdZdLotQQ7)
+
+#### Original Values
+
+| ID  | Risk Description                           | Category        | Probability | Impact  | Risk Level (PxI) | Priority  | Mitigation Strategy                                                                 |
+|-----|--------------------------------------------|-----------------|-------------|---------|------------------|-----------|-------------------------------------------------------------------------------------|
+| R1  | Poor communication and coordination        | Team            | Medium (2)  | Medium (2)| 4 (2x2)         | 🟡 Low    | Use Discord, set communication guidelines, assign leads.                            |
+| R2  | Unfamiliarity with chosen technologies     | Technical       | Medium (2)  | Medium (2)| 4 (2x2)         | 🟡 Low    | Help each other, skillbase in wiki with tutorials.                                  |
+| R3  | Inadequate time estimation for development | Planning        | High (3)    | High (3)| 9 (3x3)         | 🔴 High   | Use proper sprint planning and buffer time.                                         |
+| R4  | Feature creep (Scope expansion)            | Scope           | Medium (2)  | High (3)| 6 (2x3)         | 🟠 Medium | Add new features to backlog, prioritize MVP items.                                  |
+| R5  | Late start of testing and bug fixing       | Quality         | High (3)    | High (3)| 9 (3x3)         | 🔴 High   | Integrate testing into each sprint, QA every issue.                                 |
+| R6  | Poor code architecture                     | Technical       | High (3)    | High (3)| 9 (3x3)         | 🔴 High   | Enforce design patterns, conduct peer and architecture reviews.                     |
+
+### Changes (compared to Third Iteration – Original Values)
+
+- **R1**: Lower probability → Risk level decreased from Medium to **Low**.
+- **R2**: No change in values → Remains **Low priority**.
+- **R3**: Same values as before → Still **High priority**.
+- **R4**: Lower probability → Risk level dropped from High to **Medium**.
+- **R5**: No change → Remains **High priority**.
+- **R6**: Probability and impact reduced → Risk level dropped from 20 to 9 → Still **High**, but less critical.
+- **Legal issues**: Still not present in this iteration.
+
+
+#### Scaled Values (+1 on all Probabilities and Impacts)
+
+| ID  | Risk Description                           | Category        | Probability | Impact  | Risk Level (PxI) | Priority  | Mitigation Strategy                                                                 |
+|-----|--------------------------------------------|-----------------|-------------|---------|------------------|-----------|-------------------------------------------------------------------------------------|
+| R1  | Poor communication and coordination        | Team            | High (3)    | High (3)| 9 (3x3)         | 🔴 High   | Use Discord, set communication guidelines, assign leads.                            |
+| R2  | Unfamiliarity with chosen technologies     | Technical       | High (3)    | High (3)| 9 (3x3)         | 🔴 High   | Help each other, skillbase in wiki with tutorials.                                  |
+| R3  | Inadequate time estimation for development | Planning        | Very High (4)| Very High (4)| 16 (4x4)   | 🔴 High   | Use proper sprint planning and buffer time.                                         |
+| R4  | Feature creep (Scope expansion)            | Scope           | High (3)    | Very High (4)| 12 (3x4)  | 🔴 High   | Add new features to backlog, prioritize MVP items.                                  |
+| R5  | Late start of testing and bug fixing       | Quality         | Very High (4)| Very High (4)| 16 (4x4) | 🔴 High   | Integrate testing into each sprint, QA every issue.                                 |
+| R6  | Poor code architecture                     | Technical       | Very High (4)| Very High (4)| 16 (4x4) | 🔴 High   | Enforce design patterns, conduct peer and architecture reviews.                     |
+
+### Changes (Scaled +1 Compared to Third Iteration)
+
+- **All risks** are now **High priority** due to elevated values.
+- **R1 & R2**: Up from Medium/Low to **High** risk level (9 points).
+- **R3**: Risk level increased from 9 to **16**, marking it as very critical.
+- **R4**: Risk level increased from 6 to **12**, now in High range.
+- **R5 & R6**: Already high, now **maximum priority** risks with a level of **16**.
+- Highlights the impact of scaling on risk prioritization: even smaller risks become major if risk perception increases.
+
+---
+
+## Fifth Iteration
+
+[Link to Survey](https://forms.gle/rY5C6mbhdZdLotQQ7)
+
+
