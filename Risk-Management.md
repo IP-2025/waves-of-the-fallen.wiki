@@ -72,7 +72,7 @@
 
 [Link to Survey](https://forms.gle/rY5C6mbhdZdLotQQ7)
 
-#### Original Values
+### Original Values
 
 | ID  | Risk Description                           | Category        | Probability | Impact  | Risk Level (PxI) | Priority  | Mitigation Strategy                                                                 |
 |-----|--------------------------------------------|-----------------|-------------|---------|------------------|-----------|-------------------------------------------------------------------------------------|
@@ -94,7 +94,7 @@
 - **Legal issues**: Still not present in this iteration.
 
 
-#### Scaled Values (+1 on all Probabilities and Impacts)
+### Scaled Values (+1 on all Probabilities and Impacts)
 
 | ID  | Risk Description                           | Category        | Probability | Impact  | Risk Level (PxI) | Priority  | Mitigation Strategy                                                                 |
 |-----|--------------------------------------------|-----------------|-------------|---------|------------------|-----------|-------------------------------------------------------------------------------------|
