@@ -120,4 +120,28 @@
 
 [Link to Survey](https://forms.gle/N89j4AqXkt2Vg2227)
 
+| ID  | Risk Description                           | Category        | Probability | Impact  | Risk Level (PxI) | Priority  | Mitigation Strategy                                                                 |
+|-----|--------------------------------------------|-----------------|-------------|---------|------------------|-----------|-------------------------------------------------------------------------------------|
+| R1  | Poor communication and coordination        | Team            | Medium (2)  | High (3)| 6 (2x3)          | 🟠 Medium | Use Discord, set communication guidelines, assign leads.                            |
+| R2  | Unfamiliarity with chosen technologies     | Technical       | High (3)    | High (3)| 9 (3x3)          | 🔴 High   | Help each other, maintain a shared knowledge base with tutorials.                   |
+| R3  | Inadequate time estimation for development | Planning        | Very High (4)| Very High (4)| 16 (4x4)    | 🔴 High   | Improve sprint planning, include time buffers, regularly review workload.           |
+| R4  | Feature creep (Scope expansion)            | Scope           | High (3)    | High (3)| 9 (3x3)          | 🔴 High   | Log new feature requests in backlog, prioritize MVP functionality first.            |
+| R5  | Late start of testing and bug fixing       | Quality         | Very High (4)| Very High (4)| 16 (4x4)    | 🔴 High   | Integrate automated and manual testing into all sprints, track bugs early.          |
+| R6  | Poor code architecture                     | Technical       | High (3)    | High (3)| 9 (3x3)          | 🔴 High   | Define architectural guidelines early, enforce code reviews and refactoring cycles. |
+| R7  | Online multiplayer not working properly until release date             | Technical       | Very High (4)| Very High (4)| 16 (4x4)    | 🔴 High   | - |
+
+---
+
+### Changes
+
+- **R1**: Impact increased from 2 → 3 → Risk level increased from 4 → **6** (Low → Medium).
+- **R2**: Probability increased from 2 → 3 → Risk level increased from 4 → **9** (Low → High).
+- **R3**: Probability and impact increased from 3 → 4 → Risk level increased from 9 → **16** (still High, but more severe).
+- **R4**: Probability increased from 2 → 3 → Risk level increased from 6 → **9** (Medium → High).
+- **R5**: Same as before → remains at **16 (High)**.
+- **R6**: Same as before → remains at **9 (High)**.
+- **R7**: **New risk added** to reflect technical uncertainty with online features. Assigned **Very High** severity.
+
+## Sixth Iteration (Last)
+
 
