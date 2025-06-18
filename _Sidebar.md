@@ -66,6 +66,7 @@
 - [Sprint 3](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Retro-Sprint3)
 - [Sprint 4](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Retro-Sprint4)
 - [Sprint 5](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Retro-Sprint5)
+- [Sprint 6](https://github.com/IP-2025/waves-of-the-fallen/wiki/IP2-%E2%80%90-Retro-Sprint6)
 
 ---
 
