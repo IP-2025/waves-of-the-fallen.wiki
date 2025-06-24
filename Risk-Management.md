@@ -145,3 +145,27 @@
 ## Sixth Iteration (Last)
 
 [Link to Survey](https://forms.gle/bBuJtNu2WrMQsTeCA)
+
+| ID  | Risk Description                                  | Category     | Probability | Impact  | Risk Level (PxI) | Priority  | Mitigation Strategy                                                                 |
+|-----|---------------------------------------------------|--------------|-------------|---------|------------------|-----------|-------------------------------------------------------------------------------------|
+| R1  | Inadequate time estimation for development        | Planning     | Very High (4)| Very High (4)| 16 (4x4)    | 🔴 High   | Improve sprint planning, include time buffers, regularly review workload.           |
+| R2  | Late start of testing and bug fixing              | Quality      | Very High (4)| Very High (4)| 16 (4x4)    | 🔴 High   | Integrate automated and manual testing into all sprints, track bugs early.          |
+| R3  | Online multiplayer not working until release date | Technical    | Very High (4)| Very High (4)| 16 (4x4)    | 🔴 High   | Create reproducible multiplayer tests early, simulate real usage cases on test servers. |
+| R4  | User experience is lacking                        | Quality      | High (3)    | High (3)| 9 (3x3)          | 🔴 High   | Conduct regular UX testing with real users, prioritize feedback-driven improvements. |
+
+---
+
+### Changes Compared to Fifth Iteration
+
+- **Removed Risks**:
+  - R1 *Poor communication and coordination* → no longer considered a risk.
+  - R2 *Unfamiliarity with chosen technologies* → removed.
+  - R4 *Feature creep (Scope expansion)* → removed.
+  - R6 *Poor code architecture* → removed.
+
+- **R3 (Inadequate time estimation)**: Same values as in Fifth Iteration → still **16 (High)**.
+- **R5 (Late testing and bug fixing)**: Same values → still **16 (High)**.
+- **R7 (Online multiplayer)**: Wording adjusted to reflect full-release concern → same severity.
+- **R8 (User experience is lacking)**: **Newly added risk**, significant as it may block release-readiness.
+
+
